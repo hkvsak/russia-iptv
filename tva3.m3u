@@ -1,40 +1,16 @@
 #EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"
-#EXTINF:-1,🛠Ревизия №-1 🚦30.11.2026|14-20|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🛠Ревизия №-1 🚦01.12.2026|18-00|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 
-#EXTINF:-1 group-title="KINO+📺",Кинопремьера HD
-https://stream8.cinerama.uz/1207/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="KINO+📺",Кинохит
-https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KINO+📺",Киномикс HD
 http://93.170.254.17/Kinomiks/index.m3u8
-#EXTINF:-1 group-title="KINO+📺",Киномикс
-https://stream8.cinerama.uz/1233/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="KINO+📺",МУЖСКОЕ КИНО
-https://stream8.cinerama.uz/1237/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="KINO+📺",Киносерия
-https://stream8.cinerama.uz/1235/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="KINO+📺",Киносемья
-https://stream8.cinerama.uz/1234/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="KINO+📺",Киносвидание
-https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="KINO+📺",Кинокомедия
-https://stream8.cinerama.uz/1232/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="KINO+📺",КИНОПОКАЗ
-https://stream8.cinerama.uz/1057/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="KINO+📺",Техно 24
-https://stream8.cinerama.uz/1037/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KINO+📺",viju+ Comedy HD
 http://185.46.16.239:8000/VIP_Comedy
 #EXTINF:-1 group-title="KINO+📺",viju+ Megahit HD 
 http://185.46.16.239:8000/VIP_Megahit
 #EXTINF:-1 group-title="KINO+📺",viju+ Premiere HD
 http://185.46.16.239:8000/VIP_Premiere
-#EXTINF:-1 group-title="KINO+📺",TV1000
-https://stream8.cinerama.uz/1058/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="KINO+📺",TV1000 ACTION HD
-https://stream8.cinerama.uz/1225/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KINO+📺",viju TV1000 action
 http://178.134.1.158:8081/tv1000action/index.m3u8?token=tva.in.ua
 #EXTINF:0  tvg-id="http://ottiptvfilmtvgroup.zapto.org:8568/epg.xml"  tvg-name="FILM TV HD" group-title="KINO+📺" tvg-logo="http://filmtvgroup.site/uploads/channel/FILMTVHD.png",FILM TV HD
@@ -67,10 +43,6 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=4158
 http://194.152.35.17/cinema/index.m3u8
 #EXTINF:-1 group-title="KINO+📺",CINEMA
 http://176.118.197.101/Cinema/index.m3u8
-#EXTINF:-1 group-title="KINO+📺",Hollywood
-https://stream8.cinerama.uz/1443/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="KINO+📺",Индийское Кино
-https://stream8.cinerama.uz/1060/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KINO+📺",Смотрим 100% Любовь
 https://stream.smotrim.ru/hls3/fasttv01/playlist_3.m3u8
 #EXTINF:-1 group-title="KINO+📺",TvBoom-ViP
@@ -143,6 +115,7 @@ http://178.134.1.158:8081/mosfilm/index.m3u8?token=tva.in.ua
 https://edge50.dc.beltelecom.by/ngtrk/smil:belarus3.smil/chunklist_b5160000_sleng.m3u8
 #EXTINF:-1 group-title="KINO+📺",Ретро sd
 http://176.118.197.101/Retro/index.m3u8
+
 
 
 #EXTINF:-1 group-title="Україна 🇺🇦",ПЕРШИЙ HD
@@ -565,6 +538,7 @@ http://kinowalk.hopto.org/umelyiretro_live
 #EXTINF:-1 group-title="Кинозалы 🍿 (VPN)" tvg-logo="http://kinowalk.hopto.org/static-content/logo/350?unique=2026-07-28+15%3A30%3A52.044357&access_token=f8bb024a-3bb0-432e-a855-32f43147d5c6",Песни о любви
 http://kinowalk.hopto.org/meteor_live
 
+
 #EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Mega
 https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8
 #EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Рыбалка
@@ -581,74 +555,12 @@ http://185.46.16.239:8000/Doktor
 http://185.46.16.239:8000/Zhivaya_Planeta
 #EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Наука 2.0
 http://185.46.16.239:8000/Nauka_2.0
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Animal Planet
-https://stream8.cinerama.uz/1043/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Discovery
-https://stream8.cinerama.uz/1039/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Приключения
-https://stream8.cinerama.uz/1420/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Первый Космический
-https://stream8.cinerama.uz/1415/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Охотник и Рыболов HD
-https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Охота и Рыбалка
-https://stream8.cinerama.uz/1038/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Наука
-https://stream8.cinerama.uz/1248/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Моя Планета
-https://stream8.cinerama.uz/1247/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Живая Природа HD
-https://stream8.cinerama.uz/1411/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Глазами Туриста
-https://stream8.cinerama.uz/1423/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Вопросы и Ответы
-https://stream8.cinerama.uz/1429/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",В Мире Животных
-https://stream8.cinerama.uz/1404/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Viasat Nature
-https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Viasat History
-https://stream8.cinerama.uz/1046/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Viasat Explore
-https://stream8.cinerama.uz/1045/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",NAT GEO WILD
-https://stream8.cinerama.uz/1042/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",National Geographic
-https://stream8.cinerama.uz/1041/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Insight TV HD
-https://stream8.cinerama.uz/1416/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Точка 
-https://stream8.cinerama.uz/1222/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Живая Планета
-https://stream8.cinerama.uz/1250/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Усадьба
-https://stream8.cinerama.uz/1427/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Точка Отрыва
-https://stream8.cinerama.uz/1031/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Зоопарк
-https://stream8.cinerama.uz/1417/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Здоровое ТВ
-https://stream8.cinerama.uz/1428/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Живи Активно HD
-https://stream8.cinerama.uz/1405/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Живи
-https://stream8.cinerama.uz/1419/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Драйв
-https://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Доктор
-https://stream8.cinerama.uz/1409/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Авто Плюс
-https://stream8.cinerama.uz/1036/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Авто 24
-https://stream8.cinerama.uz/1430/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",ЗАГОРОДНЫЙ
-https://stream8.cinerama.uz/1410/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Наука
-http://178.134.1.158:8081/nauka/index.m3u8?token=tva.in.ua
+http://178.134.1.158:8081/nauka/index.m3u8
+#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",RTG TV
+http://178.124.153.123:44400/rtg
 
 
-#EXTINF:-1 group-title="SPORT 🏆",Divi Sport
-https://vcdn.produck.company/out/ngrp:divisport_all/playlist.m3u8
 #EXTINF:-1 group-title="SPORT 🏆",X-Stream
 http://iptv.prosto.tv:7000/ch313/video.m3u8?secret=cledwwov
 #EXTINF:-1 group-title="SPORT 🏆", Суспільне Київ
@@ -666,52 +578,20 @@ http://178.134.1.158:8081/eurosport/index.m3u8?token=tva.in.ua
 http://45.132.87.69:8080/match/index.m3u8
 #EXTINF:-1 group-title="SPORT 🏆",Матч ТВ
 http://5.188.221.43:8080/play/match
-#EXTINF:-1 group-title="SPORT 🏆",Матч Премьер
-http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
-#EXTINF:-1 group-title="SPORT 🏆",Матч! Футбол 1
-http://31.148.5.241/Match_Football_1_HD/index.m3u8
-#EXTINF:-1 group-title="SPORT 🏆",Матч! Футбол 2
-http://31.148.5.241/Match_Football_2_HD/index.m3u8
-#EXTINF:-1 group-title="SPORT 🏆",Матч! Футбол 3
-http://31.148.5.241/Match_Football_3_HD/index.m3u8
-#EXTINF:-1 group-title="SPORT 🏆",Viasat Sport
-http://31.148.5.241/Viasat_Sport/index.m3u8
-#EXTINF:-1 group-title="SPORT 🏆",Eurosport 1 HD
-http://31.148.5.241/Eurosport_1_HD/index.m3u8
-#EXTINF:-1 group-title="SPORT 🏆",Eurosport 2 HD
-http://31.148.5.241/Eurosport_2_HD/index.m3u8
-#EXTINF:-1 group-title="SPORT 🏆",Trace Sport Stars HD
-https://stream8.cinerama.uz/1274/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="SPORT 🏆",Uzreport HD
-https://stream8.cinerama.uz/1015/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="SPORT 🏆",UzSport
-https://stream8.cinerama.uz/1004/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="SPORT 🏆",Setanta Sports 1 HD
-https://stream8.cinerama.uz/1263/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="SPORT 🏆",Setanta Sports 2 HD
-https://stream8.cinerama.uz/1264/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="SPORT 🏆",KHL
-https://stream8.cinerama.uz/1028/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="SPORT 🏆",Матч! Планета
-https://stream8.cinerama.uz/1049/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="SPORT 🏆",Viasat Sport
-https://stream8.cinerama.uz/1229/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="SPORT 🏆",KHL
-https://stream8.cinerama.uz/1422/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="SPORT 🏆",EUROSPORT 1
-https://stream8.cinerama.uz/1439/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="SPORT 🏆",FUTBOL UZ
-https://stream8.cinerama.uz/7010/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="SPORT 🏆",Match_Football_1_HD
+http://31.148.5.241:80/Match_Football_1_HD/index.m3u8
+#EXTINF:-1 group-title="SPORT 🏆",Match_Football_2_HD
+http://31.148.5.241:80/Match_Football_2_HD/index.m3u8
+#EXTINF:-1 group-title="SPORT 🏆",Match_Football_3_HD
+http://31.148.5.241:80/Match_Football_3_HD/index.m3u8
+#EXTINF:-1 group-title="SPORT 🏆",Viasat_Sport
+http://31.148.5.241:80/Viasat_Sport/index.m3u8
+#EXTINF:-1 group-title="SPORT 🏆",Eurosport_1_HD
+http://31.148.5.241:80/Eurosport_1_HD/index.m3u8
+#EXTINF:-1 group-title="SPORT 🏆",Eurosport_2_HD
+http://31.148.5.241:80/Eurosport_2_HD/index.m3u8
 #EXTINF:-1 group-title="SPORT 🏆",Матч ТВ
 http://31.131.141.195:8000/play/1030/index.m3u8
-#EXTINF:-1 group-title="SPORT 🏆",Bein Sport HD 🇫🇷
-http://99.27.51.147:8080/BeinSport/index.m3u8
-#EXTINF:-1 group-title="SPORT 🏆",Bein Sport 2 HD 🇫🇷
-http://99.27.51.147:8080/BeinSport2/index.m3u8
-#EXTINF:-1 group-title="SPORT 🏆",Bein Sport 3 HD 🇫🇷
-http://99.27.51.147:8080/BeinSport3/index.m3u8
-#EXTINF:-1 group-title="SPORT 🏆",Euro Sport 1 HD 🇫🇷
-http://99.27.51.147:8080/EuroSport/index.m3u8
 #EXTINF:-1 group-title="SPORT 🏆",ESPN Premium HD Испания 🇪🇸
 http://181.224.255.210:8001/play/a0pt/index.m3u8
 #EXTINF:-1 group-title="SPORT 🏆",ESPN2 HD Испания 🇪🇸
@@ -726,36 +606,6 @@ http://181.224.255.210:8001/play/a0eq/index.m3u8
 http://181.224.255.210:8001/play/a0m5/index.m3u8
 #EXTINF:-1 group-title="SPORT 🏆",Turkmen Sport
 http://217.174.225.146/hls/ch004_720/index.m3u8
-#EXTINF:-1 group-title="SPORT 🏆",Arena Sport 1 HD
-http://178.253.194.79:10006
-#EXTINF:-1 group-title="SPORT 🏆",Arena Sport 2 HD
-http://178.253.194.79:10007
-#EXTINF:-1 group-title="SPORT 🏆",Arena Sport 3 HD
-http://178.253.194.79:10008
-#EXTINF:-1 group-title="SPORT 🏆",Arena Sport 4 HD
-http://178.253.194.79:10009
-#EXTINF:-1 group-title="SPORT 🏆",Arena Sport 5 HD
-http://178.253.194.79:10010
-#EXTINF:-1 group-title="SPORT 🏆",Arena Sport 6 HD
-http://178.253.194.79:10011
-#EXTINF:-1 group-title="SPORT 🏆",Arena Sport 7 HD
-http://178.253.194.79:10012
-#EXTINF:-1 group-title="SPORT 🏆",Arena Sport 8 HD
-http://178.253.194.79:10013
-#EXTINF:-1 group-title="SPORT 🏆",Arena Sport 1 Premium HD
-http://178.253.194.79:10001
-#EXTINF:-1 group-title="SPORT 🏆",Arena Sport 2 Premium HD
-http://178.253.194.79:10004
-#EXTINF:-1 group-title="SPORT 🏆",Arena Sport 3 Premium HD
-http://178.253.194.79:10005
-#EXTINF:-1 group-title="SPORT 🏆",Arena Sport 4 Premium HD
-http://178.253.194.79:10016
-#EXTINF:-1 group-title="SPORT 🏆",Arena Sport 5 Premium HD
-http://178.253.194.79:10017
-#EXTINF:-1 group-title="SPORT 🏆",Arena Tennis HD
-http://178.253.194.79:10019
-#EXTINF:-1 group-title="SPORT 🏆",Arena Adrenalin HD
-http://178.253.194.79:10018
 #EXTINF:-1 group-title="SPORT 🏆",Sports Grid
 https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8
 #EXTINF:-1 group-title="SPORT 🏆",Red Bull TV
@@ -776,143 +626,12 @@ https://stream.polar.cz/vctv/vctvlive-1/playlist.m3u8
 https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
 #EXTINF:-1 group-title="SPORT 🏆",UNBEATEN
 https://unbeaten-tcl.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="SPORT 🏆",ONEPLAY1-kolo cz
-#EXTVLCOPT:network-caching=1000
-http://45.129.141.180:9981/stream/channelid/177253733?profile=iptv.org.ua
-#EXTINF:-1 group-title="SPORT 🏆",ONEPLAY2-kolo cz
-#EXTVLCOPT:network-caching=1000
-http://45.129.141.180:9981/stream/channelid/1716506983?profile=iptv.org.ua
-#EXTINF:-1 group-title="SPORT 🏆", ONEPLAY3-kolo cz
-#EXTVLCOPT:network-caching=1000 
-http://45.129.141.180:9981/stream/channelid/1597775099?profile=iptv.org.ua
-#EXTINF:-1 group-title="SPORT 🏆", EUROSPORT1-ali3 cz
-#EXTVLCOPT:network-caching=1000
-http://45.129.141.180:9981/stream/channelid/718615486?profile=iptv.org.ua
-#EXTINF:-1 group-title="SPORT 🏆", EUROSPORT2-ali3 cz
-#EXTVLCOPT:network-caching=1000
-http://45.129.141.180:9981/stream/channelid/737993602?profile=iptv.org.ua
-#EXTINF:-1 group-title="SPORT 🏆", PREMIER SPORT1 cz
-#EXTVLCOPT:network-caching=1000
-http://45.129.141.180:9981/stream/channelid/2020429400?profile=iptv.org.ua
-#EXTINF:-1 group-title="SPORT 🏆", PREMIER SPORT2 cz
-#EXTVLCOPT:network-caching=1000
-http://45.129.141.180:9981/stream/channelid/877537711?profile=iptv.org.ua
-#EXTINF:-1 group-title="SPORT 🏆", SPORTY TV-kolo cz
-#EXTVLCOPT:network-caching=1000
-http://45.129.141.180:9981/stream/channelid/1940136002?profile=iptv.org.ua
-#EXTINF:-1 group-title="SPORT 🏆",SKY TENIS IT aliex2 it
-#EXTVLCOPT:network-caching=1000
-http://45.129.141.180:9981/stream/channelid/1363722412?profile=iptv.org.ua
-#EXTINF:-1 group-title="SPORT 🏆",Tr VPN SPORT 1
-http://stream-msk-14.ott.tricolor.tv/dtv/id794_MSKSG-PVR-1--Nash_khokkey1/01/plst.m3u8
-
-
-#EXTINF:-1 group-title="Turon Media",Hollywood
-https://stream8.cinerama.uz/1443/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",TV1000 Кино
-https://stream8.cinerama.uz/1059/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",TV1000 ACTION HD
-https://stream8.cinerama.uz/1225/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",TV1000
-https://stream8.cinerama.uz/1058/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Cinema
-https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Bollywood
-https://stream8.cinerama.uz/1444/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Техно 24
-https://stream8.cinerama.uz/1037/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Ретро
-https://stream8.cinerama.uz/1047/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Кинопоказ
-https://stream8.cinerama.uz/1057/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Наше Новое Кино
-https://stream8.cinerama.uz/1051/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Родное Кино
-https://stream8.cinerama.uz/1052/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Кинохит
-https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",МУЖСКОЕ КИНО
-https://stream8.cinerama.uz/1237/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Киносерия
-https://stream8.cinerama.uz/1235/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Киносемья
-https://stream8.cinerama.uz/1234/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Киносвидание
-https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Кинопремьера
-https://stream8.cinerama.uz/1207/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Киномикс
-https://stream8.cinerama.uz/1233/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Кинокомедия
-https://stream8.cinerama.uz/1232/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Индийское Кино
-https://stream8.cinerama.uz/1060/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Капитан Фантастика HD
-https://stream8.cinerama.uz/1406/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Дом Кино
-https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Дорама
-https://stream8.cinerama.uz/1273/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Зоопарк
-https://stream8.cinerama.uz/1417/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Здоровое ТВ
-https://stream8.cinerama.uz/1428/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Живи Активно HD
-https://stream8.cinerama.uz/1405/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Живи
-https://stream8.cinerama.uz/1419/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Драйв
-https://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Домашние Животные
-https://stream8.cinerama.uz/1426/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Кухня ТВ
-https://stream8.cinerama.uz/1236/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Доктор
-https://stream8.cinerama.uz/1409/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Приключения
-https://stream8.cinerama.uz/1420/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Первый Космический
-https://stream8.cinerama.uz/1415/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Охотник и Рыболов HD
-https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Охота и Рыбалка
-https://stream8.cinerama.uz/1038/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Наука
-https://stream8.cinerama.uz/1248/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Моя Планета
-https://stream8.cinerama.uz/1247/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Живая Природа HD
-https://stream8.cinerama.uz/1411/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Глазами Туриста
-https://stream8.cinerama.uz/1423/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Вопросы и Ответы
-https://stream8.cinerama.uz/1429/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",В Мире Животных
-https://stream8.cinerama.uz/1404/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Viasat Nature
-https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Viasat History
-https://stream8.cinerama.uz/1046/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Viasat Explore
-https://stream8.cinerama.uz/1045/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",NAT GEO WILD
-https://stream8.cinerama.uz/1042/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",National Geographic
-https://stream8.cinerama.uz/1041/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Insight TV HD
-https://stream8.cinerama.uz/1416/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Discovery Science
-https://stream8.cinerama.uz/1040/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Точка Отрыва
-https://stream8.cinerama.uz/1031/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Живая Планета
-https://stream8.cinerama.uz/1250/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Усадьба
-https://stream8.cinerama.uz/1427/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Авто Плюс
-https://stream8.cinerama.uz/1036/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Turon Media",Авто 24
-https://stream8.cinerama.uz/1430/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="SPORT 🏆",PX SPORTS
+http://200.108.187.214:8000/play/a0ku/index.m3u8
+#EXTINF:-1 group-title="SPORT 🏆", ESPN
+http://200.108.187.214:8000/play/a091/index.m3u8
+#EXTINF:-1 group-title="SPORT 🏆", ESPN 3
+http://200.108.187.214:8000/play/a0c3/index.m3u8
 
 
 #EXTINF:-1 group-title="Наш Нет 🇺🇦", UA:Перший
@@ -1020,174 +739,6 @@ http://185.121.1.163:8083/Avto24/index.m3u8
 http://185.121.1.163:8083/OhotaRybalka/index.m3u8
 #EXTINF:-1 group-title="Tест-17-08",Navo
 http://185.121.1.163:8083/Navo/index.m3u8
-
-
-#EXTINF:-1 group-title="Uplink (VPN)",Кинохит
-https://fs.uplink.kz/kinohit/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Киноужас
-https://fs.uplink.kz/kinouzhas/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Индийское кино
-https://fs.uplink.kz/indiyskoe_kino/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Кинокомедия
-https://fs.uplink.kz/kinokomedia/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Киномикс
-https://fs.uplink.kz/kinomix/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Кинопремьера HD
-https://fs.uplink.kz/kinopremiera_hd/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Родное кино
-https://fs.uplink.kz/rodnoe_kino/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Киносемья
-https://fs.uplink.kz/kinosemya/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Киносерия
-https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Киносвидание
-https://fs.uplink.kz/kinosvidanie/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Мужское кино
-https://fs.uplink.kz/muzhskoe_kino/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Наше новое кино
-https://fs.uplink.kz/nashe_novoe_kino/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",TV1000 Кино
-https://fs.uplink.kz/viju_tv1000_russkoe/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",TV1000 Action
-https://fs.uplink.kz/viju_tv1000_action/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",TV1000
-https://fs.uplink.kz/viju_tv1000/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Техно 24
-https://fs.uplink.kz/tehno_24/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Amedia Hit HD
-https://fs.uplink.kz/amedia_hit_hd/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Amedia Premium HD
-https://fs.uplink.kz/amedia_premium_hd/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Amedia 1
-https://fs.uplink.kz/amedia_1/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Индия
-https://fs.uplink.kz/india/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Дом кино
-https://fs.uplink.kz/dom_kino/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Дом кино премиум
-https://fs.uplink.kz/dom_kino_premium/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Домашний
-https://fs.uplink.kz/domashniy/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Еврокино
-https://fs.uplink.kz/eurokino/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Золотая коллекция
-https://fs.uplink.kz/mosfilm/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Ностальгия
-https://fs.uplink.kz/nostalgia/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Новое телевидение
-https://fs.uplink.kz/novoe_tv/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Дорама
-https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Start Air
-https://fs.uplink.kz/start_air/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Start World
-https://fs.uplink.kz/start_world/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",TV XXI
-https://fs.uplink.kz/tvxxi/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Перец
-https://fs.uplink.kz/perec/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Иллюзион
-https://fs.uplink.kz/russkiy_illusion/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",СТС
-https://fs.uplink.kz/sts/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",СТС Love
-https://fs.uplink.kz/sts_love/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Ю
-https://fs.uplink.kz/u/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Время
-https://fs.uplink.kz/vremya/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",КВН ТВ
-https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Телекафе
-https://fs.uplink.kz/telecafe/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Точка отрыва
-https://fs.uplink.kz/tochka_otriva/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Жара
-https://fs.uplink.kz/zhara/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Живи
-https://fs.uplink.kz/zhivi/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Моя планета
-https://fs.uplink.kz/moya_planeta/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Viasat Explore
-https://fs.uplink.kz/viju_explore/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Viasat History
-https://fs.uplink.kz/viju_history/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Viasat Nature
-https://fs.uplink.kz/viju_nature/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",National Geographic
-https://fs.uplink.kz/nat_geo/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Nat Geo Wild
-https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Big planet
-https://fs.uplink.kz/big_planet/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Поехали!
-https://fs.uplink.kz/poehali/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Авто 24
-https://fs.uplink.kz/avto24/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Зоопарк
-https://fs.uplink.kz/zoopark/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Astana TV
-https://fs.uplink.kz/astana/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",КТК
-https://fs.uplink.kz/ktk/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",НТК
-https://fs.uplink.kz/ntk/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Atameken Business
-https://fs.uplink.kz/atameken/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",24 KZ
-https://fs.uplink.kz/24KZ/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",7 канал (Казахстан)
-https://fs.uplink.kz/7_kanal/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Abai TV
-https://fs.uplink.kz/abai_tv/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Almaty TV
-https://fs.uplink.kz/almaty/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Habar
-https://fs.uplink.kz/habar/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Qazaqstan KZ
-https://fs.uplink.kz/qazaqstan/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Turan TV
-https://fs.uplink.kz/turan_tv/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Balapan
-https://fs.uplink.kz/balapan/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Европа плюс ТВ
-https://fs.uplink.kz/europa_plus/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",В гостях у сказки
-https://fs.uplink.kz/v_gostyah_u_skazki/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Baby time
-https://fs.uplink.kz/baby_time/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Лапки Live
-https://fs.uplink.kz/lapki_live/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",СТС Kids
-https://fs.uplink.kz/sts_kids/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Da Vinci
-https://fs.uplink.kz/da_vinci/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Карусель
-https://fs.uplink.kz/karusel/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",О!
-https://fs.uplink.kz/o/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Бобёр
-https://fs.uplink.kz/bober/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Мульт
-https://fs.uplink.kz/mult/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Мультиландия
-https://fs.uplink.kz/multilandia/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",KHL Prime
-https://fs.uplink.kz/khl_prime/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",KHL
-https://fs.uplink.kz/telekanal_khl/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Матч ТВ
-https://fs.uplink.kz/match/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Матч! Планета
-https://fs.uplink.kz/match_planeta/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Viasat Sports
-https://fs.uplink.kz/viju_sport/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",MMA-TV
-https://fs.uplink.kz/mma/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Etreme sports
-https://fs.uplink.kz/extreme_sports/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Qazsport HD
-https://fs.uplink.kz/qazsport_hd/mono.m3u8?token=onlinetv2
 
 
 #EXTINF:-1 group-title="ТЕСТ-04-11",vijuTV1000
