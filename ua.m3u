@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"
-#EXTINF:-1,🛠Ревизия №-1 🚦01.12.2026|18-00|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🛠Ревизия №-1 🚦02.12.2026|12-40|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 #EXTINF:-1,ПЕРШИЙ HD
@@ -28,24 +28,6 @@ https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8?token=eyJ0eXAiOiJKV1Qi
 https://live20.bozztv.com/giatv/giatv-88882com/88882com/chunks.m3u8
 #EXTINF:-1,Epic Drama HD
 http://195.189.60.253/118/index.m3u8
-#EXTINF:-1,КIНО HD
-https://stitch-ua9.fastad.pro/stream.m3u8?c=553&dt=2&is_kids=false&o=aHR0cHM6Ly9obHMxMi5zd2VldC50di9zdHJlYW0veG5hdTVjZmV4cXI5a2JtN2UyNTZoZmlnbnU2ZG42bjl4NW13a2F0czRya2tqOHN5bjRzcmN1eGU0ZGN3bWU3czRiZXg1dXYyYTVyZnlnNGdrcHo5ZjNnbjVoaHJ3cGE3bjNmcWllY3Q1bnU5NDJjc2d2dnVlNndyMnN3YmdydnI1YWZrbnc4ZHdqaTd6OHh6OHpzMnI0NjVuaGo2bTU1bTcyNmRxaGJ2dHZudm5wejlpYXI0eWNucWphYTUycWE0ZWk0Z3pocz0%3D&p=1&session=4777761049207705013&u=4658946636260375128&variant=2
-#EXTINF:-1,MEGAHIT HD
-https://stitch-ua1.fastad.pro/stream.m3u8?c=3198&dt=2&is_kids=false&o=aHR0cHM6Ly9obHMyMC5zd2VldC50di9zdHJlYW0vdDc2enQ1ajRxaXFuZmJyY3ZqYzUyeHZ5bXQzdmU3ZWllaHdxNHFjYXNucnRxYTNuYjliZ3JyOXN2OHN1cDlmYmphdnd5cGZpNTZxaHY2Ympqemt0cnU5dTg1Mm1zYTQ4M2htbWQyZTd6aXM2eHdkcGZxaWpmM2I0c3JrdHNrNzd3ZG05ajRpd25lanRqdzdjaDNlNmpkbm00Z3V0ZXpraHlteXB2d2o3Nm1rMnoyNzdwYnQzM213anQ0Njd1eXN6MjY5cGN1Znk5YT09PT09PQ%3D%3D&p=1&session=4728686976214046824&u=4658946636260375128&variant=2
-#EXTINF:-1,Premium Family HD
-https://stitch-ua8.fastad.pro/stream.m3u8?c=3782&dt=2&is_kids=false&o=aHR0cHM6Ly9obHMxNi5zd2VldC50di9zdHJlYW0vamNkaDNyd2RycGZicGR1bjI1M3BwYXB6N2kzeGpweTc4OTJqeHFzZ3dtZjUzM3NyMngzeWRuejQ2OWFjYzV4cHJlODU2NTY5MnNnZXB3dDQyemFicHB3ZmRiN2RzZ3JoZWVwbms4cGJkajRjanNrc2hpcml1dHhmN2pla2ZkaXg5NHg5NW1pdzdtbnRlenFxcGtiYWF3NHM0aDU4NXFuZzc1cjY2eGkyNGpmaWFlN3N2cTJ3cXB3Y3UzOXJjdzl3NHJuazZwd2U1YT09PT09PQ%3D%3D&p=1&session=15574629637790809218&u=4658946636260375128&variant=2
-#EXTINF:-1,Premium ACTION HD
-https://stitch-ua6.fastad.pro/stream.m3u8?c=3170&dt=2&is_kids=false&o=aHR0cHM6Ly9obHMxNC5zd2VldC50di9zdHJlYW0vMnRlem55OGYyMnY0YmVrYnA3NXo2OGNjYWViaDRuYm1iOXR4MzN4OWt6Y3d0Y3FrcHNzNmRtY2M3c2pqdG14YXdiYXA3YzhtZnl3Ynd4aWc2bndhYzdjNTlieHJ6YWl1enI0ZndleG42Z3QybW10a3c3dTZ3cXIzcWZkZTczaHpwZGd1eHV5NzdpcmU4Z2Fjc3dibjk2Zzl4NmhpcWt6ZThrYTR1anl5c3BlcWVxYXlzOWdrdW5zMm44NWo2bXdkOGl1cnhqM3VuNj09PT09PQ%3D%3D&p=1&session=14168877682028079384&u=4658946636260375128&variant=2
-#EXTINF:-1,Premium COMEDY HD
-https://stitch-ua9.fastad.pro/stream.m3u8?c=3171&dt=2&is_kids=false&o=aHR0cHM6Ly9obHMxNy5zd2VldC50di9zdHJlYW0vbTQ3OWlxY2F1N3N4djRtdnczdGpzYnVrczU2eHFiNDhrZGg5Z3J5Z2NqdzVkd2RkaW5laXVhN2lraTNtODZrZjIzZWt6dWlkemlzNHNreXl0YmsyN2htaWFqM2V5cnY1ZjZqYzZ0eThhNmp4d2hyMnhmYjRzN3ByZjZ6cTNyMnZ6ZDI0YXFldXhyM3FzNXc2M2l1c2VuZmZibmUyNjVwYWU3Y3U0MnpjZnhqNXprMzJocjJncHhmZG5oaGhwdnc5eTRrNHRzeTlydz09PT09PQ%3D%3D&p=1&session=14460722296540909965&u=4658946636260375128&variant=2
-#EXTINF:-1,Хіт Бойовик HD
-https://stitch-ua1.fastad.pro/stream.m3u8?c=2712&dt=2&is_kids=false&o=aHR0cHM6Ly9obHMzNi5zd2VldC50di9zdHJlYW0vcHByeWd6cXdycXdrOTJtc3lqbWFzNGs3aGRjc2RqM2FhMm03djZ3em1zM2p4Zmt3emE5N3dxeTVpN2czeDl2ZTR1aXVjM3Rqcm40ZHluOGV1dXN4ZnNjbTR4ajV4ZzhmZjY2cGhlYjNqNnkyeWd2ZTJ4bnNyczI2eGg2eWVybmZyNHVibmdmM25kbnpiaDlnanhrZzliemp1M2ZkNzlmd2R0NG1qZWpna3NoZ21kZzhzd2k4ODhhczNiZ2tqaHNrajh4eXpoaXA%3D&p=1&session=16933107780975595349&u=4658946636260375128&variant=2
-#EXTINF:-1,Хіт Комедія HD
-https://stitch-ua3.fastad.pro/stream.m3u8?c=2713&dt=2&is_kids=false&o=aHR0cHM6Ly9obHMxMi5zd2VldC50di9zdHJlYW0vOXA3ZW16Nmg0eTJjZWkyamVzdGd4dHhxODIyY3A5ZDc5bjl3MzN0NWN4dnZjYngyaHptNDdheGVxY2tjdGlyamJhM2RyeHgycHpyOWhjMnl5MmJiejNoc3JkcG1jMmU5ZjhjaDRjOXU2aWZ1cXprZGY0ZTllcHB3cHZhcXBiYXRuMjZ3cjg1YWZwZXZiNDY0YnhnNGd6am5heXFud2tmNDNxeDR6OWR3MmhlM2preXYyZ3dqbW5zY2pyNW5rNzk4dzk1OHp6Ym0%3D&p=1&session=1201320213084637217&u=4658946636260375128&variant=2
-#EXTINF:-1,NCIS
-https://stitch-ua2.fastad.pro/stream.m3u8?c=3770&dt=2&is_kids=false&o=aHR0cHM6Ly9obHMxMi5zd2VldC50di9zdHJlYW0vaGY3bXd6cXZ6dTh6ajZ6cWVlYTJyZWdiYnd2Y2t3OTlodGNkbXZoazgzOWNyMnF6ZXlnaWYya2VrYnljdmVmOHR6bWZ5Z3ZycWJnaGRxd244ZTNmdmtzdDMzNWc4aXYzeHZ2eWlyeDZncTIyeTZiMmY5MnllOWZnc3RndXBxdGtpOXdiNjg2empya2ZrMzlrYjVnazdrN3JpdWZjaHZyYjV5ZGdxa3E2bXpuMmdnNHBudzV4bTI0dzJqNXV3eTZkd3Q3amEzaW55Nj09PT09PQ%3D%3D&p=1&session=3683729523871726180&u=4658946636260375128&variant=2
-#EXTINF:-1,ПЕС
-https://stitch-ua7.fastad.pro/stream.m3u8?c=1979&dt=2&is_kids=false&o=aHR0cHM6Ly9obHMxOS5zd2VldC50di9zdHJlYW0vM3VzbXNtdW04Mnd4d3NwdjRzYmR4ZGVoYjJteWt3dWJ5ejRyY2hxZ2tleGR3dmo5ZzR1ZWp3eGs2cGJlZnp6dHZqZGJ4dDZ6dGtyOHBrdHZhNWZzeGl5bTM3dDJpeWY1aXM5OXZmbXZ0czI3ZGJnZ3lkODliMndkYmpwY2p4Mmg1OXl0Yml5cjYybWpkczZta3R2c3R4eWV6M2hnajZxNjJjNms5M2d4bmRwaXllbXUzaXZ4cXpkdDJkY3JmZGM5OXl6cDdhdWg%3D&p=1&session=11377875921342827515&u=4658946636260375128&variant=2
 #EXTINF:-1,D1 
 http://portal.ott.pink/C4UK_D1UA/index.m3u8?token=2B8378CADCB27AA393170BD7EDB7C0E9
 #EXTINF:-1 tvg-logo="http://ottpink.network/picons/my-ukraine_165x165.png" , Ми-Україна HD 
@@ -58,10 +40,6 @@ http://svarozhichi.cdn-04.cosmonova.net.ua/mobile-app/main/svarozhichi/master.m3
 http://iptv.prosto.tv:7000/ch344/video.m3u8
 #EXTINF:-1 ,Mega
 https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8
-#EXTINF:-1,ТРОФЕЙ
-https://stitch-ua4.fastad.pro/stream.m3u8?c=1842&dt=2&is_kids=false&o=aHR0cHM6Ly9obHMxNC5zd2VldC50di9zdHJlYW0vNzVzNWs4NGVkemkyZ2dpeHpjZG40ZmFqZWpzMnZpdnM2OWd1d3l2ajdkanJydWg4dXVzbnhwdjh2ZDdqNnNnYmJpbXJoNHA5YTJxemRic3F1NmR6aGI2Z3k4OHIzeWdwM2RnOTJmY2h5azM1dGp4dXk5c2I0ZG44ZjV4eWg0dXlyYnl4ZDQ4eWI5aGRmanN3YjZremkzdnpnNHA3NnU5Y2dpdHdqa3BlOWk4cTc4bTNza24ycGg1Y2VhcDN3ZzZpdjlkeHU2aWY%3D&p=1&session=2420044745152097000&u=4658946636260375128&variant=2
-#EXTINF:-1,ЗООСВІТ
-https://stitch-ua3.fastad.pro/stream.m3u8?c=903&dt=2&is_kids=false&o=aHR0cHM6Ly9obHMxNi5zd2VldC50di9zdHJlYW0vYjN6a3Rza3FpZXcyeHZ1NHR2aHVmbTJoZjJrNWVzMzduam13Mm1nMzdmcmZ2OHN4YTVieGU4NTltemZ2bjdocHg3ZGF0YWZkdHprdnh5c3N0ZHBlbm5uNWt3cWVqbWE4bmF2Mjl2YjY0Zjk0d3Q4NnI4cmUzcXA5czZ3bjNxYWt3a2c2aWFnNjg3ejJuZXFld2t6NzM2N3d6YTlzODg2ZWhweWM4ODQ4NXY0M2Z6cnVuYmVjYzlpdjluNDV1aXBuY2RtaGZzZWJtYT09PT09PQ%3D%3D&p=1&session=12477007295207102439&u=4658946636260375128&variant=2
 #EXTINF:-1,Ізмаіл ТВ
 http://cdn10.live-tv.od.ua:8081/izod/izod-abr/playlist.m3u8
 #EXTINF:-1,ЗАКОН ТВ+
@@ -248,26 +226,7 @@ https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8
 https://ottiptvfilmtvgroup.zapto.org:8080/FilmTVKids/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
 #EXTINF:-1 group-title="ДІТИ",Кролецип та хом'як темряви (2022)
 https://ashdi.vip/video16/1/serials/chickenhare_and_the_hamster_of_darkness_2022_bdremux_1080p_101442/hls/A6aXi3WOjuRakhH+D4w=/index.m3u8
-#EXTINF:-1 group-title="ДІТИ",Da Vinci
-https://stitch-ua4.fastad.pro/stream.m3u8?c=2097&dt=2&is_kids=false&o=aHR0cHM6Ly9obHMxNy5zd2VldC50di9zdHJlYW0veGoyNmEzbnoyaWhxdnM2Nmtzc3hyaTdieG5oaGVpejNpd3hocGRpcGY3d253dXhkMng4Y3ZqN3p6eGJnYnB2bTlpY2E5dnF1dmFzNzd3cDQ5ZmV2MmprZmloamJzczhrbW5uOWVnOGJ4ZHRqNjR2ajVpdXF6eXk3YXg0Y3MzanVlZXZqZ2lzdnB6aHZ2M2F4cXJydjJ5MmgzeHdrbWhwYmN4ZjV0ODlpNW16dGl0Nml0cmFhaXVlZW03NzRqOXpreXljMnpnZnVmZT09PT09PQ%3D%3D&p=1&session=3593014673826237905&u=4658946636260375128&variant=2
-#EXTINF:-1 group-title="ДІТИ",Da Vinci Explore the World HD
-https://stitch-ua6.fastad.pro/stream.m3u8?c=2086&dt=2&is_kids=false&o=aHR0cHM6Ly9obHM0Ni5zd2VldC50di9zdHJlYW0vbWt1ZzJzc3Q3M2R4NWUydnp4OHh1NHltYTJ0ZWl6Ynp4Znl4cDM5a3BwZGV6bXlrMzdpeWtmdnA5bTNxcjc2aGk3eHRlNmlmOXN2N3p2amJ5Y3dtNmN6aTl2ODhzbnA2bWI1eWhydGN1YTY4M2Y5YmNlMno2aHdoYXNlc3RiaXpwYWdmN3Nocm5iZ2ZmOWloOXU3aDJ6YmZ0eXJrYXVlcWEyZGtzajJyNWp1d2Myazc3dXd0c3doejQ3bWgyOHplaTNqcHY0cz0%3D&p=1&session=12876683556880706132&u=4658946636260375128&variant=2
-#EXTINF:-1 group-title="ДІТИ",ЩЕНЯЧИЙ ПАТРУЛЬ
-https://stitch-ua6.fastad.pro/stream.m3u8?c=1777&dt=2&is_kids=false&o=aHR0cHM6Ly9obHMxMi5zd2VldC50di9zdHJlYW0vN2l1anRmamo3dHg3aDhucnhtd2Q3ODRhMnc3N2kyOTk2M3A5dGpqYmQ4Z3VqNHY5NGF4ZmozcmZ2YnA2dHB0cmh5OWd2Y3A2c2FxNnV1OGZueWV6ZmR1eHBrcHNxNmpqeWlheGo3NHpoa25oampzaGFodmNlZjV3OGR6OWR0djlhMzhtYTZkMnU4NWo5cHlwZHhuMmRyNnl4aW5oaTVuM3k0cTQ1cG11dnNpZzdtamU5aW10ZDMzZGN6MmR0dXF0dzV3aGs5ZXc%3D&p=1&session=2492431788068939275&u=4658946636260375128&variant=2
-#EXTINF:-1 group-title="ДІТИ",Черепашки-ніндзя
-https://stitch-ua8.fastad.pro/stream.m3u8?c=3187&dt=2&is_kids=false&o=aHR0cHM6Ly9obHMxNi5zd2VldC50di9zdHJlYW0vcWJycWFqNGhhYjZwOGh6dGVjZDNzc3d4eGtqd3RydWkzNjZxdmJzcWVqaGF2M24zZjR0bXBnNXlzYjhudGJ0MnVmZGdkNXJwY3phOGVodGo1eWpwdDV2NWprOTRlNzlpZWJqcXl6MzN4d2RudnpwbmRlZTQzanlicmp4anBhc2pzbnNwOGptc2lnY2I2OTVkOHZzNDdpZTVxejRudTU1eTd4ZDdlM3o3aHNmYzN3c3c3M2pzd3plcjlrNWE1OW12aXFqZndodmc%3D&p=1&session=9525880326811533604&u=4658946636260375128&variant=2
-#EXTINF:-1 group-title="ДІТИ",Трансформери
-https://stitch-ua7.fastad.pro/stream.m3u8?c=3303&dt=2&is_kids=false&o=aHR0cHM6Ly9obHMyMC5zd2VldC50di9zdHJlYW0vZ3hiNXkzNHRocXJhNjJlZnNudGc4OGNibTl6cWloNGRhNW5mbWZuOXlpcXA3YXNkZWZjZWNodnN1YWFzZGszYXg2dGZlcjdkend2M2phNGdhZDhpMnl6anZhZjVucmJ2eTZocXdtcTluMzRiemR3d3plcmE2anM1MmtqY2E1aWNncmczY2R4cWJoeGhzaWFpOHc4enN6aXZ2Ym44YnhmemhqejR4cjdwMmJ5ZTJ5cHpucXFzc2VkNTJianhybTdzdXczcGlnYzRydz09PT09PQ%3D%3D&p=1&session=872500390274495790&u=4658946636260375128&variant=2
-#EXTINF:-1 group-title="ДІТИ",СВИНКА ПЕППА
-https://stitch-ua9.fastad.pro/stream.m3u8?c=1760&dt=2&is_kids=false&o=aHR0cHM6Ly9obHMzMC5zd2VldC50di9zdHJlYW0vNDY3M3h3dzlma3I4YXRjc3J5dDl3d3UyY2Z1cGJ0czh6NWh6N3NyNjd5eWV3OXE5ZXd3N2Z2eGdlOTZ1dHl0cTlrZTg1NmY3MzQzYXJ0eDJteTc4dHJmOXhuNG5haG5hNXRwZXI3cmE2Z3B3cTdmcHB4d2hlM3Yyd3JzaXNycnk4aTRkODZqcWc4bnY5c2dqY3JrdjdpY3Nhc3ppY2FoNHh5anY4Nzc0d2llZWVycmdmYmdkNmhnMmVzdW56eXFmamh1azZrbnY%3D&p=1&session=14455419532945645428&u=4658946636260375128&variant=2
-#EXTINF:-1 group-title="ДІТИ",Сонік Бум
-https://stitch-ua3.fastad.pro/stream.m3u8?c=3107&dt=2&is_kids=false&o=aHR0cHM6Ly9obHMxMy5zd2VldC50di9zdHJlYW0vN2dxMmpmNnM5dnBycmo5azduZm03d2t1NXlzZnJnaHo4eHM2c3B2aDZkNnV6NmF0ZGR6Mm15dW52aWc1ZXZxcWluNzYyN3NjM216ejJ6N2I3Zm1tanBic3BzcXAyaGhjNHZxZ3kyajZla2E2anNubXBxc3o1cWFwYzl4OHhocnMzOHpzY2t3Zzc0aGhjYXFtcXRiaXVyaTU1YjlkNG5jdmlrZG5ldzVzMzRpeHd1cWh4eDZzeXpnZHR6NGV5dXRndm5kd2s9PT0%3D&p=1&session=15324928397425260872&u=4658946636260375128&variant=2
-#EXTINF:-1 group-title="ДІТИ",СуперKids
-https://stitch-ua5.fastad.pro/stream.m3u8?c=2693&dt=2&is_kids=false&o=aHR0cHM6Ly9obHM0Ni5zd2VldC50di9zdHJlYW0vcmJlZGpmbTlpYXRoZmZ3eTJ4ZTVoZ2FpNTdhMmh0ejc2OGhhaGR6ZDNxOG02ODdxdzRuMmY4dWJnaGZwdTNodDduYmhhNzJhcHN4bXZ4bmo5ZHR1eHh4OHFlOTZ1eDNqZWp2bXVobnc3NzlmYmh0dXdrZ2lyZnFmYWZpcjZ0amdobmt0c2N6M3RieXRrZTJhbmhiOHdqZ3QyeGNmOXEyY3Znd2IybnNyYmNhd2p0NGhmZXhtOWM3NWZoYXRoYzVpbXNqYnBmbnhzMj09PT09PQ%3D%3D&p=1&session=2434982437469811989&u=4658946636260375128&variant=2
-#EXTINF:-1 group-title="ДІТИ",Першосвіт 
-https://stitch-ua4.fastad.pro/stream.m3u8?c=1820&dt=2&is_kids=false&o=aHR0cHM6Ly9obHM0Ni5zd2VldC50di9zdHJlYW0venhzNDdzN2loOWR5cXR1eHBzdWc3a3RyeTViZ25waTNndjh4cHZ4NnRoOTVnc2Vjdmh6aHA0cHU1OG5kOXZ1N3U2OXNwZ2ttYWVkdzluN3duaXF5ZmozNWM4OW5udGpmOTNzNXgyZTl6dHp4dnB6dWN2dmI4cDJnbTQ2azVkaGFrNmV2OHMzd2Q3YnNndG05cjg0dXVzNWJrM3NqN3M1Y3dobmg5cWdhZnVmbXBiMmkyZndpOWNxaGZremdjM3Z4N2h3Z2hkYjI%3D&p=1&session=13208546922325025140&u=4658946636260375128&variant=2
-#EXTINF:-1 group-title="ДІТИ",РетроМульт
-https://stitch-ua9.fastad.pro/stream.m3u8?c=2707&dt=2&is_kids=false&o=aHR0cHM6Ly9obHM0Ni5zd2VldC50di9zdHJlYW0vaDdwYWJwcjh3dHhwZWZrbXJhYWFoZm1kYXgyaHl0czNxOTJ4aHh4dzZkc3p5bWVxbm14Y3gzNDd3c3NlZWF4c3MzOXFxeGRuODJqOTRudTJxaWk5ZGFkNXJzZnNmMzJ2YTQ5M2NudW4zdXhuaWhncGZ5dTV5NG5udTQ2a2Nxc3V2ODR6ampwNGJzOGI1ZGhtY2ZhdzcyYnhwc3B1Zzk5dHpoNGh4dnJjdnI4dzR0bnd2NHN1ZHJyd2NqcDdubWtxYWt5anRua3phbj09PT09PQ%3D%3D&p=1&session=3435390359929879692&u=4658946636260375128&variant=2
+
 
 #EXTINF:-1 group-title="РАДІО",Радіо Люкс FM (Львів)
 https://streamvideo.luxnet.ua/luxlviv/luxlviv.stream/playlist.m3u8
@@ -690,3 +649,375 @@ https://live.uspeh.my/8329/video.m3u8?token=p38CeA56C8wzWCm3
 https://live.uspeh.my/8234/video.m3u8?token=p38CeA56C8wzWCm3
 #EXTINF:-1 tvg-id="Sport 2 UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D0%BF%D0%BE%D1%80%D1%82-2%20UA.png" catchup-days="0", Sport 2 UA
 https://live.uspeh.my/8235/video.m3u8?token=p38CeA56C8wzWCm3
+
+
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="1plus1" tvg-name="1+1 Марафон",1+1 Марафон
+http://138.201.201.47//playlist.php?id=1plus1
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="1plus1-hd" tvg-name="1+1 Марафон HD",1+1 Марафон HD
+http://138.201.201.47//playlist.php?id=1plus1-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="1plus1-ukraina" tvg-name="1+1 Україна",1+1 Україна
+http://138.201.201.47//playlist.php?id=1plus1-ukraina
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="1plus1-ukraina-hd" tvg-name="1+1 Україна HD",1+1 Україна HD
+http://138.201.201.47//playlist.php?id=1plus1-ukraina-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="1plus1_international" tvg-name="1+1 International",1+1 International
+http://138.201.201.47//playlist.php?id=1plus1_international
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="1plus1_international_hd" tvg-name="1+1 International HD",1+1 International HD
+http://138.201.201.47//playlist.php?id=1plus1_international_hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="2plus2" tvg-name="2+2",2+2
+http://138.201.201.47//playlist.php?id=2plus2
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="2plus2-hd" tvg-name="2+2 HD",2+2 HD
+http://138.201.201.47//playlist.php?id=2plus2-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="interplus" tvg-name="Iнтер+",Iнтер+
+http://138.201.201.47//playlist.php?id=interplus
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="interplus-hd" tvg-name="Інтер+ HD",Інтер+ HD
+http://138.201.201.47//playlist.php?id=interplus-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="tet" tvg-name="ТЕТ",ТЕТ
+http://138.201.201.47//playlist.php?id=tet
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="tet-hd" tvg-name="ТЕТ HD",ТЕТ HD
+http://138.201.201.47//playlist.php?id=tet-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="mi-ukraina" tvg-name="Ми - Україна",Ми - Україна
+http://138.201.201.47//playlist.php?id=mi-ukraina
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="konkurent_ua" tvg-name="Конкурент Україна",Конкурент Україна
+http://138.201.201.47//playlist.php?id=konkurent_ua
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="suspilne-tb" tvg-name="Перший HD",Перший HD
+http://138.201.201.47//playlist.php?id=suspilne-tb
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="rada" tvg-name="Рада",Рада
+http://138.201.201.47//playlist.php?id=rada
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="inter" tvg-name="Iнтер",Iнтер
+http://138.201.201.47//playlist.php?id=inter
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="inter-hd" tvg-name="Iнтер HD",Iнтер HD
+http://138.201.201.47//playlist.php?id=inter-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="ntn" tvg-name="НТН",НТН
+http://138.201.201.47//playlist.php?id=ntn
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="ntn-hd" tvg-name="НТН HD",НТН HD
+http://138.201.201.47//playlist.php?id=ntn-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="suspilne-kiiv" tvg-name="Суспільне Київ",Суспільне Київ
+http://138.201.201.47//playlist.php?id=suspilne-kiiv
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="ua-kultura" tvg-name="Суспільне Культура",Суспільне Культура
+http://138.201.201.47//playlist.php?id=ua-kultura
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="viasat_kino" tvg-name="Viasat Kino",Viasat Kino
+http://138.201.201.47//playlist.php?id=viasat_kino
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="viasat_action" tvg-name="Viasat Kino Action",Viasat Kino Action
+http://138.201.201.47//playlist.php?id=viasat_action
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="viasat_comedy" tvg-name="Viasat Kino Comedy",Viasat Kino Comedy
+http://138.201.201.47//playlist.php?id=viasat_comedy
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="viasat_world" tvg-name="Viasat Kino World",Viasat Kino World
+http://138.201.201.47//playlist.php?id=viasat_world
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="4ever-theater-hd" tvg-name="4ever Theater HD",4ever Theater HD
+http://138.201.201.47//playlist.php?id=4ever-theater-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="4ever-drama-hd" tvg-name="4ever Drama HD",4ever Drama HD
+http://138.201.201.47//playlist.php?id=4ever-drama-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="4ever-cinema-hd" tvg-name="4ever Cinema HD",4ever Cinema HD
+http://138.201.201.47//playlist.php?id=4ever-cinema-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="kinosweet" tvg-name="Kinosweet",Kinosweet
+http://138.201.201.47//playlist.php?id=kinosweet
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="nashe-ulyublene-kino-ua" tvg-name="Наше улюблене кіно UA",Наше улюблене кіно UA
+http://138.201.201.47//playlist.php?id=nashe-ulyublene-kino-ua
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="enter-film" tvg-name="Enter-фільм",Enter-фільм
+http://138.201.201.47//playlist.php?id=enter-film
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="enter-film-hd" tvg-name="Enter-фільм HD",Enter-фільм HD
+http://138.201.201.47//playlist.php?id=enter-film-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="unian" tvg-name="УНІАН.Серіал",УНІАН.Серіал
+http://138.201.201.47//playlist.php?id=unian
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="unian-hd" tvg-name="УНІАН.Серіал HD",УНІАН.Серіал HD
+http://138.201.201.47//playlist.php?id=unian-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="mi-ukrainaplus" tvg-name="Ми - Україна+",Ми - Україна+
+http://138.201.201.47//playlist.php?id=mi-ukrainaplus
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="bigudi" tvg-name="Бігуді",Бігуді
+http://138.201.201.47//playlist.php?id=bigudi
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="bigudi-hd" tvg-name="Бігуді HD",Бігуді HD
+http://138.201.201.47//playlist.php?id=bigudi-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="sonce" tvg-name="Сонце",Сонце
+http://138.201.201.47//playlist.php?id=sonce
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="super_plus" tvg-name="Super+",Super+
+http://138.201.201.47//playlist.php?id=super_plus
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="k1" tvg-name="К1",К1
+http://138.201.201.47//playlist.php?id=k1
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="k1-hd" tvg-name="К1 HD",К1 HD
+http://138.201.201.47//playlist.php?id=k1-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="k2" tvg-name="К2",К2
+http://138.201.201.47//playlist.php?id=k2
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="k2-hd" tvg-name="К2 HD",К2 HD
+http://138.201.201.47//playlist.php?id=k2-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="tlc-hd" tvg-name="TLC HD",TLC HD
+http://138.201.201.47//playlist.php?id=tlc-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="oce-hd" tvg-name="Оце HD",Оце HD
+http://138.201.201.47//playlist.php?id=oce-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="kvartal_int" tvg-name="Kvartal TV HD",Kvartal TV HD
+http://138.201.201.47//playlist.php?id=kvartal_int
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="zoom" tvg-name="Zoom",Zoom
+http://138.201.201.47//playlist.php?id=zoom
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="zoom-hd" tvg-name="Zoom HD",Zoom HD
+http://138.201.201.47//playlist.php?id=zoom-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="svitlo-hd" tvg-name="Світло HD",Світло HD
+http://138.201.201.47//playlist.php?id=svitlo-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="discovery-channel-hd" tvg-name="Discovery Channel HD",Discovery Channel HD
+http://138.201.201.47//playlist.php?id=discovery-channel-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="travelchannel" tvg-name="Travel Channel HD",Travel Channel HD
+http://138.201.201.47//playlist.php?id=travelchannel
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="mega-hd" tvg-name="Мега HD",Мега HD
+http://138.201.201.47//playlist.php?id=mega-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="ribalka-hd" tvg-name="Рибалка HD",Рибалка HD
+http://138.201.201.47//playlist.php?id=ribalka-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="svit_plus" tvg-name="Світ+",Світ+
+http://138.201.201.47//playlist.php?id=svit_plus
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="continent-e" tvg-name="Континент E",Континент E
+http://138.201.201.47//playlist.php?id=continent-e
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="utravel" tvg-name="UTravel",UTravel
+http://138.201.201.47//playlist.php?id=utravel
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="eko-tb" tvg-name="ECO TV",ECO TV
+http://138.201.201.47//playlist.php?id=eko-tb
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="mashina_chasu" tvg-name="Машина Часу",Машина Часу
+http://138.201.201.47//playlist.php?id=mashina_chasu
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="6-sotok" tvg-name="6 соток",6 соток
+http://138.201.201.47//playlist.php?id=6-sotok
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="fauna" tvg-name="Фауна",Фауна
+http://138.201.201.47//playlist.php?id=fauna
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="terra" tvg-name="Терра",Терра
+http://138.201.201.47//playlist.php?id=terra
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="nauka" tvg-name="Наука",Наука
+http://138.201.201.47//playlist.php?id=nauka
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="dacha-hd" tvg-name="Дача HD",Дача HD
+http://138.201.201.47//playlist.php?id=dacha-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="trofey-hd" tvg-name="Трофей HD",Трофей HD
+http://138.201.201.47//playlist.php?id=trofey-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="food-network" tvg-name="Food Network",Food Network
+http://138.201.201.47//playlist.php?id=food-network
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="horsetv" tvg-name="Horse TV",Horse TV
+http://138.201.201.47//playlist.php?id=horsetv
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="english-club-tv" tvg-name="English Club TV",English Club TV
+http://138.201.201.47//playlist.php?id=english-club-tv
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="lang-lab" tvg-name="LangLab",LangLab
+http://138.201.201.47//playlist.php?id=lang-lab
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="piksel" tvg-name="Пiксель",Пiксель
+http://138.201.201.47//playlist.php?id=piksel
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="piksel-hd" tvg-name="Пiксель HD",Пiксель HD
+http://138.201.201.47//playlist.php?id=piksel-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="niki-junior" tvg-name="NIKI Junior",NIKI Junior
+http://138.201.201.47//playlist.php?id=niki-junior
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="niki-kids" tvg-name="NIKI Kids",NIKI Kids
+http://138.201.201.47//playlist.php?id=niki-kids
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="plyus-plyus" tvg-name="Плюс Плюс",Плюс Плюс
+http://138.201.201.47//playlist.php?id=plyus-plyus
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="plyus-plyus-hd" tvg-name="Плюс Плюс HD",Плюс Плюс HD
+http://138.201.201.47//playlist.php?id=plyus-plyus-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="lale" tvg-name="Lale",Lale
+http://138.201.201.47//playlist.php?id=lale
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="setanta-ukraine" tvg-name="Setanta Ukraine",Setanta Ukraine
+http://138.201.201.47//playlist.php?id=setanta-ukraine
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="setanta-ukraine-hd" tvg-name="Setanta Ukraine HD",Setanta Ukraine HD
+http://138.201.201.47//playlist.php?id=setanta-ukraine-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="setantaplus-ukraine-hd" tvg-name="Setanta+ Ukraine HD",Setanta+ Ukraine HD
+http://138.201.201.47//playlist.php?id=setantaplus-ukraine-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="suspilne-sport" tvg-name="Суспільне Спорт",Суспільне Спорт
+http://138.201.201.47//playlist.php?id=suspilne-sport
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="upl-tv-hd" tvg-name="UPL.TV HD",UPL.TV HD
+http://138.201.201.47//playlist.php?id=upl-tv-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="muzvar-hd" tvg-name="Muzvar HD",Muzvar HD
+http://138.201.201.47//playlist.php?id=muzvar-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="4ever-music-hd" tvg-name="4ever Music HD",4ever Music HD
+http://138.201.201.47//playlist.php?id=4ever-music-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="ua-music-hd" tvg-name="UA.Music HD",UA.Music HD
+http://138.201.201.47//playlist.php?id=ua-music-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="eu-music-hd" tvg-name="EU.Music HD",EU.Music HD
+http://138.201.201.47//playlist.php?id=eu-music-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="black" tvg-name="Black",Black
+http://138.201.201.47//playlist.php?id=black
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="nashe-retro" tvg-name="Наше Ретро",Наше Ретро
+http://138.201.201.47//playlist.php?id=nashe-retro
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="nashe-music-hd" tvg-name="Наше music HD",Наше music HD
+http://138.201.201.47//playlist.php?id=nashe-music-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="megogo-live-hd" tvg-name="Megogo Live HD",Megogo Live HD
+http://138.201.201.47//playlist.php?id=megogo-live-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="inrating-tv-hd" tvg-name="InRating TV HD",InRating TV HD
+http://138.201.201.47//playlist.php?id=inrating-tv-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="happy-radio" tvg-name="Happy Radio",Happy Radio
+http://138.201.201.47//playlist.php?id=happy-radio
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="24-ukraina-hd" tvg-name="24 канал",24 канал
+http://138.201.201.47//playlist.php?id=24-ukraina-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="pryamiy-hd" tvg-name="Прямий HD",Прямий HD
+http://138.201.201.47//playlist.php?id=pryamiy-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="espreso-tv" tvg-name="Eспресо TV",Eспресо TV
+http://138.201.201.47//playlist.php?id=espreso-tv
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="trk-kiiv" tvg-name="Київ 24",Київ 24
+http://138.201.201.47//playlist.php?id=trk-kiiv
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="5-kanal-ukraina" tvg-name="5 канал Україна",5 канал Україна
+http://138.201.201.47//playlist.php?id=5-kanal-ukraina
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="5-kanal-ukraina-hd" tvg-name="5 канал Україна HD",5 канал Україна HD
+http://138.201.201.47//playlist.php?id=5-kanal-ukraina-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="nastoyaschee-vremya-hd" tvg-name="Настоящее время",Настоящее время
+http://138.201.201.47//playlist.php?id=nastoyaschee-vremya-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="armiya-tv" tvg-name="Армія TV",Армія TV
+http://138.201.201.47//playlist.php?id=armiya-tv
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="freedom" tvg-name="FREEДОМ",FREEДОМ
+http://138.201.201.47//playlist.php?id=freedom
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="tvp_world" tvg-name="TVP World",TVP World
+http://138.201.201.47//playlist.php?id=tvp_world
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="deutsche-welle" tvg-name="DW",DW
+http://138.201.201.47//playlist.php?id=deutsche-welle
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="belsattv" tvg-name="Belsat TV",Belsat TV
+http://138.201.201.47//playlist.php?id=belsattv
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="france24" tvg-name="France 24",France 24
+http://138.201.201.47//playlist.php?id=france24
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="pershiy-zahidniy" tvg-name="Перший Західний",Перший Західний
+http://138.201.201.47//playlist.php?id=pershiy-zahidniy
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="tva" tvg-name="ТВА",ТВА
+http://138.201.201.47//playlist.php?id=tva
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="pravda_lviv" tvg-name="Правда ТУТ Львів",Правда ТУТ Львів
+http://138.201.201.47//playlist.php?id=pravda_lviv
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="mtm" tvg-name="МТМ",МТМ
+http://138.201.201.47//playlist.php?id=mtm
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="d1hd" tvg-name="D1 HD",D1 HD
+http://138.201.201.47//playlist.php?id=d1hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="atr" tvg-name="ATR",ATR
+http://138.201.201.47//playlist.php?id=atr
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="vita" tvg-name="Віта ТБ",Віта ТБ
+http://138.201.201.47//playlist.php?id=vita
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="dniprotv" tvg-name="Дніпро TV",Дніпро TV
+http://138.201.201.47//playlist.php?id=dniprotv
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="otb-galichina" tvg-name="ОТБ Галичина",ОТБ Галичина
+http://138.201.201.47//playlist.php?id=otb-galichina
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="rai" tvg-name="РАІ",РАІ
+http://138.201.201.47//playlist.php?id=rai
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="suspilne-vinnicya" tvg-name="Суспільне Вінниця",Суспільне Вінниця
+http://138.201.201.47//playlist.php?id=suspilne-vinnicya
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="suspilne-dnipro" tvg-name="Суспільне Дніпро",Суспільне Дніпро
+http://138.201.201.47//playlist.php?id=suspilne-dnipro
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="suspilne-donbas" tvg-name="Суспільне Донбас",Суспільне Донбас
+http://138.201.201.47//playlist.php?id=suspilne-donbas
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="suspilne-zhitomir" tvg-name="Суспільне Житомир",Суспільне Житомир
+http://138.201.201.47//playlist.php?id=suspilne-zhitomir
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="suspilne-zaporizhzhya" tvg-name="Суспільне Запоріжжя",Суспільне Запоріжжя
+http://138.201.201.47//playlist.php?id=suspilne-zaporizhzhya
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="suspilne-ivano-frankivsk" tvg-name="Суспільне Івано-Франківськ",Суспільне Івано-Франківськ
+http://138.201.201.47//playlist.php?id=suspilne-ivano-frankivsk
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="suspilne-krim" tvg-name="Суспільне Крим",Суспільне Крим
+http://138.201.201.47//playlist.php?id=suspilne-krim
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="suspilne-kropivnickiy" tvg-name="Суспільне Кропивницький",Суспільне Кропивницький
+http://138.201.201.47//playlist.php?id=suspilne-kropivnickiy
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="suspilne-luck" tvg-name="Суспільне Луцьк",Суспільне Луцьк
+http://138.201.201.47//playlist.php?id=suspilne-luck
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="suspilne-lviv" tvg-name="Суспільне Львів",Суспільне Львів
+http://138.201.201.47//playlist.php?id=suspilne-lviv
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="suspilne-mikolaiv" tvg-name="Суспільне Миколаїв",Суспільне Миколаїв
+http://138.201.201.47//playlist.php?id=suspilne-mikolaiv
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="suspilne-odesa" tvg-name="Суспільне Одеса",Суспільне Одеса
+http://138.201.201.47//playlist.php?id=suspilne-odesa
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="suspilne-poltava" tvg-name="Суспільне Полтава",Суспільне Полтава
+http://138.201.201.47//playlist.php?id=suspilne-poltava
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="suspilne-rivne" tvg-name="Суспільне Рівне",Суспільне Рівне
+http://138.201.201.47//playlist.php?id=suspilne-rivne
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="suspilne-sumi" tvg-name="Суспільне Суми",Суспільне Суми
+http://138.201.201.47//playlist.php?id=suspilne-sumi
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="suspilne-ternopil" tvg-name="Суспільне Тернопіль",Суспільне Тернопіль
+http://138.201.201.47//playlist.php?id=suspilne-ternopil
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="suspilne-uzhgorod" tvg-name="Суспільне Ужгород",Суспільне Ужгород
+http://138.201.201.47//playlist.php?id=suspilne-uzhgorod
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="suspilne-harkiv" tvg-name="Суспільне Харків",Суспільне Харків
+http://138.201.201.47//playlist.php?id=suspilne-harkiv
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="suspilne-herson" tvg-name="Суспільне Херсон",Суспільне Херсон
+http://138.201.201.47//playlist.php?id=suspilne-herson
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="suspilne-hmelnickiy" tvg-name="Суспільне Хмельницький",Суспільне Хмельницький
+http://138.201.201.47//playlist.php?id=suspilne-hmelnickiy
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="suspilne-cherkasi" tvg-name="Суспільне Черкаси",Суспільне Черкаси
+http://138.201.201.47//playlist.php?id=suspilne-cherkasi
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="suspilne-chernivtsi" tvg-name="Суспільне Чернівці",Суспільне Чернівці
+http://138.201.201.47//playlist.php?id=suspilne-chernivtsi
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="suspilne-chernigiv" tvg-name="Суспільне Чернігів",Суспільне Чернігів
+http://138.201.201.47//playlist.php?id=suspilne-chernigiv
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="33-kanal" tvg-name="33 канал",33 канал
+http://138.201.201.47//playlist.php?id=33-kanal
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="tv7plus-proskuriv" tvg-name="TV7+ Проскурів",TV7+ Проскурів
+http://138.201.201.47//playlist.php?id=tv7plus-proskuriv
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="pershiy-podilskiy" tvg-name="Перший Подільський",Перший Подільський
+http://138.201.201.47//playlist.php?id=pershiy-podilskiy
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="konkurent" tvg-name="Конкурент TV",Конкурент TV
+http://138.201.201.47//playlist.php?id=konkurent
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="mart" tvg-name="Март",Март
+http://138.201.201.47//playlist.php?id=mart
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="myrhorod" tvg-name="Миргород",Миргород
+http://138.201.201.47//playlist.php?id=myrhorod
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="vidikon" tvg-name="Відікон",Відікон
+http://138.201.201.47//playlist.php?id=vidikon
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="vizit" tvg-name="Візит",Візит
+http://138.201.201.47//playlist.php?id=vizit
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="ntk" tvg-name="Коломия НТК",Коломия НТК
+http://138.201.201.47//playlist.php?id=ntk
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="dim" tvg-name="Дім",Дім
+http://138.201.201.47//playlist.php?id=dim
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="fashion-tv-hd" tvg-name="Fashion TV HD",Fashion TV HD
+http://138.201.201.47//playlist.php?id=fashion-tv-hd
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="nadiya" tvg-name="Надія",Надія
+http://138.201.201.47//playlist.php?id=nadiya
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="svarozhichi" tvg-name="Сварожичи",Сварожичи
+http://138.201.201.47//playlist.php?id=svarozhichi
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="karavan-tv" tvg-name="Караван ТВ",Караван ТВ
+http://138.201.201.47//playlist.php?id=karavan-tv
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="milady-tv" tvg-name="Milady TV",Milady TV
+http://138.201.201.47//playlist.php?id=milady-tv
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="tvoya-para" tvg-name="Твоя Пара",Твоя Пара
+http://138.201.201.47//playlist.php?id=tvoya-para
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="tvp_polonia" tvg-name="TVP Polonia",TVP Polonia
+http://138.201.201.47//playlist.php?id=tvp_polonia
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="luxfm" tvg-name="LuxFM",LuxFM
+http://138.201.201.47//playlist.php?id=luxfm
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="maximum" tvg-name="Maximum",Maximum
+http://138.201.201.47//playlist.php?id=maximum
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="nostalgie" tvg-name="Nostalgie",Nostalgie
+http://138.201.201.47//playlist.php?id=nostalgie
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="hitfm" tvg-name="Хіт FM",Хіт FM
+http://138.201.201.47//playlist.php?id=hitfm
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="nashe_radio" tvg-name="Наше Радіо",Наше Радіо
+http://138.201.201.47//playlist.php?id=nashe_radio
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="nrj" tvg-name="NRJ",NRJ
+http://138.201.201.47//playlist.php?id=nrj
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="kiss_fm" tvg-name="Kiss FM",Kiss FM
+http://138.201.201.47//playlist.php?id=kiss_fm
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="djfm" tvg-name="DJFM",DJFM
+http://138.201.201.47//playlist.php?id=djfm
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="radio_relax" tvg-name="Radio Relax",Radio Relax
+http://138.201.201.47//playlist.php?id=radio_relax
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="melodia_fm" tvg-name="Мелодія FM",Мелодія FM
+http://138.201.201.47//playlist.php?id=melodia_fm
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="shlyagerfm" tvg-name="Шлягер FM",Шлягер FM
+http://138.201.201.47//playlist.php?id=shlyagerfm
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="radio_roks" tvg-name="Radio Roks",Radio Roks
+http://138.201.201.47//playlist.php?id=radio_roks
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="powerfm" tvg-name="PowerFM",PowerFM
+http://138.201.201.47//playlist.php?id=powerfm
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="radio_bayraktar" tvg-name="Радіо Байрактар",Радіо Байрактар
+http://138.201.201.47//playlist.php?id=radio_bayraktar
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="radio_jazz" tvg-name="Radio Jazz",Radio Jazz
+http://138.201.201.47//playlist.php?id=radio_jazz
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="classic_radio" tvg-name="Classic Radio",Classic Radio
+http://138.201.201.47//playlist.php?id=classic_radio
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="radio_piatnica_disco" tvg-name="Радіо П'ятниця Disco",Радіо П'ятниця Disco
+http://138.201.201.47//playlist.php?id=radio_piatnica_disco
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="avtoradio_fm" tvg-name="АвтоРадіо",АвтоРадіо
+http://138.201.201.47//playlist.php?id=avtoradio_fm
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="lounge_fm" tvg-name="Lounge FM",Lounge FM
+http://138.201.201.47//playlist.php?id=lounge_fm
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="lounge_fm_terrace" tvg-name="Lounge FM Terrace",Lounge FM Terrace
+http://138.201.201.47//playlist.php?id=lounge_fm_terrace
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="lounge_fm_acoustic" tvg-name="Lounge FM Acoustic",Lounge FM Acoustic
+http://138.201.201.47//playlist.php?id=lounge_fm_acoustic
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="lounge_fm_chill_out" tvg-name="Lounge FM Chill Out",Lounge FM Chill Out
+http://138.201.201.47//playlist.php?id=lounge_fm_chill_out
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="radio_tisa_fm" tvg-name="Тиса FM",Тиса FM
+http://138.201.201.47//playlist.php?id=radio_tisa_fm
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="kyiv_fm" tvg-name="Київ FM",Київ FM
+http://138.201.201.47//playlist.php?id=kyiv_fm
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="sunfm" tvg-name="Sun FM",Sun FM
+http://138.201.201.47//playlist.php?id=sunfm
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="businessradio" tvg-name="Business Radio",Business Radio
+http://138.201.201.47//playlist.php?id=businessradio
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="radio_promin" tvg-name="Радіо Промінь",Радіо Промінь
+http://138.201.201.47//playlist.php?id=radio_promin
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="armiya_fm" tvg-name="Армія FM",Армія FM
+http://138.201.201.47//playlist.php?id=armiya_fm
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="radio_zakarpattya" tvg-name="Радіо Закарпаття",Радіо Закарпаття
+http://138.201.201.47//playlist.php?id=radio_zakarpattya
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="mariya_fm" tvg-name="Радіо Марія",Радіо Марія
+http://138.201.201.47//playlist.php?id=mariya_fm
+#EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="radio_golos_nadii" tvg-name="Голос Надії",Голос Надії
+http://138.201.201.47//playlist.php?id=radio_golos_nadii
