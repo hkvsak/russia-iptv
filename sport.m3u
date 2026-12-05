@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"
-#EXTINF:-1,🛠Ревизия №-1 🚦01.12.2026|18-00|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🛠🚦05.12.2026|08-40|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 #EXTINF:-1 group-title="SPORT 🏆",X-Stream
@@ -19,6 +19,22 @@ http://178.134.1.158:8081/eurosport/index.m3u8?token=tva.in.ua
 http://45.132.87.69:8080/match/index.m3u8
 #EXTINF:-1 group-title="SPORT 🏆",Матч ТВ
 http://5.188.221.43:8080/play/match
+#EXTINF:-1 group-title="SPORT 🏆",МАТЧ! ФУТБОЛ 1 HD
+http://212.42.102.51:802/play/matchfutbol1hd
+#EXTINF:-1 group-title="SPORT 🏆",МАТЧ! ФУТБОЛ 2 HD
+http://212.42.102.51:802/play/matchfutbol2hd
+#EXTINF:-1 group-title="SPORT 🏆",МАТЧ! ФУТБОЛ 3 HD
+http://212.42.102.51:802/play/matchfutbol3hd
+#EXTINF:-1 group-title="SPORT 🏆",Матч Арена
+http://212.42.102.51:802/play/match_arena_hls
+#EXTINF:-1 group-title="SPORT 🏆",Матч Боец
+http://212.42.102.51:802/play/match_boetz_hls
+#EXTINF:-1 group-title="SPORT 🏆",Матч Игра
+http://212.42.102.51:802/play/match_igra_hls
+#EXTINF:-1 group-title="SPORT 🏆",Матч Страна
+http://212.42.102.51:802/play/match_strana_hls
+#EXTINF:-1 group-title="SPORT 🏆",Матч ТВ HD
+http://212.42.102.51:802/play/matchhd_hls
 #EXTINF:-1 group-title="SPORT 🏆",Match_Football_1_HD
 http://31.148.5.241:80/Match_Football_1_HD/index.m3u8
 #EXTINF:-1 group-title="SPORT 🏆",Match_Football_2_HD
@@ -123,52 +139,6 @@ http://99.27.51.147:8080/BeinSport3/index.m3u8
 http://99.27.51.147:8080/EuroSport/index.m3u8
 
 
-#EXTINF:-1 group-title="LLC G&G-Telecom",Матч ТВ
-http://195.64.140.147:10003/993
-#EXTINF:-1 group-title="LLC G&G-Telecom",Матч Арена
-http://195.64.140.147:10096/96
-#EXTINF:-1 group-title="LLC G&G-Telecom",Матч Боец
-http://195.64.140.147:10097/97
-#EXTINF:-1 group-title="LLC G&G-Telecom",Sport 5
-http://195.64.140.147:10098/98
-#EXTINF:-1 group-title="LLC G&G-Telecom",Матч Страна
-http://195.64.140.147:10099/99
-#EXTINF:-1 group-title="LLC G&G-Telecom",Матч Футбол 1 HD
-http://195.64.140.147:10100/100
-#EXTINF:-1 group-title="LLC G&G-Telecom",Матч Футбол 2 HD
-http://195.64.140.147:10101/101
-#EXTINF:-1 group-title="LLC G&G-Telecom",Матч Футбол 3 HD
-http://195.64.140.147:10102/102
-#EXTINF:-1 group-title="LLC G&G-Telecom",Матч Премьер HD
-http://195.64.140.147:10103/99103
-#EXTINF:-1 group-title="LLC G&G-Telecom",Матч Планета
-http://195.64.140.147:10104/104
-#EXTINF:-1 group-title="LLC G&G-Telecom",Матч HD
-http://195.64.140.147:10105/105
-#EXTINF:-1 group-title="LLC G&G-Telecom",TRT Sport
-http://195.64.140.147:10106/106
-#EXTINF:-1 group-title="LLC G&G-Telecom",Футбол
-http://195.64.140.147:10107/107
-#EXTINF:-1 group-title="LLC G&G-Telecom",КХЛ ТВ
-http://195.64.140.147:10108/108
-#EXTINF:-1 group-title="LLC G&G-Telecom",КХЛ ТВ HD
-http://195.64.140.147:10109/109
-#EXTINF:-1 group-title="LLC G&G-Telecom",MMA-TV
-http://195.64.140.147:10110/110
-#EXTINF:-1 group-title="LLC G&G-Telecom",Мир Баскетболла
-http://195.64.140.147:10111/111
-#EXTINF:-1 group-title="LLC G&G-Telecom",Extreme Sort Channel
-http://195.64.140.147:10112/112
-#EXTINF:-1 group-title="LLC G&G-Telecom",Viasat Sort
-http://195.64.140.147:10113/113
-#EXTINF:-1 group-title="LLC G&G-Telecom",Eurosport 1 HD
-http://195.64.140.147:10114/114
-#EXTINF:-1 group-title="LLC G&G-Telecom",Eurosport 2 HD
-http://195.64.140.147:10115/115
-#EXTINF:-1 group-title="LLC G&G-Telecom",Ziggo Golf
-http://195.64.140.147:10116/116
-
-
 EXTINF:-1 group-title="SPORT 🏆",SPORT TV 1 HD-meo
 http://188.115.15.121:8000/play/a03g
 #EXTINF:-1 group-title="SPORT 🏆",SPORT TV 2 HD-meo
@@ -260,22 +230,6 @@ http://141.94.193.53:80/Eurosport_1_HD/index.m3u8
 #EXTINF:-1 group-title="SPORT 🏆",Eurosport 2 HD
 http://141.94.193.53:80/Eurosport_2_HD/index.m3u8
 
-#EXTINF:-1 group-title="Uplink (VPN)",KHL Prime
-https://fs.uplink.kz/khl_prime/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",KHL
-https://fs.uplink.kz/telekanal_khl/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Матч ТВ
-https://fs.uplink.kz/match/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Матч! Планета
-https://fs.uplink.kz/match_planeta/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Viasat Sports
-https://fs.uplink.kz/viju_sport/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",MMA-TV
-https://fs.uplink.kz/mma/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Etreme sports
-https://fs.uplink.kz/extreme_sports/mono.m3u8?token=onlinetv2
-#EXTINF:-1 group-title="Uplink (VPN)",Qazsport HD
-https://fs.uplink.kz/qazsport_hd/mono.m3u8?token=onlinetv2
 
 #EXTINF:-1 group-title="SPORT 🏆",Sport 1 SK HD
 http://193.33.39.108:9001/play/a02f
@@ -287,6 +241,42 @@ http://193.33.39.108:9008/play/a01d
 http://193.33.39.108:9000/play/a04d
 #EXTINF:-1 group-title="SPORT 🏆",DIGI Sport 2 HD RO
 http://193.33.39.108:9000/play/a04e
+#EXTINF:-1 group-title="SPORT 🏆",PREMIERSPRT1 HD EN
+http://31.43.191.125:8080/restream/restream/1685
+#EXTINF:-1 group-title="SPORT 🏆",Eurosport 1_HD EN
+http://31.43.191.125:8080/restream/restream/1684
+#EXTINF:-1 group-title="SPORT 🏆",Eurosport 2_HD EN
+http://31.43.191.125:8080/restream/restream/1686
+#EXTINF:-1 group-title="SPORT 🏆",TNT SPORTS 1 HD EN
+http://31.43.191.125:8080/restream/restream/1687
+#EXTINF:-1 group-title="SPORT 🏆",TNT SPORTS 3 HD EN
+http://31.43.191.125:8080/restream/restream/1689
+#EXTINF:-1 group-title="SPORT 🏆",TNT SPORTS 4 HD EN
+http://31.43.191.125:8080/restream/restream/1710
+#EXTINF:-1 group-title="SPORT 🏆", ESPN 
+http://31.43.191.125:8080/restream/restream/1727
+#EXTINF:-1 group-title="SPORT 🏆",Sky Sports golf
+http://31.43.191.125:8080/restream/restream/1669
+#EXTINF:-1 group-title="SPORT 🏆",Sky Sports mix
+http://31.43.191.125:8080/restream/restream/1670
+#EXTINF:-1 group-title="SPORT 🏆",Sky Sports football HD
+http://31.43.191.125:8080/restream/restream/1671
+#EXTINF:-1 group-title="SPORT 🏆",Sky Sports cricket
+http://31.43.191.125:8080/restream/restream/1673
+#EXTINF:-1 group-title="SPORT 🏆",Sky Sports HD EN
+http://31.43.191.125:8080/restream/restream/1674
+#EXTINF:-1 group-title="SPORT 🏆",Sky Sports racing EN HD
+http://31.43.191.125:8080/restream/restream/1676
+#EXTINF:-1 group-title="SPORT 🏆",Sky Sports EN HD
+http://31.43.191.125:8080/restream/restream/1677
+#EXTINF:-1 group-title="SPORT 🏆",FOX NFL EN HD
+http://31.43.191.125:8080/restream/restream/1675
+#EXTINF:-1 group-title="SPORT 🏆",HUB SPORTS 3
+http://31.43.191.125:8080/restream/restream/1679
+#EXTINF:-1 group-title="SPORT 🏆",HUB SPORTS 4
+http://31.43.191.125:8080/restream/restream/1680
+#EXTINF:-1 group-title="SPORT 🏆",BILLIARDS EN
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=297
 
 #EXTINF:-1 group-title="ТЕСТ-04-11",KHL
 http://85.117.61.84/khl/index.m3u8
