@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"
-#EXTINF:-1,🛠🚦05.12.2026|08-40|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🛠🚦05.12.2026|11-30|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 
@@ -560,32 +560,6 @@ http://live.al-zahratv.com/live/playlist.m3u8
 https://live.ishiacloud.com/hls/1d6e10dc-7bfc-4abb-9bb3-0dfe80b3d7df_720p.m3u8
 #EXTINF:-1 group-title="Азербайджан 🇦🇿",STAR TV
 http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8
-#EXTINF:-1 group-title="Азербайджан 🇦🇿",ANEWZ
-http://176.65.146.189:8701/play/a0a6
-#EXTINF:-1 group-title="Азербайджан 🇦🇿",ATV Azerbaijan HD
-http://176.65.146.189:8701/play/a09m
-#EXTINF:-1 group-title="Азербайджан 🇦🇿",AZIYA TV
-http://176.65.146.189:8701/play/a0a5
-#EXTINF:-1 group-title="Азербайджан 🇦🇿",AzTV HD
-http://176.65.146.189:8701/play/a09i
-#EXTINF:-1 group-title="Азербайджан 🇦🇿",Xəzər TV HD
-http://176.65.146.189:8701/play/a09n
-#EXTINF:-1 group-title="Азербайджан 🇦🇿",SPACE TV HD
-http://176.65.146.189:8701/play/a09p
-#EXTINF:-1 group-title="Азербайджан 🇦🇿",Mədəniyyət TV HD
-http://176.65.146.189:8701/play/a09k
-#EXTINF:-1 group-title="Азербайджан 🇦🇿",GünAZ TV HD
-http://176.65.146.189:8701/play/a09x
-#EXTINF:-1 group-title="Азербайджан 🇦🇿",Azad Azərbaycan TV HD
-http://176.65.146.189:8701/play/a09m
-#EXTINF:-1 group-title="Азербайджан 🇦🇿",Idman Azərbaycan TV HD
-http://176.65.146.189:8701/play/a09j
-#EXTINF:-1 group-title="Азербайджан 🇦🇿",BAKU TV
-http://176.65.146.189:8701/play/a09t
-#EXTINF:-1 group-title="Азербайджан 🇦🇿",CBC Azerbaijan TV HD
-http://176.65.146.189:8701/play/a09g
-#EXTINF:-1 group-title="Азербайджан 🇦🇿",CBC Sport TV HD
-http://176.65.146.189:8701/play/a09h
 #EXTINF:-1 group-title="Азербайджан 🇦🇿",IDMAN TV AZ
 http://live.cdn-vizi.workers.dev/?ID=53
 #EXTINF:-1 group-title="Азербайджан 🇦🇿",ITV AZ
