@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"
-#EXTINF:-1,🚦❄️17.12.2026|09-40|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🚦❄️18.12.2026|11-10|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 #EXTINF:-1 group-title="SPORT 🏆",X-Stream
@@ -418,3 +418,34 @@ https://live.uspeh.my/8464/video.m3u8?token=JNbLLwxquHVfzGHP
 https://live.uspeh.my/8465/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 CUID="116" number="2" tvg-id="859" tvg-name="859" arc-timeshift="24" arc-time="24" catchup="shift" catchup-days="1" tvg-logo="https://icon.uspeh-bil.ru/icon/BOX%20Sportcast%20Live%209%20HD.png" group-title="Спорт",BOX SportCast Live 9 HD
 https://live.uspeh.my/8466/video.m3u8?token=JNbLLwxquHVfzGHP
+
+
+
+#EXTINF:-1 group-title="Antenna TV", Eurosport 1
+https://fr-01.smotret-televizor.sbs/live/C_1ovRmZoDQ5yaYV.m3u8
+#EXTINF:-1 group-title="Antenna TV", Eurosport 2
+https://fr-01.smotret-televizor.sbs/live/IQVufkg0D5tdOpEJ.m3u8
+#EXTINF:-1 group-title="Antenna TV", Setanta Sports 1
+https://fr-01.smotret-televizor.sbs/live/6NHvu4jEjKEUwVsZ.m3u8
+#EXTINF:-1 group-title="Antenna TV", Setanta Sports 2
+https://fr-01.smotret-televizor.sbs/live/V8q__taw0z-Txd1p.m3u8
+#EXTINF:-1 group-title="Antenna TV", Setanta Sports
+https://fr-01.smotret-televizor.sbs/live/oQS7Xwz5OB30EgdS.m3u8
+#EXTINF:-1 group-title="Antenna TV", Setanta Sports+
+https://fr-01.smotret-televizor.sbs/live/oWKLcA9Jh1E2pWT6.m3u8
+#EXTINF:-1 group-title="Antenna TV", Okko Эфир
+https://fr-01.smotret-televizor.sbs/live/RkH60GvcWLXsWPkI.m3u8
+#EXTINF:-1 group-title="Antenna TV", Окко.Спорт 2
+https://fr-01.smotret-televizor.sbs/live/Ay-_8Gy92G2EkRTU.m3u8
+#EXTINF:-1 group-title="Antenna TV", Матч! Футбол 1 HD
+https://fr-01.smotret-televizor.sbs/live/aeqvd35RU3T_Yy-M.m3u8
+#EXTINF:-1 group-title="Antenna TV", Матч! Футбол 2 HD
+https://fr-01.smotret-televizor.sbs/live/mzcUAcZtHzC4x7lf.m3u8
+#EXTINF:-1 group-title="Antenna TV", Матч! Футбол 3 HD
+https://fr-01.smotret-televizor.sbs/live/p9XTgSkmOpF84dJv.m3u8
+#EXTINF:-1 group-title="Antenna TV", Матч! Арена
+https://fr-01.smotret-televizor.sbs/live/LzSzxwSmUe-j0SN2.m3u8
+#EXTINF:-1 group-title="Antenna TV", Матч! Страна
+https://fr-01.smotret-televizor.sbs/live/Q4_YkTfCeHt6JZ3s.m3u8
+#EXTINF:-1 group-title="Antenna TV", Матч! Планета
+https://fr-01.smotret-televizor.sbs/live/s6r3h91ErGjI6qKh.m3u8

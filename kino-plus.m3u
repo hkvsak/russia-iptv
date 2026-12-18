@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"
-#EXTINF:-1,🚦❄️17.12.2026|10-00|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🚦❄️18.12.2026|11-10|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 
@@ -1762,3 +1762,29 @@ https://live.uspeh.my/9080/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 https://live.uspeh.my/9071/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 tvg-id="Kernel TV Счастливого нового года HD" group-title="Киноканалы-test-2"  tvg-logo="https://icon.uspeh.my/icon/kernel_happy_new_year.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/9084/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP&type=ott" timeshift="3", Kernel TV Счастливого нового года HD
 https://live.uspeh.my/9084/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+
+
+#EXTINF:-1 group-title="Antenna TV", Detective Jam
+https://fr-01.smotret-televizor.sbs/live/p-cqWk86rLVF17B2.m3u8
+#EXTINF:-1 group-title="Antenna TV", FamilyJam
+https://fr-01.smotret-televizor.sbs/live/NXV3lf360dKhkUN1.m3u8
+#EXTINF:-1 group-title="Antenna TV", Про любовь
+https://fr-01.smotret-televizor.sbs/live/puwUgL7zA2qxHdNU.m3u8
+#EXTINF:-1 group-title="Antenna TV", Криминальное
+https://fr-01.smotret-televizor.sbs/live/gI1vV_BlyDNHvLpO.m3u8
+#EXTINF:-1 group-title="Antenna TV", Премиальное HD
+https://fr-01.smotret-televizor.sbs/live/_TE3bAx9C49A4J32.m3u8
+#EXTINF:-1 group-title="Antenna TV", Horror TV
+https://fr-01.smotret-televizor.sbs/live/1WENY5W45hRQ8t6X.m3u8
+#EXTINF:-1 group-title="Antenna TV", Наш кинопоказ
+https://fr-01.smotret-televizor.sbs/live/74DrOlHo82iXjIqI.m3u8
+#EXTINF:-1 group-title="Antenna TV", Хит
+https://fr-01.smotret-televizor.sbs/live/uaM502q58o5fxxDV.m3u8
+#EXTINF:-1 group-title="Antenna TV", Viju TV1000 Новелла HD
+https://fr-01.smotret-televizor.sbs/live/hWqzf4W6XfDIWdcW.m3u8
+#EXTINF:-1 group-title="Antenna TV", Scream
+https://fr-01.smotret-televizor.sbs/live/TDIgMZzXZbspS6cw.m3u8
+#EXTINF:-1 group-title="Antenna TV", Viasat Kino Comedy
+https://fr-01.smotret-televizor.sbs/live/h52MYt-8srKfJFwa.m3u8
+#EXTINF:-1 group-title="Antenna TV", Trash
+https://fr-01.smotret-televizor.sbs/live/VbRatVsGlwOWFf1c.m3u8

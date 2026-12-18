@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"
-#EXTINF:-1,🚦❄️17.12.2026|09-40|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🚦❄️18.12.2026|11-10|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 
@@ -937,3 +937,91 @@ http://85.117.61.84/fashion/index.m3u8
 http://85.117.61.84/arirang/index.m3u8
 #EXTINF:-1 group-title="ТЕСТ-04-11",bbc
 http://85.117.61.84/bbc/index.m3u8
+
+
+#EXTINF:-1 group-title="Antenna TV", Big Planet
+https://fr-01.smotret-televizor.sbs/live/0A5F1H2ScVUyC0wQ.m3u8
+#EXTINF:-1 group-title="Antenna TV", Живая природа 
+https://fr-01.smotret-televizor.sbs/live/cQATyJ8aeGhwyuST.m3u8
+#EXTINF:-1 group-title="Antenna TV", Viju+ Planet 
+https://fr-01.smotret-televizor.sbs/live/vL0ogbPiKB_xRadF.m3u8
+#EXTINF:-1 group-title="Antenna TV", Animal Planet 
+https://fr-01.smotret-televizor.sbs/live/UJw5brwLnWZ9MxSG.m3u8
+#EXTINF:-1 group-title="Antenna TV", Большая азия
+https://fr-01.smotret-televizor.sbs/live/W6PF30Kb3sCQkSXl.m3u8
+#EXTINF:-1 group-title="Antenna TV",Terra
+https://fr-01.smotret-televizor.sbs/live/cliK2l8GyMqv1zp7.m3u8
+#EXTINF:-1 group-title="Antenna TV", Приключения HD
+https://fr-01.smotret-televizor.sbs/live/A7xk9BdLY_vxj4_H.m3u8
+#EXTINF:-1 group-title="Antenna TV", H2
+https://fr-01.smotret-televizor.sbs/live/Mrupz_ZXDxg7Uly4.m3u8
+#EXTINF:-1 group-title="Antenna TV", Investigation Discovery
+https://fr-01.smotret-televizor.sbs/live/o2cIkL-GmTgbm4Xq.m3u8
+#EXTINF:-1 group-title="Antenna TV", Discovery Channel 
+https://fr-01.smotret-televizor.sbs/live/gTmafoL1ICE4TdJH.m3u8
+#EXTINF:-1 group-title="Antenna TV", Travel Channel
+https://fr-01.smotret-televizor.sbs/live/IFhbXNzuU_cN8dtp.m3u8
+#EXTINF:-1 group-title="Antenna TV", Animal Planet 
+https://fr-01.smotret-televizor.sbs/live/UJw5brwLnWZ9MxSG.m3u8
+#EXTINF:-1 group-title="Antenna TV", National Geographic
+https://fr-01.smotret-televizor.sbs/live/v3znGluDKYie_PTb.m3u8
+#EXTINF:-1 group-title="Antenna TV", Nat Geo Wild
+https://fr-01.smotret-televizor.sbs/live/9eD7ZRiubLh1wmIE.m3u8
+#EXTINF:-1 group-title="Antenna TV", Viasat Nature
+https://fr-01.smotret-televizor.sbs/live/dkX6l5d65ugNAdRB.m3u8
+#EXTINF:-1 group-title="Antenna TV", Орел і решка
+https://fr-01.smotret-televizor.sbs/live/-bc4aMuasibFzK1Y.m3u8
+#EXTINF:-1 group-title="Antenna TV", Мир наизнанку
+https://fr-01.smotret-televizor.sbs/live/ab-CgzO9cXgr3FUQ.m3u8
+#EXTINF:-1 group-title="Antenna TV", Detective Jam
+https://fr-01.smotret-televizor.sbs/live/p-cqWk86rLVF17B2.m3u8
+#EXTINF:-1 group-title="Antenna TV", FamilyJam
+https://fr-01.smotret-televizor.sbs/live/NXV3lf360dKhkUN1.m3u8
+#EXTINF:-1 group-title="Antenna TV", Про любовь
+https://fr-01.smotret-televizor.sbs/live/puwUgL7zA2qxHdNU.m3u8
+#EXTINF:-1 group-title="Antenna TV", Криминальное
+https://fr-01.smotret-televizor.sbs/live/gI1vV_BlyDNHvLpO.m3u8
+#EXTINF:-1 group-title="Antenna TV", Премиальное HD
+https://fr-01.smotret-televizor.sbs/live/_TE3bAx9C49A4J32.m3u8
+#EXTINF:-1 group-title="Antenna TV", Horror TV
+https://fr-01.smotret-televizor.sbs/live/1WENY5W45hRQ8t6X.m3u8
+#EXTINF:-1 group-title="Antenna TV", Наш кинопоказ
+https://fr-01.smotret-televizor.sbs/live/74DrOlHo82iXjIqI.m3u8
+#EXTINF:-1 group-title="Antenna TV", Хит
+https://fr-01.smotret-televizor.sbs/live/uaM502q58o5fxxDV.m3u8
+#EXTINF:-1 group-title="Antenna TV", Viju TV1000 Новелла HD
+https://fr-01.smotret-televizor.sbs/live/hWqzf4W6XfDIWdcW.m3u8
+#EXTINF:-1 group-title="Antenna TV", Scream
+https://fr-01.smotret-televizor.sbs/live/TDIgMZzXZbspS6cw.m3u8
+#EXTINF:-1 group-title="Antenna TV", Viasat Kino Comedy
+https://fr-01.smotret-televizor.sbs/live/h52MYt-8srKfJFwa.m3u8
+#EXTINF:-1 group-title="Antenna TV", Trash
+https://fr-01.smotret-televizor.sbs/live/VbRatVsGlwOWFf1c.m3u8
+#EXTINF:-1 group-title="Antenna TV", Eurosport 1
+https://fr-01.smotret-televizor.sbs/live/C_1ovRmZoDQ5yaYV.m3u8
+#EXTINF:-1 group-title="Antenna TV", Eurosport 2
+https://fr-01.smotret-televizor.sbs/live/IQVufkg0D5tdOpEJ.m3u8
+#EXTINF:-1 group-title="Antenna TV", Setanta Sports 1
+https://fr-01.smotret-televizor.sbs/live/6NHvu4jEjKEUwVsZ.m3u8
+#EXTINF:-1 group-title="Antenna TV", Setanta Sports 2
+https://fr-01.smotret-televizor.sbs/live/V8q__taw0z-Txd1p.m3u8
+#EXTINF:-1 group-title="Antenna TV", Setanta Sports
+https://fr-01.smotret-televizor.sbs/live/oQS7Xwz5OB30EgdS.m3u8
+#EXTINF:-1 group-title="Antenna TV", Setanta Sports+
+https://fr-01.smotret-televizor.sbs/live/oWKLcA9Jh1E2pWT6.m3u8
+#EXTINF:-1 group-title="Antenna TV", Okko Эфир
+https://fr-01.smotret-televizor.sbs/live/RkH60GvcWLXsWPkI.m3u8
+#EXTINF:-1 group-title="Antenna TV", Окко.Спорт 2
+https://fr-01.smotret-televizor.sbs/live/Ay-_8Gy92G2EkRTU.m3u8
+#EXTINF:-1 group-title="Antenna TV", Матч! Футбол 1 HD
+https://fr-01.smotret-televizor.sbs/live/aeqvd35RU3T_Yy-M.m3u8
+#EXTINF:-1 group-title="Antenna TV", Матч! Футбол 2 HD
+https://fr-01.smotret-televizor.sbs/live/mzcUAcZtHzC4x7lf.m3u8
+#EXTINF:-1 group-title="Antenna TV", Матч! Футбол 3 HD
+https://fr-01.smotret-televizor.sbs/live/p9XTgSkmOpF84dJv.m3u8
+#EXTINF:-1 group-title="Antenna TV", Матч! Арена
+https://fr-01.smotret-televizor.sbs/live/LzSzxwSmUe-j0SN2.m3u8
+#EXTINF:-1 group-title="Antenna TV", Матч! Страна
+https://fr-01.smotret-televizor.sbs/live/Q4_YkTfCeHt6JZ3s.m3u8
+#EXTINF:-1 group-title="Antenna TV", Матч! Планета
+https://fr-01.smotret-televizor.sbs/live/s6r3h91ErGjI6qKh.m3u8
