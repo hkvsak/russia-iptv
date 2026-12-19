@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"
-#EXTINF:-1,🚦❄️18.12.2026|20-00|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🚦❄️19.12.2026|11-40|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 
@@ -1630,6 +1630,70 @@ http://185.121.1.163:8083/Avto24/index.m3u8
 http://185.121.1.163:8083/OhotaRybalka/index.m3u8
 #EXTINF:-1 group-title="Tест-17-08",Navo
 http://185.121.1.163:8083/Navo/index.m3u8
+
+
+#EXTINF:-1 group-title="ТЕСТ-19-12",Amedia 1
+http://185.249.173.133:3333/play/a07i/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",TV XXI
+http://185.249.173.133:3333/play/a09n/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Zee Russia
+http://185.249.173.133:3333/play/a08y/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",FilmBox
+http://185.249.173.133:3333/play/a08s/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Star Cinema
+http://185.249.173.133:3333/play/a0a9/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Star Family
+http://185.249.173.133:3333/play/a0a8/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",viju TV1000
+http://185.249.173.133:3333/play/a0b2/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",viju TV1000 action
+http://185.249.173.133:3333/play/a0b1/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",viju TV1000 р
+http://185.249.173.133:3333/play/a0b0/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",viju+ Comedy
+http://185.249.173.133:3333/play/a073/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",viju+ Megahit
+http://185.249.173.133:3333/play/a0ao/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",viju+ Premiere
+http://185.249.173.133:3333/play/a071/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",viju+ Serial
+http://185.249.173.133:3333/play/a07c/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Кино 24
+http://185.249.173.133:3333/play/a09p/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Кино ТВ HD
+http://185.249.173.133:3333/play/a07a/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",НСТВ
+http://185.249.173.133:3333/play/a09r/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",viju+ Planet
+http://185.249.173.133:3333/play/a07b/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",viju Explore
+http://185.249.173.133:3333/play/a0b3/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",viju Nature
+http://185.249.173.133:3333/play/a0b5/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Наука
+http://185.249.173.133:3333/play/a09l/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Дикий
+http://185.249.173.133:3333/play/a0ak/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Живи активно HD
+http://185.249.173.133:3333/play/a08l/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Загородная жизнь
+http://185.249.173.133:3333/play/a07q/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Моя Планета
+http://185.249.173.133:3333/play/a09m/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Мужской
+http://185.249.173.133:3333/play/a07p/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Детский Мир
+http://185.249.173.133:3333/play/a07w/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Мульт
+http://185.249.173.133:3333/play/a09o/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Мультиландия
+http://185.249.173.133:3333/play/a0ae/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Матч ТВ
+http://185.249.173.133:3333/play/a0as/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",Sport Plus Kazakhstan
+http://185.249.173.133:3333/play/a0c0/index.m3u8
+#EXTINF:-1 group-title="ТЕСТ-19-12",QAZSPORT HD
+http://185.249.173.133:3333/play/a03j/index.m3u8
 
 
 #EXTINF:-1 group-title="TEST-29",cartoon_classic
