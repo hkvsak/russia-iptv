@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"
-#EXTINF:-1,🚦❄️20.12.2026|08-15|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🚦❄️20.12.2026|08-45|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 
@@ -5062,6 +5062,7 @@ https://kgtv.online/live/4y8tli9oj3/master.m3u8
 https://kgtv.online/live/c7rd14cojp/master.m3u8
 
 #EXTGRP:Кинозалы
+#EXTINF:0,Yosso TV Grand
 http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/Y-GRAND/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
 #EXTINF:0 tvg-id="elb481" catchup="flussonic" catchup-days="3" tvg-name="Yosso TV VHS" group-title="Кинозалы" tvg-logo="http://img.velestore.su/img/logos/yosso_tv/yosso-vhs.png",Yosso TV VHS
 #EXTGRP:Кинозалы
@@ -5136,4 +5137,4 @@ http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/Y-SSSR_4K/video.m3u8?token=bWF
 #EXTGRP:Кинозалы
 http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/Y-DISNEY/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
 #EXTINF:0 tvg-id="elb469" catchup="flussonic" catchup-days="3" tvg-name="Yosso TV Netflix" group-title="Кинозалы" tvg-logo="http://img.velestore.su/img/logos/yosso_tv/yosso-netflix.png",Yosso TV Netflix
-#EXTGRP:Кинозалы
+
