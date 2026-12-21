@@ -1,5 +1,5 @@
-#EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"
-#EXTINF:-1,🚦❄️19.12.2026|11-40|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"  
+#EXTINF:-1,🚦❄️21.12.2026|16-10|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 
@@ -248,3 +248,135 @@ https://live.uspeh.my/9237/video.m3u8?token=JNbLLwxquHVfzGHP
 https://live.uspeh.my/8768/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 CUID="116" number="2" tvg-id="1419" tvg-name="1419" arc-timeshift="72" arc-time="72" catchup="shift" catchup-days="3" tvg-logo="https://icon.uspeh-bil.ru/icon/kernel_tri_cota.png" group-title="Детские",Kernel TV Три кота HD
 https://live.uspeh.my/9086/video.m3u8?token=JNbLLwxquHVfzGHP
+
+
+
+#EXTINF:0 tvg-id="elb23" catchup="flussonic" catchup-days="3" tvg-name="Ani" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/ani.png",Ani
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/YW5p/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb794" catchup="flussonic" catchup-days="3" tvg-name="Anime KIDS" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/animekids.png",Anime KIDS
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/08946925/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb1005" catchup="flussonic" catchup-days="3" tvg-name="Cartoonito" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/cartoonito.png",Cartoonito
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/BOOMERANG/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb1137" catchup="flussonic" catchup-days="3" tvg-name="Cartoon Network RU" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/cartoon-network.png",Cartoon Network RU
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/CARTOONNETWORK/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb387" catchup="flussonic" catchup-days="3" tvg-name="Солнце" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/solnce.png",Солнце
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/DISNEY/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb4904" catchup="flussonic" catchup-days="3" tvg-name="Умка" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/umka.png",Умка
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/aa_2_5005/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb70" catchup="flussonic" catchup-days="3" tvg-name="Gulli Girl" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/gulligirl.png",Gulli Girl
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/GULLI/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb1652" catchup="flussonic" catchup-days="3" tvg-name="JimJam" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/jimjam.png",JimJam
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/JIMJAM/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb4804" catchup="flussonic" catchup-days="3" tvg-name="MiniJam HD" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/minijam.png",MiniJam HD
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/18946931/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb2227" catchup="flussonic" catchup-days="3" tvg-name="Nickelodeon" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/nickelodeon.png",Nickelodeon
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/nick/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb4237" catchup="flussonic" catchup-days="3" tvg-name="Nickelodeon HD" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/nickelodeon-hd.png",Nickelodeon HD
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/NICKHD/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb3730" catchup="flussonic" catchup-days="3" tvg-name="Nicktoons" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/nicktoons.png",Nicktoons
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/Nicktoons/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb2225" catchup="flussonic" catchup-days="3" tvg-name="Nick Jr." group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/nick-jr.png",Nick Jr.
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/nickjr/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb2692" catchup="flussonic" catchup-days="3" tvg-name="Сказки Зайки" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/skazki-zayki.png",Сказки Зайки
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c19l8u2d4f9l1a3r7e19/09946933/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb178" catchup="flussonic" catchup-days="3" tvg-name="В гостях у сказки" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/v-gostiax-u-skazki.png",В гостях у сказки
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/vgostyaxuskazki/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb188" catchup="flussonic" catchup-days="3" tvg-name="Карусель HD" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/karusel.png",Карусель HD
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/karusel_hd/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb223" catchup="flussonic" catchup-days="3" tvg-name="Капитан Фантастика HD" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/capfantast.png",Капитан Фантастика HD
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/kapfan/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb3021" catchup="flussonic" catchup-days="3" tvg-name="Тооку" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/tooku.png",Тооку
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/aa_2_5006/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb2406" catchup="flussonic" catchup-days="3" tvg-name="Телеканал Пингвин" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/pingvin-lolo.png",Телеканал Пингвин
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/malish/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb265" catchup="flussonic" catchup-days="3" tvg-name="Мама" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/mama.png",Мама
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/mama/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb299" catchup="flussonic" catchup-days="3" tvg-name="Мульт HD" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/mult.png",Мульт HD
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/MULT/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb300" catchup="flussonic" catchup-days="3" tvg-name="Мультиландия" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/multimania.png",Мультиландия
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/multilandia/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb301" catchup="flussonic" catchup-days="3" tvg-name="Мультимузыка" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/multimuzyka.png",Мультимузыка
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/mmusika/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb2300" catchup="flussonic" catchup-days="3" tvg-name="О!" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/o_.png",О!
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/O/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb399" catchup="flussonic" catchup-days="3" tvg-name="Супергерои" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/superhero.jpg",Супергерои
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/superhero/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb1879" catchup="flussonic" catchup-days="3" tvg-name="Лёва" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/leva.png",Лёва
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/0JvRkdCy0LBIRA/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb188" catchup="flussonic" catchup-days="3" tvg-name="Карусель" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/karusel.png",Карусель
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/KARUSEL/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb4805" catchup="flussonic" catchup-days="3" tvg-name="Тарарам! HD" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/tararam.png",Тарарам! HD
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/18946932/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb4907" catchup="flussonic" catchup-days="3" tvg-name="Смотрим 100% Детское" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/smotrim-100-detskoe.png",Смотрим 100% Детское
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/aa_2_5011/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb187" catchup="flussonic" catchup-days="3" tvg-name="Детский мир HD" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/detsky-mir.png",Детский мир HD
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/detskiy/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb375" catchup="flussonic" catchup-days="3" tvg-name="Рыжий" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/ryzhy.png",Рыжий
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/rishiy/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb384" catchup="flussonic" catchup-days="3" tvg-name="Смайлик ТВ" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/smaylik-tv.png",Смайлик ТВ
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/smAiylik_tv/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb2836" catchup="flussonic" catchup-days="3" tvg-name="Советские Мультфильмы" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/sovmultf.png",Советские Мультфильмы
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/sovmult/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb396" catchup="flussonic" catchup-days="3" tvg-name="СТС KIDS HD" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/sts-kids-hd.png",СТС KIDS HD
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/CTCKIDSHD/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb428" catchup="flussonic" catchup-days="3" tvg-name="Уникум" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/unikum.png",Уникум
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c3l8u2d4f9l1a3r7e3/unikum/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb133" catchup="flussonic" catchup-days="3" tvg-name="TiJi" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/tiji.png",TiJi
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/08936917/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb2980" catchup="flussonic" catchup-days="3" tvg-name="Тип-Топ HD" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/tip-top.png",Тип-Топ HD
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/tiptop_kinozal_orig/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb4067" catchup="flussonic" catchup-days="3" tvg-name="Disney Junior IL" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/disney-jr.png",Disney Junior IL
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c3l8u2d4f9l1a3r7e3/DISNEY_IL_JR/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb80" catchup="flussonic" catchup-days="3" tvg-name="KIDS TV HD" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/kids_tv.jpg",KIDS TV HD
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/KIDS_TV/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb52" catchup="flussonic" catchup-days="3" tvg-name="ducktv HD" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/ducktv.png",ducktv HD
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/ducktv/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb41" catchup="flussonic" catchup-days="3" tvg-name="Cartoon Classics" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/cartoon-classics.png",Cartoon Classics
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/08936908/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb235" catchup="flussonic" catchup-days="3" tvg-name="КиноМульт" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/kinomult.png",КиноМульт
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c3l8u2d4f9l1a3r7e3/08936907/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb1160" catchup="flussonic" catchup-days="3" tvg-name="Чижик HD" group-title="Детские" tvg-logo="http://img.velestore.su/img/logos/detskie/chizhik.png",Чижик HD
+#EXTGRP:Детские
+http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/08936909/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==

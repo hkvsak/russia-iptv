@@ -1,5 +1,5 @@
-#EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"
-#EXTINF:-1,🚦❄️19.12.2026|11-40|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"  
+#EXTINF:-1,🚦❄️21.12.2026|16-10|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 #EXTINF:-1,ПЕРШИЙ HD
@@ -976,3 +976,216 @@ http://194.213.121.1:4321/udp/228.3.0.116:1234
 http://194.213.121.1:4321/udp/228.0.0.19:1234
 #EXTINF:-1 group-title="ТЕСТ-05-12",PL.TV HD
 http://194.213.121.1:4321/udp/228.0.2.219:1234
+
+
+
+#EXTINF:0 tvg-id="elb783" catchup="flussonic" catchup-days="3" tvg-name="AMC (UA)" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/films/amc.png",AMC (UA)
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/AMC/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb687" catchup="flussonic" catchup-days="3" tvg-name="1+1" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/1plus1.png",1+1
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/1plus1/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb687" catchup="flussonic" catchup-days="3" tvg-name="1+1 HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/1plus1.png",1+1 HD
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/1plus1_HD_UA/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb689" catchup="flussonic" catchup-days="3" tvg-name="1+1 Украина UA" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/1plus1-ukraina.png",1+1 Украина UA
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/aa_2_5019/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb688" catchup="flussonic" catchup-days="3" tvg-name="1+1 International UA" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/1plus1-int.png",1+1 International UA
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c3l8u2d4f9l1a3r7e3/aa_2_5020/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb699" catchup="flussonic" catchup-days="3" tvg-name="2+2 HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/2plus2.png",2+2 HD
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/2plus2/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb692" catchup="flussonic" catchup-days="3" tvg-name="24 Украина (24 новини) HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/24news-ua.png",24 Украина (24 новини) HD
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/24_novini/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb1272" catchup="flussonic" catchup-days="3" tvg-name="Da Vinci Learning UA" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/poznanie/da-vinci.png",Da Vinci Learning UA
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/7_kAnAl_odessA/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb2615" catchup="flussonic" catchup-days="3" tvg-name="Рибалка ТВ UA HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/rybalka.png",Рибалка ТВ UA HD
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/Bambarbia_TV/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb1385" catchup="flussonic" catchup-days="3" tvg-name="ENTER-фильм" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/enter-film.png",ENTER-фильм
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/enter_film/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb1385" catchup="flussonic" catchup-days="3" tvg-name="ENTER-фильм HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/enter-film.png",ENTER-фильм HD
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/enter_film_hd/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb4326" catchup="flussonic" catchup-days="3" tvg-name="Epoque" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/epoque.png",Epoque
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/Epoque/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb1503" catchup="flussonic" catchup-days="3" tvg-name="Film.Ua Drama" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/filmua-drama.png",Film.Ua Drama
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/FilmUADrama/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb1617" catchup="flussonic" catchup-days="3" tvg-name="ICTV2 HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/ictv-ukraine.png",CTV2 HD
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/ICTV/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb2303" catchup="flussonic" catchup-days="3" tvg-name="Oboz TV" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/oboz-tv.png",Oboz TV
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/OBOZ_TV/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb3111" catchup="flussonic" catchup-days="3" tvg-name="ТВА" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/tva.png",ТВА
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/TVA/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1186" catchup="flussonic" catchup-days="3" tvg-name="UA TV" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/ua-tv.png",UA TV
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/UA_TV/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1187" catchup="flussonic" catchup-days="3" tvg-name="UA: Кропивницький" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/ua-kropyvnycky.png",UA: Кропивницький
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/UA_kropivnic_kiiy/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1188" catchup="flussonic" catchup-days="3" tvg-name="UA: Перший HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/ua-pershy.png",UA: Перший HD
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/UA_pershiiy/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1188" catchup="flussonic" catchup-days="3" tvg-name="UA: Перший" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/ua-pershy.png",UA: Перший
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/UA_pershiiy_HD/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1189" catchup="flussonic" catchup-days="3" tvg-name="UA: Полтава" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/ua-poltava.png",UA: Полтава
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/UA_poltAvA/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1191" catchup="flussonic" catchup-days="3" tvg-name="Zoom" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/zoom.png",Zoom
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/ZOOM/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1191" catchup="flussonic" catchup-days="3" tvg-name="Zoom HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/zoom.png",Zoom HD
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/ZOOM_HD/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1192" catchup="flussonic" catchup-days="3" tvg-name="Аверс" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/avers.png",Аверс
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/Avers/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="579" catchup="flussonic" catchup-days="3" tvg-name="Глас" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/glas.png",Глас
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/glAs/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1193" catchup="flussonic" catchup-days="3" tvg-name="Дача" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/dacha.png",Дача
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/dAchA/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1193" catchup="flussonic" catchup-days="3" tvg-name="Дача HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/dacha.png",Дача HD
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/dAchA_HD/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1194" catchup="flussonic" catchup-days="3" tvg-name="Днiпро TV" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/dniprotv.png",Днiпро TV
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/dnipro/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1195" catchup="flussonic" catchup-days="3" tvg-name="Думская TV Одесса" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/dumskaya.png",Думская TV Одесса
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/dumskAya_TV__odessA__HD/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1196" catchup="flussonic" catchup-days="3" tvg-name="IНТЕР" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/inter-ua.png",IНТЕР
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/inter/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1197" catchup="flussonic" catchup-days="3" tvg-name="K1" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/k1-ua.png",K1
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/k1/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1197" catchup="flussonic" catchup-days="3" tvg-name="K1 HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/k1-ua.png",K1 HD
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/k1_HD/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1198" catchup="flussonic" catchup-days="3" tvg-name="K2" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/k2-ua.png",K2
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/k2/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1198" catchup="flussonic" catchup-days="3" tvg-name="K2 HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/k2-ua.png",K2 HD
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/k2_HD/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1199" catchup="flussonic" catchup-days="3" tvg-name="Квартал ТВ" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/kvartal-tv.png",Квартал ТВ
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/kvArtAl_tv_HD/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1200" catchup="flussonic" catchup-days="3" tvg-name="Кус-кус" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/kus-kus.png",Кус-кус
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/kus-kus_HD/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1201" catchup="flussonic" catchup-days="3" tvg-name="Мега" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/mega-ua.png",Мега
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/megA/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1201" catchup="flussonic" catchup-days="3" tvg-name="Мега HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/mega-ua.png",Мега HD
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/megA_HD/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1202" catchup="flussonic" catchup-days="3" tvg-name="НТН" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/ntn.png",НТН
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/ntn/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="579" catchup="flussonic" catchup-days="3" tvg-name="НадiЯ" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/nadia.png",НадiЯ
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/nAdiya/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="nauka" catchup="flussonic" catchup-days="3" tvg-name="Наука" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/nauka.png",Наука
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/nAukA/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1204" catchup="flussonic" catchup-days="3" tvg-name="Новый канал" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/novy-kanal-ua.png",Канал
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/novbIiy_kAnAl/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1205" catchup="flussonic" catchup-days="3" tvg-name="Новый мир" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/novy-mir.png",Новый мир
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/novbIiy_mir/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="579" catchup="flussonic" catchup-days="3" tvg-name="ОНТ Одесса" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/ontodessa.png",ОНТ Одесса
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/ont_odessA/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="579" catchup="flussonic" catchup-days="3" tvg-name="ОТВ Днепр" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/otvgnepr.png",ОТВ Днепр
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/otv__dnepr_/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1206" catchup="flussonic" catchup-days="3" tvg-name="Оце" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/otse.png",Оце
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/oce/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="579" catchup="flussonic" catchup-days="3" tvg-name="Орбита" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/orbita.png",Орбита
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/orbitA/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1207" catchup="flussonic" catchup-days="3" tvg-name="Прямий UA" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/priamyj.png",Прямий UA
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/pryamiiy__UA_/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1208" catchup="flussonic" catchup-days="3" tvg-name="Пиксель" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/pixel.png",Пиксель
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/piksel_/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1208" catchup="flussonic" catchup-days="3" tvg-name="Пиксель HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/pixel.png",Пиксель HD
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/piksel__HD/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1209" catchup="flussonic" catchup-days="3" tvg-name="Плюс-Плюс" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/plusplus.png",Плюс-Плюс
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/plyus_plyus/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1209" catchup="flussonic" catchup-days="3" tvg-name="Плюс-плюс HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/plusplus.png",Плюс-плюс HD
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/plyus_plyus_HD/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1210" catchup="flussonic" catchup-days="3" tvg-name="Полтавське ТВ" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/poltavsketv.png",Полтавське ТВ
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/poltAvs_ke_tv/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1211" catchup="flussonic" catchup-days="3" tvg-name="Рада" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/rada-ua.png",Рада
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/rAdA/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1212" catchup="flussonic" catchup-days="3" tvg-name="СТБ" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/stb-ua.png",ТБ
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/stb/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1213" catchup="flussonic" catchup-days="3" tvg-name="Сонце" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/sonce.png",Сонце
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/sonce/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb684" catchup="flussonic" catchup-days="3" tvg-name="Первый автомобильный" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/1auto.png",Первый автомобильный
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c3l8u2d4f9l1a3r7e3/1avto/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1215" catchup="flussonic" catchup-days="3" tvg-name="Тет" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/tet.png",Тет
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/tet/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1215" catchup="flussonic" catchup-days="3" tvg-name="Тет HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/tet.png",Тет HD
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/tet_HD/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="1216" catchup="flussonic" catchup-days="3" tvg-name="Униан HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/unian.png",Униан HD
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/uniAn_HD/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb2935" catchup="flussonic" catchup-days="3" tvg-name="Сварожичи" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/svarozhichi.png",Сварожичи
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/svArozhichi_HD/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="579" catchup="flussonic" catchup-days="3" tvg-name="Эспресо ТВ" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/espreso-tv.png",Эспресо ТВ
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/aespreso_TV_UA/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="579" catchup="flussonic" catchup-days="3" tvg-name="Южная Волна" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/juzhnajavolna.png",Южная Волна
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/yuzhnAya_volnA/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb1162" catchup="flussonic" catchup-days="3" tvg-name="Cine+ HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/cine-plus.png",Cine+ HD
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/cine_plus_hd/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb1163" catchup="flussonic" catchup-days="3" tvg-name="Cine+ Hit HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/cine-plus-hit-hd.png",Cine+ Hit HD
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/cine_plus_hit/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb1164" catchup="flussonic" catchup-days="3" tvg-name="Cine+ Kids HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/cine-plus-kids.png",Cine+ Kids HD
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/cine_plus_kids_hd/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb1165" catchup="flussonic" catchup-days="3" tvg-name="Cine+ Legend" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/cine-plus-ledend.png",Cine+ Legend
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/cine_plus_legend/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb1166" catchup="flussonic" catchup-days="3" tvg-name="Cine+ Mix" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/cine-plus-mix.png",Cine+ Mix
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/cine_plus_mix/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb2889" catchup="flussonic" catchup-days="3" tvg-name="Star Family HD UA" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/kinoInt/star-family.png",Star Family HD UA
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/star_family_ua_hd/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+#EXTINF:0 tvg-id="elb2887" catchup="flussonic" catchup-days="3" tvg-name="Star Cinema HD UA" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/kinoInt/star-cinema.png",Star Cinema HD UA
+#EXTGRP:Украина (UA)
+http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/star_cinema_ua_hd/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
