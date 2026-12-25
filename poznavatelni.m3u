@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"  
-#EXTINF:-1,🚦❄️24.12.2026|11-05|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🚦❄️25.12.2026|11-25|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 
@@ -11,14 +11,6 @@ http://iptv.prosto.tv:7000/ch344/video.m3u8
 http://185.57.68.33/40/index.m3u8
 #EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Motorvision TV 
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=535
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Моя планета HD
-http://185.46.16.239:8000/Planeta_HD
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Доктор
-http://185.46.16.239:8000/Doktor
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Живая планета
-http://185.46.16.239:8000/Zhivaya_Planeta
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Наука 2.0
-http://185.46.16.239:8000/Nauka_2.0
 #EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Наука
 http://178.134.1.158:8081/nauka/index.m3u8
 #EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",RTG TV
@@ -190,277 +182,277 @@ https://fr-01.smotret-televizor.sbs/live/ab-CgzO9cXgr3FUQ.m3u8
 
 #EXTINF:0 tvg-id="elb338" catchup="flussonic" catchup-days="3" tvg-name="Первый Вегетарианский" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/pervy-vegetariansky.png",Первый Вегетарианский
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/08946990/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/08946990/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb3373" catchup="flussonic" catchup-days="3" tvg-name="Вкус" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/show/vkus.png",Вкус
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c20l8u2d4f9l1a3r7e20/08946904/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c20l8u2d4f9l1a3r7e20/08946904/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb105" catchup="flussonic" catchup-days="3" tvg-name="RTG HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/efir/rtg-hd.png",RTG HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/rtg/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/rtg/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb2961" catchup="flussonic" catchup-days="3" tvg-name="Телепутешествия" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/show/teleputeshestvia.png",Телепутешествия
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/aa_2_5007/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/aa_2_5007/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb3033" catchup="flussonic" catchup-days="3" tvg-name="TravelXP HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/travel-xp-hd.png",TravelXP HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/dtx/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/dtx/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb3029" catchup="flussonic" catchup-days="3" tvg-name="Travel Channel HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/travel-channel.png",Travel Channel HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/Travel_Channel_HD/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/Travel_Channel_HD/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb138" catchup="flussonic" catchup-days="3" tvg-name="Travel+Adventure HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/travel-adventure.png",Travel+Adventure HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/TRAVELPLUSADVENTURE/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/TRAVELPLUSADVENTURE/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb287" catchup="flussonic" catchup-days="3" tvg-name="#КтоКуда" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/mir-uvlecheniy.png",#КтоКуда
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/ktokudA__mir_uvlecheniiy_/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/ktokudA__mir_uvlecheniiy_/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb1310" catchup="flussonic" catchup-days="3" tvg-name="Discovery HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/discovery-channel.png",Discovery HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/discovery/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/discovery/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb1619" catchup="flussonic" catchup-days="3" tvg-name="Investigation Discovery HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/idxtra.png",Investigation Discovery HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/idxtra/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/idxtra/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb132" catchup="flussonic" catchup-days="3" tvg-name="The Explorers HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/the-explorers.png",The Explorers HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/08936902/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/08936902/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb347" catchup="flussonic" catchup-days="3" tvg-name="Приключения HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/prikluchenia-hd.png",Приключения HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/PRIKLUCHENIA/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/PRIKLUCHENIA/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb294" catchup="flussonic" catchup-days="3" tvg-name="Моя Планета HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/moya-planeta.png",Моя Планета HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/moyaplanetahd/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/moyaplanetahd/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb4235" catchup="flussonic" catchup-days="3" tvg-name="National Geographic HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/national-geographic.png",National Geographic HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/NATIONALGEOGRAPHIC/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/NATIONALGEOGRAPHIC/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb1589" catchup="flussonic" catchup-days="3" tvg-name="H2 HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/h2.png",H2 HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/History2hd/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/History2hd/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb106" catchup="flussonic" catchup-days="3" tvg-name="RTД HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/russia-today.png",RTД HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/RTD_RU/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/RTD_RU/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb12" catchup="flussonic" catchup-days="3" tvg-name="365 дней" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/365-dnej.png",365 дней
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/365DNEY/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/365DNEY/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb3509" catchup="flussonic" catchup-days="3" tvg-name="Знание ТВ" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/znanie-tv.png",Знание ТВ
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/aa_2_5008/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/aa_2_5008/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb2968" catchup="flussonic" catchup-days="3" tvg-name="Терра Инкогнита" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/terra-inkognita.png",Терра Инкогнита
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/08946910/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/08946910/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb402" catchup="flussonic" catchup-days="3" tvg-name="Тайны Галактики HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/galaxy-tv.png",Тайны Галактики HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/GALAXY/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/GALAXY/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb306" catchup="flussonic" catchup-days="3" tvg-name="Наука 2.0 HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/nauka-20.png",Наука 2.0 HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/NAUKA20/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/NAUKA20/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb179" catchup="flussonic" catchup-days="3" tvg-name="В мире животных HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/v-mire-zhivotnyx.png",В мире животных HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/vmirezhivotnix/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/vmirezhivotnix/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb96" catchup="flussonic" catchup-days="3" tvg-name="Океан! HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/ocean-tv.png",Океан! HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/OCEANTV/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/OCEANTV/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb2063" catchup="flussonic" catchup-days="3" tvg-name="Мир Вокруг HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/mir-vokrug.png",Мир Вокруг HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/MIRVOKRUG/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/MIRVOKRUG/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb1599" catchup="flussonic" catchup-days="3" tvg-name="HGTV HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/hgtv.png",HGTV HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/HGTV/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/HGTV/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb175" catchup="flussonic" catchup-days="3" tvg-name="Большая Азия HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/bolshaya-azia.png",Большая Азия HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c13l8u2d4f9l1a3r7e13/BOLSHAYAASIA/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c13l8u2d4f9l1a3r7e13/BOLSHAYAASIA/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb164" catchup="flussonic" catchup-days="3" tvg-name="ZooПарк" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/zoopark.png",ZooПарк
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/ZOOPARK/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/ZOOPARK/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb400" catchup="flussonic" catchup-days="3" tvg-name="24 Техно" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/texno-24.png",24 Техно
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/tehno24/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/tehno24/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb4230" catchup="flussonic" catchup-days="3" tvg-name="History HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/history-hd.png",History HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c13l8u2d4f9l1a3r7e13/HistoryHD/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c13l8u2d4f9l1a3r7e13/HistoryHD/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb4234" catchup="flussonic" catchup-days="3" tvg-name="Nat Geo Wild HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/nat-geo-wild.png",Nat Geo Wild HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/NatGeoWild/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/NatGeoWild/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb1323" catchup="flussonic" catchup-days="3" tvg-name="DOCUBOX HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/docubox-hd.png",DOCUBOX HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/docubox_hd/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/docubox_hd/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb2811" catchup="flussonic" catchup-days="3" tvg-name="SmartZone HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/smartzone.png",SmartZone HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c3l8u2d4f9l1a3r7e3/smartzone/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c3l8u2d4f9l1a3r7e3/smartzone/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb429" catchup="flussonic" catchup-days="3" tvg-name="Усадьба" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/usadba.png",Усадьба
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/dXNhYWFkYmFhYQ/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/dXNhYWFkYmFhYQ/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb1633" catchup="flussonic" catchup-days="3" tvg-name="Insight HD (Eng)" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/insight-tv-hd.png",Insight HD (Eng)
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/insight/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/insight/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb204" catchup="flussonic" catchup-days="3" tvg-name="Живая планета" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/zhivaya-planeta.png",Живая планета
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/JIVAYAPLANETA/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/JIVAYAPLANETA/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb205" catchup="flussonic" catchup-days="3" tvg-name="Живая природа HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/zhivaya-priroda.png",Живая природа HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/zhivAya_prirodA_FHD/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/zhivAya_prirodA_FHD/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb104" catchup="flussonic" catchup-days="3" tvg-name="RTG" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/rtg-tv.png",RTG
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/RTG/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/RTG/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb146" catchup="flussonic" catchup-days="3" tvg-name="viju Viasat Explore" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/viasat-explore.png",viju Viasat Explore
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c13l8u2d4f9l1a3r7e13/viasat_explore_SD/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c13l8u2d4f9l1a3r7e13/viasat_explore_SD/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb146" catchup="flussonic" catchup-days="3" tvg-name="viju Viasat Explore HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/viasat-explore.png",viju Viasat Explore HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/VIASATEXPLORE/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/VIASATEXPLORE/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb3348" catchup="flussonic" catchup-days="3" tvg-name="Viasat Explore HD CEE" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/viasat-explore.png",Viasat Explore HD CEE
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/08936904/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/08936904/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb148" catchup="flussonic" catchup-days="3" tvg-name="viju Viasat Nature" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/viasat-nature.png",viju Viasat Nature
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c13l8u2d4f9l1a3r7e13/viasat_nature_SD/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c13l8u2d4f9l1a3r7e13/viasat_nature_SD/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb148" catchup="flussonic" catchup-days="3" tvg-name="viju Viasat Nature HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/viasat-nature.png",viju Viasat Nature HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/VIASATNATURE/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/VIASATNATURE/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb3355" catchup="flussonic" catchup-days="3" tvg-name="Viasat Nature CEE" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/viasat-nature-cee.png",Viasat Nature CEE
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c13l8u2d4f9l1a3r7e13/mn_Future/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c13l8u2d4f9l1a3r7e13/mn_Future/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb147" catchup="flussonic" catchup-days="3" tvg-name="viju Viasat History" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/viasat-history.png",viju Viasat History
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c13l8u2d4f9l1a3r7e13/viasat_history_SD/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c13l8u2d4f9l1a3r7e13/viasat_history_SD/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb147" catchup="flussonic" catchup-days="3" tvg-name="viju Viasat History HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/viasat-history.png",viju Viasat History HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/VIASATHISTORY/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/VIASATHISTORY/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb1603" catchup="flussonic" catchup-days="3" tvg-name="Viasat History HD CEE" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/history-viasat-en.png",Viasat History HD CEE
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/08936905/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/08936905/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb155" catchup="flussonic" catchup-days="3" tvg-name="viju+ Planet HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/viasat-nature-history-hd.png",viju+ Planet HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/VIASATNATUREHISTORY/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/VIASATNATUREHISTORY/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb791" catchup="flussonic" catchup-days="3" tvg-name="Animal Planet" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/animal-planet.png",Animal Planet
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/Animal_Planet/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/Animal_Planet/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb791" catchup="flussonic" catchup-days="3" tvg-name="Animal Planet HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/animal-planet.png",Animal Planet HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/AnimalPlanet/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/AnimalPlanet/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb50" catchup="flussonic" catchup-days="3" tvg-name="Da Vinci" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/da-vinci.png",Da Vinci
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/Da_Vinci/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/Da_Vinci/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb342" catchup="flussonic" catchup-days="3" tvg-name="Первый Космический HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/kosmichesky.png",Первый Космический HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/PERVIYKOSMICHESKIY/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/PERVIYKOSMICHESKIY/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb54" catchup="flussonic" catchup-days="3" tvg-name="English Club HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/englishclub.png",English Club HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/EnglishClubTV/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/EnglishClubTV/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb206" catchup="flussonic" catchup-days="3" tvg-name="Живи! HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/zhivi.png",Живи! HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/zhivi/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/zhivi/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb142" catchup="flussonic" catchup-days="3" tvg-name="TVMChannel" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/tvmchannel.png",TVMChannel
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c3l8u2d4f9l1a3r7e3/tvmchannel/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c3l8u2d4f9l1a3r7e3/tvmchannel/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb1514" catchup="flussonic" catchup-days="3" tvg-name="Food Network" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/food-network.png",Food Network
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/foodnetwork/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/foodnetwork/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb1514" catchup="flussonic" catchup-days="3" tvg-name="Food Network HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/food-network.png",Food Network HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/foodnetworkhd/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/foodnetworkhd/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb68" catchup="flussonic" catchup-days="3" tvg-name="Food Time HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/show/eda-hd.png",Food Time HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/EDAPREMIUM/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/EDAPREMIUM/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb167" catchup="flussonic" catchup-days="3" tvg-name="Аппетитный HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/show/appetitny.png",Аппетитный HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c19l8u2d4f9l1a3r7e19/08946921/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c19l8u2d4f9l1a3r7e19/08946921/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb257" catchup="flussonic" catchup-days="3" tvg-name="Кухня ТВ" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/kuhnia.png",Кухня ТВ
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/kuhnya_tv/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/kuhnya_tv/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb257" catchup="flussonic" catchup-days="3" tvg-name="Кухня ТВ HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/kuhnia.png",Кухня ТВ HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/kuhnya_tv_HD/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/kuhnya_tv_HD/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb200" catchup="flussonic" catchup-days="3" tvg-name="Еда" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/eda.png",Еда
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/EDA/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/EDA/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb197" catchup="flussonic" catchup-days="3" tvg-name="Драйв" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/show/drive.png",Драйв
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/DRIVE/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/DRIVE/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb165" catchup="flussonic" catchup-days="3" tvg-name="Авто 24" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/show/avto24.png",Авто 24
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/AVTO24/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/AVTO24/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb166" catchup="flussonic" catchup-days="3" tvg-name="Авто Плюс" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/avto-plus.png",Авто Плюс
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/Avto_plyus_HD/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/Avto_plyus_HD/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb999" catchup="flussonic" catchup-days="3" tvg-name="Бобёр" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/bober.png",Бобёр
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/BOBER/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/BOBER/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb192" catchup="flussonic" catchup-days="3" tvg-name="Доктор" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/doktor.png",Доктор
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/doktor/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/doktor/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb1618" catchup="flussonic" catchup-days="3" tvg-name="ID Fashion HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/id-fashion.png",ID Fashion HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/ID_Fashion_HD/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/ID_Fashion_HD/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb3512" catchup="flussonic" catchup-days="3" tvg-name="Зоо ТВ" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/zootv.png",Зоо ТВ
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/em9vdHY/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/em9vdHY/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb296" catchup="flussonic" catchup-days="3" tvg-name="Мужской" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/muzhskoy.png",Мужской
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/muzhskoy/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/muzhskoy/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb303" catchup="flussonic" catchup-days="3" tvg-name="Nano HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/nano-hd.png",Nano HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/nAno_tv_HD/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/nAno_tv_HD/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb2419" catchup="flussonic" catchup-days="3" tvg-name="Поехали!" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/poexali.png",Поехали!
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/Poehali/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/Poehali/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb199" catchup="flussonic" catchup-days="3" tvg-name="ЕГЭ ТВ" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/ege-tv.png",ЕГЭ ТВ
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/egae/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/egae/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb1309" catchup="flussonic" catchup-days="3" tvg-name="Дикий" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/dikiy.png",Дикий
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/dikiy/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/dikiy/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb212" catchup="flussonic" catchup-days="3" tvg-name="Здоровое ТВ" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/zdorovoe-tv.png",Здоровое ТВ
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/zdorovoe_tv/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/zdorovoe_tv/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb4152" catchup="flussonic" catchup-days="3" tvg-name="TLC Pan Regional HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/tlc.png",TLC Pan Regional HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/TLC/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/TLC/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb161" catchup="flussonic" catchup-days="3" tvg-name="Женский Журнал HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/show/ZHENZHURNAL200.png",Женский Журнал HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/aa_4_968/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/aa_4_968/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb207" catchup="flussonic" catchup-days="3" tvg-name="Живи Активно HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/zhivi-aktivno.png",Живи Активно HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/lifeactive/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/lifeactive/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb2216" catchup="flussonic" catchup-days="3" tvg-name="Неизвестная планета" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/neizvestnaya-planeta.png",Неизвестная планета
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/aa_2_5004/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/aa_2_5004/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb190" catchup="flussonic" catchup-days="3" tvg-name="Дикая Охота HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/show/dikaya-oxota-hd.png",Дикая Охота HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/DIKAYAOHOTA/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/DIKAYAOHOTA/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb337" catchup="flussonic" catchup-days="3" tvg-name="Охотник и рыболов HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/oxotnik-i-rybolov.png",Охотник и рыболов HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/ohotnik_rybolov_hd/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/ohotnik_rybolov_hd/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb336" catchup="flussonic" catchup-days="3" tvg-name="Охота и рыбалка" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/show/oxota-i-rybalka.png",Охота и рыбалка
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/OHOTAIRIBALKA/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/OHOTAIRIBALKA/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb191" catchup="flussonic" catchup-days="3" tvg-name="Дикая Рыбалка HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/show/dikaya-rybalka-hd.png",Дикая Рыбалка HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/DIKAYARYBALKA/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/DIKAYARYBALKA/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb374" catchup="flussonic" catchup-days="3" tvg-name="Рыболов" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/show/oxotnik-i-rybolov-hd.png",Рыболов
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/rybolov/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/rybolov/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb189" catchup="flussonic" catchup-days="3" tvg-name="Диалоги о рыбалке" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/dialogi-o-rib.png",Диалоги о рыбалке
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/dialogi/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/dialogi/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb184" catchup="flussonic" catchup-days="3" tvg-name="Глазами туриста HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/show/glazami-turista.png",Глазами туриста HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/GLAZAMITURISTA/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c9l8u2d4f9l1a3r7e9/GLAZAMITURISTA/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb28" catchup="flussonic" catchup-days="3" tvg-name="Big Planet HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/show/big-planet.png",Big Planet HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/big_planet/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/big_planet/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb131" catchup="flussonic" catchup-days="3" tvg-name="TERRA HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/terra-ru.png",TERRA HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/TERRA_HD/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/TERRA_HD/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb49" catchup="flussonic" catchup-days="3" tvg-name="Curiosity Stream HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/curiosity_stream.jpg",Curiosity Stream HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/curiosity_stream_HD/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c1l8u2d4f9l1a3r7e1/curiosity_stream_HD/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb55" catchup="flussonic" catchup-days="3" tvg-name="Epic HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/epic.png",Epic HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/08936907/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c0l8u2d4f9l1a3r7e0/08936907/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb2209" catchup="flussonic" catchup-days="3" tvg-name="Научпоп HD" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/films/nauchpop.png",Научпоп HD
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c13l8u2d4f9l1a3r7e13/SETANTA_EVENT_2/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c13l8u2d4f9l1a3r7e13/SETANTA_EVENT_2/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 #EXTINF:0 tvg-id="elb3473" catchup="flussonic" catchup-days="3" tvg-name="Загородная жизнь" group-title="Познавательные" tvg-logo="http://img.velestore.su/img/logos/poznanie/zagorodnaya-zhizn.png",Загородная жизнь
 #EXTGRP:Познавательные
-http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/zagorodnayazhiznhd/video.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
+http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/zagorodnayazhiznhd/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
 
 
 #EXTINF:-1 group-title="TVPLUS LLC",Бобёр

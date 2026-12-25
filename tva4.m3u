@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"  
-#EXTINF:-1,🚦❄️24.12.2026|11-05|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🚦❄️25.12.2026|11-25|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 
@@ -335,110 +335,76 @@ http://kinowalk.hopto.org/meteor_live
 
 #EXTINF:-1 group-title="KINO+📺",Киномикс HD
 http://93.170.254.17/Kinomiks/index.m3u8
-#EXTINF:-1 group-title="KINO+📺",viju+ Comedy HD
-http://185.46.16.239:8000/VIP_Comedy
-#EXTINF:-1 group-title="KINO+📺",viju+ Megahit HD 
-http://185.46.16.239:8000/VIP_Megahit
-#EXTINF:-1 group-title="KINO+📺",viju+ Premiere HD
-http://185.46.16.239:8000/VIP_Premiere
 #EXTINF:-1 group-title="KINO+📺",viju TV1000 action
 http://178.134.1.158:8081/tv1000action/index.m3u8?token=tva.in.ua
-#EXTINF:0  tvg-id="http://ottiptvfilmtvgroup.zapto.org:8568/epg.xml"  tvg-name="FILM TV HD" group-title="KINO+📺" tvg-logo="http://filmtvgroup.site/uploads/channel/FILMTVHD.png",FILM TV HD
-https://ottiptvfilmtvgroup.zapto.org:8080/kino_tv/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
-#EXTINF:0  tvg-id="http://ottiptvfilmtvgroup.zapto.org:8568/epg.xml"  tvg-name="FILM TV Кінозал" group-title="KINO+📺" tvg-logo="http://filmtvgroup.site/uploads/channel/K1.png",FILM TV Кінозал
-https://ottiptvfilmtvgroup.zapto.org:8080/FILMTVKinozal/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
-#EXTINF:0  tvg-id="http://ottiptvfilmtvgroup.zapto.org:8568/epg.xml"  tvg-name="Новосілки ТБ" group-title="KINO+📺" tvg-logo="http://filmtvgroup.site/uploads/channel/novosilkylogo2024best.png",Новосілки ТБ
-https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
-#EXTINF:-1 group-title="KINO+📺",Бровари Кіно TV
-https://live20.bozztv.com/giatv/giatv-88882com/88882com/chunks.m3u8
 #EXTINF:-1 group-title="KINO+📺",Scream HD
 http://88.218.242.237:8001/Scream_HD
 #EXTINF:-1 group-title="KINO+📺",Detective Jam HD
 http://88.218.242.237:8001/DetectiveJam_HD
-#EXTINF:-1 group-title="KINO+📺",Hollywood
-http://212.42.102.51:802/play/hollywood
-#EXTINF:-1 group-title="KINO+📺",Иллюзион+
-http://185.46.16.239:8000/Illyuzion+
-#EXTINF:-1 group-title="KINO+📺",Кино ТВ
-http://185.46.16.239:8000/Kino_TV
-#EXTINF:-1 group-title="KINO+📺",Kino TV
-http://194.152.35.17/kino-tv/index.m3u8
 #EXTINF:-1 group-title="KINO+📺",ТВ|21
 http://178.134.1.158:8081/TVXXI/index.m3u8?token=test
 #EXTINF:-1 group-title="KINO+📺",КИНОСАТ
 http://5.188.221.43:8080/play/kinosat
-#EXTINF:-1 group-title="KINO+📺",ЗОВ ТВ Black
-https://live20.bozztv.com/giatv/giatv-tvzovBlackstream/tvzovBlackstream/chunks.m3u8
 #EXTINF:-1 group-title="KINO+📺",STAR CINEMA HD
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4158
 #EXTINF:-1 group-title="KINO+📺",Cinema
-http://194.152.35.17/cinema/index.m3u8
+http://85.117.61.84/cinema/index.m3u8
 #EXTINF:-1 group-title="KINO+📺",Смотрим 100% Любовь
 https://stream.smotrim.ru/hls3/fasttv01/playlist_3.m3u8
-#EXTINF:-1 group-title="KINO+📺",TvBoom-ViP
-https://kb.catcast.tv/content/49702/index.m3u8
 #EXTINF:-1 group-title="KINO+📺",Кино 1 International
 http://kino-1.catcast.tv/content/38617/index.m3u8
 #EXTINF:-1 group-title="KINO+📺",NST
 http://178.134.1.158:8081/nst/index.m3u8?token=tva.in.ua
+#EXTINF:-1 group-title="KINO+📺" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 1
+https://rpn3.bozztv.com/dvrfl07/ushba82/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KINO+📺" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 2
-https://lbgo.bozztv.com/07/ushba-rfilrms-0/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-0/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KINO+📺" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 3
-https://lbgo.bozztv.com/07/ushba-rfilrms-a/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-a/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KINO+📺" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 4
-https://lbgo.bozztv.com/07/ushba-rfilrms-b/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-b/index.m3u8
 #EXTINF:-1 group-title="KINO+📺" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 5
-https://lbgo.bozztv.com/07/ushba-rfilrms-c/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-c/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KINO+📺" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 6
-https://lbgo.bozztv.com/07/ushba-rfilrms-d/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-d/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KINO+📺" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 7
-https://lbgo.bozztv.com/07/ushba-rfilrms-e/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-e/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KINO+📺" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 8
-https://lbgo.bozztv.com/07/ushba-rfilrms-g/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-g/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KINO+📺" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 9
-https://lbgo.bozztv.com/07/ushba-rfilrms-i/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-i/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KINO+📺" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 10
-https://lbgo.bozztv.com/07/ushba-rfilrms-p/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-p/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KINO+📺" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 11
-https://lbgo.bozztv.com/07/ushba-rfilrms-v/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-v/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KINO+📺" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 12
-https://lbgo.bozztv.com/07/ushba-rfilrms-z/tracks-v1a1/mono.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-z/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KINO+📺" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 13
-https://lbgo.bozztv.com/07/ushba64/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba64/index.m3u8
 #EXTINF:-1 group-title="KINO+📺" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 14
-https://lbgo.bozztv.com/07/ushba65/index.m3u8
+https://rpn3.bozztv.com/dvrfl07/ushba65/index.m3u8
+#EXTINF:-1 group-title="KINO+📺" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Retrovision Кинопанорама
+https://rpn3.bozztv.com/dvrfl07/ushba-rvisionkinopanorama/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="KINO+📺" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Retrovision Movies
+https://rpn3.bozztv.com/dvrfl07/ushba-rvisionmovies/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="KINO+📺" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Retrovision Classic
+https://rpn3.bozztv.com/dvrfl07/ushba-rvisionclassic/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="KINO+📺",TNT
 https://streaming.thestream.cyou/live/38-req_offset_28000000-req_window_0-1k_v5.m3u8
-#EXTINF:-1 group-title="KINO+📺",СТС
-http://5.188.221.43:8080/play/sts
-#EXTINF:-1 group-title="KINO+📺",СТС 720x576
+#EXTINF:-1 group-title="KINO+📺",СТС 
 http://31.131.141.195:8000/play/2030/index.m3u8
-#EXTINF:-1 group-title="KINO+📺",STS
-http://185.46.16.239:8000/STS
-#EXTINF:-1 group-title="KINO+📺",Домашний
-http://5.188.221.43:8080/play/domashniy
-#EXTINF:-1 group-title="KINO+📺",Домашний 720x576
+#EXTINF:-1 group-title="KINO+📺",СТС суб
+http://85.117.61.84/sts/index.m3u8
+#EXTINF:-1 group-title="KINO+📺",Домашний 
 http://31.131.141.195:8000/play/a001/index.m3u8
-#EXTINF:-1 group-title="KINO+📺",Che TV
-http://194.152.35.17/che/index.m3u8
 #EXTINF:-1 group-title="KINO+📺",Че!
-http://5.188.221.43:8080/play/che
-#EXTINF:-1 group-title="KINO+📺",ТV 3
-http://5.188.221.43:8080/play/tv3
-#EXTINF:-1 group-title="KINO+📺",ТВ3
-http://194.152.35.17/tv-3/index.m3u8
+http://176.113.48.221:8986/82
 #EXTINF:-1 group-title="KINO+📺",ТВ 3
 http://31.131.141.195:8000/play/a002/index.m3u8
-#EXTINF:-1 group-title="KINO+📺",Иллюзион
-http://185.46.16.239:8000/Russkiy_Illyuzion
-#EXTINF:-1 group-title="KINO+📺",Пятница
-http://5.188.221.43:8080/play/Pyatnica
 #EXTINF:-1 group-title="KINO+📺",Пятница 720x576
 http://31.131.141.195:8000/play/2060/index.m3u8
-#EXTINF:-1 group-title="KINO+📺",M Золотая коллекция  
+#EXTINF:-1 group-title="KINO+📺",M Золотая коллекция 
 http://178.134.1.158:8081/mosfilm/index.m3u8?token=tva.in.ua
-#EXTINF:-1 group-title="KINO+📺",Бел 3 HD
-https://edge50.dc.beltelecom.by/ngtrk/smil:belarus3.smil/chunklist_b5160000_sleng.m3u8
 
 
 #EXTINF:-1 group-title="Україна 🇺🇦",ПЕРШИЙ HD
@@ -521,7 +487,6 @@ http://stream.ntktv.ua/s/ntk/ntk.m3u8
 #EXTINF:-1 group-title="Україна 🇺🇦",Сфера ТВ
 http://cdn10.live-tv.od.ua:8081/sferarv/720p/playlist.m3u8
 
-
 #EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Mega
 https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8
 #EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Рыбалка
@@ -530,14 +495,6 @@ http://iptv.prosto.tv:7000/ch344/video.m3u8
 http://185.57.68.33/40/index.m3u8
 #EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Motorvision TV 
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=535
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Моя планета HD
-http://185.46.16.239:8000/Planeta_HD
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Доктор
-http://185.46.16.239:8000/Doktor
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Живая планета
-http://185.46.16.239:8000/Zhivaya_Planeta
-#EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Наука 2.0
-http://185.46.16.239:8000/Nauka_2.0
 #EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",Наука
 http://178.134.1.158:8081/nauka/index.m3u8
 #EXTINF:-1 group-title="🔎 ПОЗНАВАТЕЛЬНЫЕ",RTG TV
@@ -546,10 +503,10 @@ http://178.124.153.123:44400/rtg
 
 #EXTINF:-1 group-title="♥18+", Кино 18+
 https://autopilot.catcast.tv/content/40381/index.m3u8
-#EXTINF:-1 group-title="♥18+",Hustler
-http://193.33.39.108:9009/play/a02a
-#EXTINF:-1 group-title="♥18+",Private TV
-http://193.33.39.108:9009/play/a020
+#EXTINF:-1 group-title="♥18+",EroXXX_HD
+http://185.152.180.23:80/EroXXX_HD/index.m3u8
+#EXTINF:-1 group-title="♥18+",BCU CHARM
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/62294/hls/pl.m3u8
 #EXTINF:-1 group-title="♥18+",Brazzers TV
 http://185.23.80.23:8080/BrazzersTV/index.m3u8
 #EXTINF:-1 group-title="♥18+",Barely Legal
@@ -560,22 +517,6 @@ http://185.23.80.23:8080/BlueHustler/index.m3u8
 http://185.23.80.23:8080/RusskayaNoch/index.m3u8
 #EXTINF:-1 group-title="♥18+",PassionXXX
 http://151.237.83.99:5500/PassionXXX
-#EXTINF:-1 group-title="♥18+",REDLIGHT HD
-http://92.114.85.87:8012/play/a004/index.m3u8
-#EXTINF:-1 group-title="♥18+",DORCEL HD
-http://142.132.200.37:9000/DORCELTVHD
-#EXTINF:-1 group-title="♥18+",Brazzers
-http://142.132.200.37:9000/Brazzers
-#EXTINF:-1 group-title="♥18+",passion
-http://142.132.200.37:9000/passion
-#EXTINF:-1 group-title="♥18+",BARELY LEGAL
-http://142.132.200.37:9000/BARELYLEGAL
-#EXTINF:-1 group-title="♥18+",EROX HD
-http://142.132.200.37:9000/EROXHD
-#EXTINF:-1 group-title="♥18+",EROXXX HD
-http://142.132.200.37:9000/EROXXXHD
-#EXTINF:-1 group-title="♥18+",Dorcel_HD
-http://31.148.5.241:80/Dorcel_HD/index.m3u8
 #EXTINF:-1 group-title="♥18+",Brazzers TV Europa
 http://193.239.186.231/BRAZZERS/index.m3u8
 #EXTINF:-1 group-title="♥18+",BRAZZERS
@@ -598,6 +539,7 @@ http://212.102.38.45/live/test_erox_hd_hevc/playlist.m3u8
 http://212.102.38.45/live/test_basbes_hd_hevc/playlist.m3u8
 #EXTINF:-1 group-title="♥18+",Porn Classic
 http://200.194.238.229:8383/live/pornclassic/playlist.m3u8
+
 
 #EXTINF:-1 group-title="♥18+",Rough
 http://cdn.adultiptv.net/rough.m3u8
@@ -663,7 +605,7 @@ https://ovhv47.twincdn.com/videos/7/7316/7316_720p.mp4?key_iptv.org.ua
 https://ovhv47.twincdn.com/videos/7/7318/7318_720p.mp4?key_iptv.org.ua
 #EXTINF:-1 group-title="♥18+",tva-in-ua-7
 https://ovhv47.twincdn.com/videos/7/7319/7319_720p.mp4?key_iptv.org.ua
-#EXTINF:-1 group-title="♥18+",tva-in-ua-8_
+#EXTINF:-1 group-title="♥18+",tva-in-ua-8
 https://ovhv47.twincdn.com/videos/7/7320/7320_720p.mp4?key_iptv.org.ua
 #EXTINF:-1 group-title="♥18+",tva-in-ua-9
 https://ovhv47.twincdn.com/videos/7/7322/7322_720p.mp4?key_iptv.org.ua
@@ -739,15 +681,7 @@ https://ovhv47.twincdn.com/videos/42/42348/42348_720p.mp4?key_iptv.org.ua
 #EXTINF:-1 group-title="♥18+",tva-x23
 https://ovhv47.twincdn.com/videos/42/42356/42356_720p.mp4?key_iptv.org.ua
 #EXTINF:-1 group-title="♥18+",tva-x24 G
-https://ovhv47.twincdn.com/videos/45/45395/45395_720p.mp4?key_iptv.org.ua
-
-
-#EXTINF:-1 group-title="♥18+", ShaidenRogue на свежем воздухе (14min)
-https://v88188.cdn-d1.com/a98567b9b4cfb4e139bf955377851dfcef86f0cd/video.drive-movie.com/contents/videos/12000/12918/12918fhd.mp4
-#EXTINF:-1 group-title="♥18+", Alyx Star Лесби с Jazmin Luv (12min)
-https://v148173.cdn-d1.com/a98567b9b4cfb4e139bf750a4e37a40eec84f198/video.drive-movie.com/contents/videos/6000/6748/6748.mp4
-#EXTINF:-1 group-title="♥18+", Veronica Leal ЖМЖ(30min)
-https://v88188.cdn-d1.com/a98567b9b4cfb4e139bf41c7c22d28c28498a1a0/video.drive-movie.com/contents/videos/2000/2795/2795.mp4
+https://ovhv47.twincdn.com/videos/45/45395/45395_720p.mp4?key_iptv.org.uabf41c7c22d28c28498a1a0/video.drive-movie.com/contents/videos/2000/2795/2795.mp4
 
 
 #EXTINF:-1 group-title="Наш Нет 🇺🇦", UA:Перший
