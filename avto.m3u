@@ -1066,6 +1066,8 @@ http://autopilot.catcast.tv/content/37739/index.m3u8
 http://autopilot.catcast.tv/content/37745/index.m3u8
 #EXTINF:-1 group-title="МУЗИКА 🎶",Музыка 2 International
 http://autopilot.catcast.tv/content/37742/index.m3u8
+#EXTINF:-1 group-title="МУЗИКА 🎶", tvg-logo="https://cdn.powergroup.com.tr/image/360x360/powerapp/channels/v3/logo_2556.png",Power Dance
+https://listen.powerapp.com.tr/dance/dance.smil/playlist.m3u8
 #EXTINF:-1 group-title="МУЗИКА 🎶",Radio 51
 https://59d7d6f47d7fc.streamlock.net/canale51/canale51/playlist.m3u8
 #EXTINF:-1 group-title="МУЗИКА 🎶",70-80 TV [it]
