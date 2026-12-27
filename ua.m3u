@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"  
-#EXTINF:-1,🚦❄️26.12.2026|15-25|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🚦❄️27.12.2026|14-45|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 #EXTINF:-1,ПЕРШИЙ HD
@@ -334,76 +334,76 @@ http://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8
 
 
 
-#EXTINF:-1 tvg-id="Перший HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/UA%20%D0%9F%D0%B5%D1%80%D1%88%D0%B8%D0%B9%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8273/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="7", Перший HD UA
-https://live.uspeh.my/8273/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 tvg-id="Прямий HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9F%D1%80%D1%8F%D0%BC%D0%B8%D0%B9%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8284/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="7", Прямий HD UA
-https://live.uspeh.my/8284/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 tvg-id="1+1 Україна HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/1+1%20%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8482/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="3", 1+1 Україна HD UA
-https://live.uspeh.my/8482/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 tvg-id="1+1 МАРАФОН HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/1+1%20%D0%9C%D0%B0%D1%80%D0%B0%D1%84%D0%BE%D0%BD%20HD%20UA.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8116/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="7", 1+1 МАРАФОН HD UA
-https://live.uspeh.my/8116/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 tvg-id="2+2 HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/2+2%20HD%20UA.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8117/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="7", 2+2 HD UA
-https://live.uspeh.my/8117/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 tvg-id="ICTV 2 HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/ICTV%202%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8077/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="7", CTV  HD UA
-https://live.uspeh.my/8077/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 tvg-id="ДІМ HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%94%D1%96%D0%BC%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8211/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="3", ДІМ HD UA
-https://live.uspeh.my/8211/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 tvg-id="5 канал HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/5%20%D0%9A%D0%B0%D0%BD%D0%B0%D0%BB%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8093/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="7", 5 канал HD UA
-https://live.uspeh.my/8093/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 tvg-id="8 канал HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/8%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%20HD%20UA.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8334/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="7", 8 канал HD UA
-https://live.uspeh.my/8334/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 tvg-id="Еспресо HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%AD%D1%81%D0%BF%D1%80%D0%B5%D1%81%D0%BE%20TV%20UA.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8243/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="7", Еспресо HD UA
-https://live.uspeh.my/8243/video.m3u8?token=JNbLLwxquHVfzGHP
+#EXTINF:-1 tvg-id="Перший HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/UA%20%D0%9F%D0%B5%D1%80%D1%88%D0%B8%D0%B9%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8273/video-${start}-${duration}.m3u8?token=CnzFfhGywnYLtwQr" timeshift="7", Перший HD UA
+https://live.uspeh.my/8273/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="Прямий HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9F%D1%80%D1%8F%D0%BC%D0%B8%D0%B9%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8284/video-${start}-${duration}.m3u8?token=CnzFfhGywnYLtwQr" timeshift="7", Прямий HD UA
+https://live.uspeh.my/8284/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="1+1 Україна HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/1+1%20%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8482/video-${start}-${duration}.m3u8?token=CnzFfhGywnYLtwQr" timeshift="3", 1+1 Україна HD UA
+https://live.uspeh.my/8482/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="1+1 МАРАФОН HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/1+1%20%D0%9C%D0%B0%D1%80%D0%B0%D1%84%D0%BE%D0%BD%20HD%20UA.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8116/video-${start}-${duration}.m3u8?token=CnzFfhGywnYLtwQr" timeshift="7", 1+1 МАРАФОН HD UA
+https://live.uspeh.my/8116/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="2+2 HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/2+2%20HD%20UA.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8117/video-${start}-${duration}.m3u8?token=CnzFfhGywnYLtwQr" timeshift="7", 2+2 HD UA
+https://live.uspeh.my/8117/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="ICTV 2 HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/ICTV%202%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8077/video-${start}-${duration}.m3u8?token=CnzFfhGywnYLtwQr" timeshift="7", CTV  HD UA
+https://live.uspeh.my/8077/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="ДІМ HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%94%D1%96%D0%BC%20HD.png" catchup="default" catchup-days="3" catchup-source="https://live.uspeh.my/8211/video-${start}-${duration}.m3u8?token=CnzFfhGywnYLtwQr" timeshift="3", ДІМ HD UA
+https://live.uspeh.my/8211/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="5 канал HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/5%20%D0%9A%D0%B0%D0%BD%D0%B0%D0%BB%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8093/video-${start}-${duration}.m3u8?token=CnzFfhGywnYLtwQr" timeshift="7", 5 канал HD UA
+https://live.uspeh.my/8093/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="8 канал HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/8%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%20HD%20UA.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8334/video-${start}-${duration}.m3u8?token=CnzFfhGywnYLtwQr" timeshift="7", 8 канал HD UA
+https://live.uspeh.my/8334/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="Еспресо HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%AD%D1%81%D0%BF%D1%80%D0%B5%D1%81%D0%BE%20TV%20UA.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8243/video-${start}-${duration}.m3u8?token=CnzFfhGywnYLtwQr" timeshift="7", Еспресо HD UA
+https://live.uspeh.my/8243/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="24 канал HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A%D0%B0%D0%BD%D0%B0%D0%BB%2024%20HD.png" catchup-days="0", 24 канал HD UA
-https://live.uspeh.my/8344/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 tvg-id="FREEДОМ HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/FREE%D0%94%D0%9E%D0%9C%20UATV.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8540/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="7", FREEДОМ HD UA
-https://live.uspeh.my/8540/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 tvg-id="RAZ 3 UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/raz.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8345/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="14", RAZ 3 UA
-https://live.uspeh.my/8345/video.m3u8?token=JNbLLwxquHVfzGHP
+https://live.uspeh.my/8344/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="FREEДОМ HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/FREE%D0%94%D0%9E%D0%9C%20UATV.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8540/video-${start}-${duration}.m3u8?token=CnzFfhGywnYLtwQr" timeshift="7", FREEДОМ HD UA
+https://live.uspeh.my/8540/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="RAZ 3 UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/raz.png" catchup="default" catchup-days="14" catchup-source="https://live.uspeh.my/8345/video-${start}-${duration}.m3u8?token=CnzFfhGywnYLtwQr" timeshift="14", RAZ 3 UA
+https://live.uspeh.my/8345/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="ОЦЕ UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9E%D0%A6%D0%95%20HD.png" catchup-days="0", ОЦЕ UA
-https://live.uspeh.my/9324/video.m3u8?token=JNbLLwxquHVfzGHP
+https://live.uspeh.my/9324/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="К1 HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A1.png" catchup-days="0", К1 HD UA
-https://live.uspeh.my/9325/video.m3u8?token=JNbLLwxquHVfzGHP
+https://live.uspeh.my/9325/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="К2 HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9A2.png" catchup-days="0", К2 HD UA
-https://live.uspeh.my/9326/video.m3u8?token=JNbLLwxquHVfzGHP
+https://live.uspeh.my/9326/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="Zoom HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/Zoom%20HD.png" catchup-days="0", Zoom HD UA
-https://live.uspeh.my/9332/video.m3u8?token=JNbLLwxquHVfzGHP
+https://live.uspeh.my/9332/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="Enter-фільм HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/Enter-%D1%84%D1%96%D0%BB%D1%8C%D0%BC%20HD%20UA.png" catchup-days="0", Enter-фільм HD UA
-https://live.uspeh.my/9327/video.m3u8?token=JNbLLwxquHVfzGHP
+https://live.uspeh.my/9327/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="Бігуді UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%91%D1%96%D0%B3%D1%83%D0%B4%D1%96%20UA.png" catchup-days="0", Бігуді UA
-https://live.uspeh.my/9328/video.m3u8?token=JNbLLwxquHVfzGHP
+https://live.uspeh.my/9328/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="Bolt HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/BOLT%20HD.png" catchup-days="0", Bolt HD UA
-https://live.uspeh.my/9329/video.m3u8?token=JNbLLwxquHVfzGHP
+https://live.uspeh.my/9329/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="Star Cinema HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/Star%20Cinema%20HD%20UA.png" catchup-days="0", Star Cinema HD UA
-https://live.uspeh.my/9330/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 tvg-id="Інтер HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%98%D0%BD%D1%82%D0%B5%D1%80%20UA.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8089/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="7", Інтер HD UA
-https://live.uspeh.my/8089/video.m3u8?token=JNbLLwxquHVfzGHP
+https://live.uspeh.my/9330/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="Інтер HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%98%D0%BD%D1%82%D0%B5%D1%80%20UA.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8089/video-${start}-${duration}.m3u8?token=CnzFfhGywnYLtwQr" timeshift="7", Інтер HD UA
+https://live.uspeh.my/8089/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="Рада HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A0%D0%B0%D0%B4%D0%B0%20HD.png" catchup-days="0", Рада HD UA
-https://live.uspeh.my/8347/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 tvg-id="СТБ HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D0%A2%D0%91%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8090/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="7", ТБ HD UA
-https://live.uspeh.my/8090/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 tvg-id="ТЕТ HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A2%D0%95%D0%A2%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8138/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="7", ТЕТ HD UA
-https://live.uspeh.my/8138/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 tvg-id="НТН HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%A2%D0%9D.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8280/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="7", НТН HD UA
-https://live.uspeh.my/8280/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 tvg-id="Новий канал HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%BE%D0%B2%D0%B8%D0%B9%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8130/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="7", Канал HD UA
-https://live.uspeh.my/8130/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 tvg-id="Мега HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9C%D0%B5%D0%B3%D0%B0%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8100/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="7", Мега HD UA
-https://live.uspeh.my/8100/video.m3u8?token=JNbLLwxquHVfzGHP
+https://live.uspeh.my/8347/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="СТБ HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D0%A2%D0%91%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8090/video-${start}-${duration}.m3u8?token=CnzFfhGywnYLtwQr" timeshift="7", ТБ HD UA
+https://live.uspeh.my/8090/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="ТЕТ HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A2%D0%95%D0%A2%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8138/video-${start}-${duration}.m3u8?token=CnzFfhGywnYLtwQr" timeshift="7", ТЕТ HD UA
+https://live.uspeh.my/8138/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="НТН HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%A2%D0%9D.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8280/video-${start}-${duration}.m3u8?token=CnzFfhGywnYLtwQr" timeshift="7", НТН HD UA
+https://live.uspeh.my/8280/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="Новий канал HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9D%D0%BE%D0%B2%D0%B8%D0%B9%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8130/video-${start}-${duration}.m3u8?token=CnzFfhGywnYLtwQr" timeshift="7", Канал HD UA
+https://live.uspeh.my/8130/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="Мега HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%9C%D0%B5%D0%B3%D0%B0%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8100/video-${start}-${duration}.m3u8?token=CnzFfhGywnYLtwQr" timeshift="7", Мега HD UA
+https://live.uspeh.my/8100/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="FILMUADRAMA HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/Film%20UA%20Drama.png" catchup-days="0", FILMUADRAMA HD UA
-https://live.uspeh.my/8314/video.m3u8?token=JNbLLwxquHVfzGHP
+https://live.uspeh.my/8314/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="Суспільне Культура UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D1%83%D1%81%D0%BF%D1%96%D0%BB%D1%8C%D0%BD%D0%B5%20%D0%9A%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%B0%20HD.png" catchup-days="0", Суспільне Культура UA
-https://live.uspeh.my/8816/video.m3u8?token=JNbLLwxquHVfzGHP
+https://live.uspeh.my/8816/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="Суспільне Спорт HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D1%83%D1%81%D0%BF%D1%96%D0%BB%D1%8C%D0%BD%D0%B5%20%D0%A1%D0%BF%D0%BE%D1%80%D1%82%20HD.png" catchup-days="0", Суспільне Спорт HD UA
-https://live.uspeh.my/8828/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 tvg-id="Setanta Sports HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/Setanta%20Sports+%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8382/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="7", Setanta Sports HD UA
-https://live.uspeh.my/8382/video.m3u8?token=JNbLLwxquHVfzGHP
-#EXTINF:-1 tvg-id="Setanta Sports + HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/Setanta%20Sports%20Ukraine%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8329/video-${start}-${duration}.m3u8?token=JNbLLwxquHVfzGHP" timeshift="7", Setanta Sports + HD UA
-https://live.uspeh.my/8329/video.m3u8?token=JNbLLwxquHVfzGHP
+https://live.uspeh.my/8828/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="Setanta Sports HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/Setanta%20Sports+%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8382/video-${start}-${duration}.m3u8?token=CnzFfhGywnYLtwQr" timeshift="7", Setanta Sports HD UA
+https://live.uspeh.my/8382/video.m3u8?token=CnzFfhGywnYLtwQr
+#EXTINF:-1 tvg-id="Setanta Sports + HD UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/Setanta%20Sports%20Ukraine%20HD.png" catchup="default" catchup-days="7" catchup-source="https://live.uspeh.my/8329/video-${start}-${duration}.m3u8?token=CnzFfhGywnYLtwQr" timeshift="7", Setanta Sports + HD UA
+https://live.uspeh.my/8329/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="Sport 1 UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D0%BF%D0%BE%D1%80%D1%82-1%20UA.png" catchup-days="0", Sport 1 UA
-https://live.uspeh.my/8234/video.m3u8?token=JNbLLwxquHVfzGHP
+https://live.uspeh.my/8234/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="Sport 2 UA" group-title="Украина-test"  tvg-logo="https://icon.uspeh.my/icon/%D0%A1%D0%BF%D0%BE%D1%80%D1%82-2%20UA.png" catchup-days="0", Sport 2 UA
-https://live.uspeh.my/8235/video.m3u8?token=JNbLLwxquHVfzGHP
+https://live.uspeh.my/8235/video.m3u8?token=CnzFfhGywnYLtwQr
 
 
 #EXTINF:-1 group-title="ТЕСТ-02-12" tvg-id="1plus1" tvg-name="1+1 Марафон",1+1 Марафон
@@ -967,215 +967,3 @@ http://194.213.121.1:4321/udp/228.0.0.19:1234
 #EXTINF:-1 group-title="ТЕСТ-05-12",PL.TV HD
 http://194.213.121.1:4321/udp/228.0.2.219:1234
 
-
-
-#EXTINF:0 tvg-id="elb783" catchup="flussonic" catchup-days="3" tvg-name="AMC (UA)" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/films/amc.png",AMC (UA)
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/AMC/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="elb687" catchup="flussonic" catchup-days="3" tvg-name="1+1" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/1plus1.png",1+1
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/1plus1/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="elb687" catchup="flussonic" catchup-days="3" tvg-name="1+1 HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/1plus1.png",1+1 HD
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/1plus1_HD_UA/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="elb689" catchup="flussonic" catchup-days="3" tvg-name="1+1 Украина UA" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/1plus1-ukraina.png",1+1 Украина UA
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c2l8u2d4f9l1a3r7e2/aa_2_5019/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="elb688" catchup="flussonic" catchup-days="3" tvg-name="1+1 International UA" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/1plus1-int.png",1+1 International UA
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c3l8u2d4f9l1a3r7e3/aa_2_5020/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="elb699" catchup="flussonic" catchup-days="3" tvg-name="2+2 HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/2plus2.png",2+2 HD
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/2plus2/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="elb692" catchup="flussonic" catchup-days="3" tvg-name="24 Украина (24 новини) HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/24news-ua.png",24 Украина (24 новини) HD
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/24_novini/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="elb1272" catchup="flussonic" catchup-days="3" tvg-name="Da Vinci Learning UA" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/poznanie/da-vinci.png",Da Vinci Learning UA
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/7_kAnAl_odessA/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="elb2615" catchup="flussonic" catchup-days="3" tvg-name="Рибалка ТВ UA HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/rybalka.png",Рибалка ТВ UA HD
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/Bambarbia_TV/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="elb1385" catchup="flussonic" catchup-days="3" tvg-name="ENTER-фильм" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/enter-film.png",ENTER-фильм
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/enter_film/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="elb1385" catchup="flussonic" catchup-days="3" tvg-name="ENTER-фильм HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/enter-film.png",ENTER-фильм HD
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/enter_film_hd/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="elb4326" catchup="flussonic" catchup-days="3" tvg-name="Epoque" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/epoque.png",Epoque
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/Epoque/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="elb1503" catchup="flussonic" catchup-days="3" tvg-name="Film.Ua Drama" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/filmua-drama.png",Film.Ua Drama
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/FilmUADrama/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="elb1617" catchup="flussonic" catchup-days="3" tvg-name="ICTV2 HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/ictv-ukraine.png",CTV2 HD
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/ICTV/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="elb2303" catchup="flussonic" catchup-days="3" tvg-name="Oboz TV" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/oboz-tv.png",Oboz TV
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/OBOZ_TV/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="elb3111" catchup="flussonic" catchup-days="3" tvg-name="ТВА" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/tva.png",ТВА
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/TVA/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1186" catchup="flussonic" catchup-days="3" tvg-name="UA TV" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/ua-tv.png",UA TV
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/UA_TV/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1187" catchup="flussonic" catchup-days="3" tvg-name="UA: Кропивницький" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/ua-kropyvnycky.png",UA: Кропивницький
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/UA_kropivnic_kiiy/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1188" catchup="flussonic" catchup-days="3" tvg-name="UA: Перший HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/ua-pershy.png",UA: Перший HD
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/UA_pershiiy/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1188" catchup="flussonic" catchup-days="3" tvg-name="UA: Перший" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/ua-pershy.png",UA: Перший
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/UA_pershiiy_HD/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1189" catchup="flussonic" catchup-days="3" tvg-name="UA: Полтава" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/ua-poltava.png",UA: Полтава
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/UA_poltAvA/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1191" catchup="flussonic" catchup-days="3" tvg-name="Zoom" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/zoom.png",Zoom
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/ZOOM/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1191" catchup="flussonic" catchup-days="3" tvg-name="Zoom HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/zoom.png",Zoom HD
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/ZOOM_HD/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1192" catchup="flussonic" catchup-days="3" tvg-name="Аверс" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/avers.png",Аверс
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/Avers/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="579" catchup="flussonic" catchup-days="3" tvg-name="Глас" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/glas.png",Глас
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/glAs/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1193" catchup="flussonic" catchup-days="3" tvg-name="Дача" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/dacha.png",Дача
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/dAchA/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1193" catchup="flussonic" catchup-days="3" tvg-name="Дача HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/dacha.png",Дача HD
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/dAchA_HD/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1194" catchup="flussonic" catchup-days="3" tvg-name="Днiпро TV" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/dniprotv.png",Днiпро TV
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/dnipro/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1195" catchup="flussonic" catchup-days="3" tvg-name="Думская TV Одесса" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/dumskaya.png",Думская TV Одесса
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/dumskAya_TV__odessA__HD/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1196" catchup="flussonic" catchup-days="3" tvg-name="IНТЕР" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/inter-ua.png",IНТЕР
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/inter/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1197" catchup="flussonic" catchup-days="3" tvg-name="K1" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/k1-ua.png",K1
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/k1/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1197" catchup="flussonic" catchup-days="3" tvg-name="K1 HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/k1-ua.png",K1 HD
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/k1_HD/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1198" catchup="flussonic" catchup-days="3" tvg-name="K2" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/k2-ua.png",K2
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/k2/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1198" catchup="flussonic" catchup-days="3" tvg-name="K2 HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/k2-ua.png",K2 HD
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/k2_HD/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1199" catchup="flussonic" catchup-days="3" tvg-name="Квартал ТВ" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/kvartal-tv.png",Квартал ТВ
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/kvArtAl_tv_HD/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1200" catchup="flussonic" catchup-days="3" tvg-name="Кус-кус" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/kus-kus.png",Кус-кус
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/kus-kus_HD/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1201" catchup="flussonic" catchup-days="3" tvg-name="Мега" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/mega-ua.png",Мега
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/megA/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1201" catchup="flussonic" catchup-days="3" tvg-name="Мега HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/mega-ua.png",Мега HD
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/megA_HD/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1202" catchup="flussonic" catchup-days="3" tvg-name="НТН" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/ntn.png",НТН
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/ntn/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="579" catchup="flussonic" catchup-days="3" tvg-name="НадiЯ" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/nadia.png",НадiЯ
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/nAdiya/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="nauka" catchup="flussonic" catchup-days="3" tvg-name="Наука" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/nauka.png",Наука
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/nAukA/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1204" catchup="flussonic" catchup-days="3" tvg-name="Новый канал" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/novy-kanal-ua.png",Канал
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/novbIiy_kAnAl/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1205" catchup="flussonic" catchup-days="3" tvg-name="Новый мир" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/novy-mir.png",Новый мир
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/novbIiy_mir/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="579" catchup="flussonic" catchup-days="3" tvg-name="ОНТ Одесса" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/ontodessa.png",ОНТ Одесса
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/ont_odessA/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="579" catchup="flussonic" catchup-days="3" tvg-name="ОТВ Днепр" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/otvgnepr.png",ОТВ Днепр
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/otv__dnepr_/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1206" catchup="flussonic" catchup-days="3" tvg-name="Оце" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/otse.png",Оце
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/oce/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="579" catchup="flussonic" catchup-days="3" tvg-name="Орбита" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/orbita.png",Орбита
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/orbitA/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1207" catchup="flussonic" catchup-days="3" tvg-name="Прямий UA" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/priamyj.png",Прямий UA
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/pryamiiy__UA_/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1208" catchup="flussonic" catchup-days="3" tvg-name="Пиксель" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/pixel.png",Пиксель
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/piksel_/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1208" catchup="flussonic" catchup-days="3" tvg-name="Пиксель HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/pixel.png",Пиксель HD
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/piksel__HD/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1209" catchup="flussonic" catchup-days="3" tvg-name="Плюс-Плюс" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/plusplus.png",Плюс-Плюс
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/plyus_plyus/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1209" catchup="flussonic" catchup-days="3" tvg-name="Плюс-плюс HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/plusplus.png",Плюс-плюс HD
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/plyus_plyus_HD/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1210" catchup="flussonic" catchup-days="3" tvg-name="Полтавське ТВ" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/poltavsketv.png",Полтавське ТВ
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/poltAvs_ke_tv/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1211" catchup="flussonic" catchup-days="3" tvg-name="Рада" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/rada-ua.png",Рада
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/rAdA/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1212" catchup="flussonic" catchup-days="3" tvg-name="СТБ" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/stb-ua.png",ТБ
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/stb/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1213" catchup="flussonic" catchup-days="3" tvg-name="Сонце" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/sonce.png",Сонце
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/sonce/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="elb684" catchup="flussonic" catchup-days="3" tvg-name="Первый автомобильный" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/1auto.png",Первый автомобильный
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c3l8u2d4f9l1a3r7e3/1avto/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1215" catchup="flussonic" catchup-days="3" tvg-name="Тет" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/tet.png",Тет
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/tet/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1215" catchup="flussonic" catchup-days="3" tvg-name="Тет HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/tet.png",Тет HD
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/tet_HD/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="1216" catchup="flussonic" catchup-days="3" tvg-name="Униан HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/unian.png",Униан HD
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/uniAn_HD/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="elb2935" catchup="flussonic" catchup-days="3" tvg-name="Сварожичи" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/svarozhichi.png",Сварожичи
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/svArozhichi_HD/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="579" catchup="flussonic" catchup-days="3" tvg-name="Эспресо ТВ" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/espreso-tv.png",Эспресо ТВ
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/aespreso_TV_UA/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="579" catchup="flussonic" catchup-days="3" tvg-name="Южная Волна" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/juzhnajavolna.png",Южная Волна
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c6l8u2d4f9l1a3r7e6/yuzhnAya_volnA/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="elb1162" catchup="flussonic" catchup-days="3" tvg-name="Cine+ HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/cine-plus.png",Cine+ HD
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/cine_plus_hd/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="elb1163" catchup="flussonic" catchup-days="3" tvg-name="Cine+ Hit HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/cine-plus-hit-hd.png",Cine+ Hit HD
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/cine_plus_hit/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="elb1164" catchup="flussonic" catchup-days="3" tvg-name="Cine+ Kids HD" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/cine-plus-kids.png",Cine+ Kids HD
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/cine_plus_kids_hd/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="elb1165" catchup="flussonic" catchup-days="3" tvg-name="Cine+ Legend" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/cine-plus-ledend.png",Cine+ Legend
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/cine_plus_legend/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="elb1166" catchup="flussonic" catchup-days="3" tvg-name="Cine+ Mix" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/ukraina/cine-plus-mix.png",Cine+ Mix
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/cine_plus_mix/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="elb2889" catchup="flussonic" catchup-days="3" tvg-name="Star Family HD UA" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/kinoInt/star-family.png",Star Family HD UA
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/star_family_ua_hd/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
-#EXTINF:0 tvg-id="elb2887" catchup="flussonic" catchup-days="3" tvg-name="Star Cinema HD UA" group-title="Украина (UA)" tvg-logo="http://img.velestore.su/img/logos/kinoInt/star-cinema.png",Star Cinema HD UA
-#EXTGRP:Украина (UA)
-http://c.velestore.su:8880/bal_c8l8u2d4f9l1a3r7e8/star_cinema_ua_hd/video.m3u8?token=ZGVuaXNjcjd8fE16RXhNakU1T0RVPQ==
