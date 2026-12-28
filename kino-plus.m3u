@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"  
-#EXTINF:-1,🚦❄️27.12.2026|14-45|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🚦❄️28.12.2026|13-20|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 
@@ -123,17 +123,6 @@ http://195.189.60.253/118/index.m3u8
 http://195.189.60.253/zakon_tv_hd/video.m3u8
 #EXTINF:-1 group-title="Україна 🇺🇦",МАСОН ТВ
 http://195.189.60.253/mason_tv_hd/video.m3u8
-#EXTINF:0  tvg-id="http://ottiptvfilmtvgroup.zapto.org:8568/epg.xml"  tvg-name="FILM TV HD" group-title="Україна 🇺🇦" tvg-logo="http://filmtvgroup.site/uploads/channel/FILMTVHD.png",FILM TV HD
-
-https://ottiptvfilmtvgroup.zapto.org:8080/kino_tv/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
-#EXTINF:0  tvg-id="http://ottiptvfilmtvgroup.zapto.org:8568/epg.xml"  tvg-name="FILM TV Кінозал" group-title="Україна 🇺🇦" tvg-logo="http://filmtvgroup.site/uploads/channel/K1.png",FILM TV Кінозал
-
-https://ottiptvfilmtvgroup.zapto.org:8080/FILMTVKinozal/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
-#EXTINF:0  tvg-id="http://ottiptvfilmtvgroup.zapto.org:8568/epg.xml"  tvg-name="Новосілки ТБ" group-title="Україна 🇺🇦" tvg-logo="http://filmtvgroup.site/uploads/channel/novosilkylogo2024best.png",Новосілки ТБ
-
-https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
-#EXTINF:-1 group-title="Україна 🇺🇦",Бровари Кіно TV
-https://live20.bozztv.com/giatv/giatv-88882com/88882com/chunks.m3u8
 #EXTINF:-1 group-title="Україна 🇺🇦",МИ+ УКРАЇНА HD
 https://api-tv.ipnet.ua/api/v1/manifest/2118742680.m3u8
 
@@ -1318,3 +1307,42 @@ https://fr-01.smotret-televizor.sbs/live/h52MYt-8srKfJFwa.m3u8
 #EXTINF:-1 group-title="Antenna TV", Trash
 https://fr-01.smotret-televizor.sbs/live/VbRatVsGlwOWFf1c.m3u8
 
+
+#EXTINF:-1 group-title="SMAYL",TV1000 HD 
+http://91.205.196.18:8000/play/a02j
+#EXTINF:-1 group-title="SMAYL",КИНОМИКС HD 
+http://91.205.196.18:8000/play/a02k
+#EXTINF:-1 group-title="SMAYL",КИНОПРЕМЬЕРА HD 
+http://91.205.196.18:8000/play/a02m
+#EXTINF:-1 group-title="SMAYL",Наше Новое кино
+http://91.205.196.18:8000/play/a03k
+#EXTINF:-1 group-title="SMAYL",МУЖСКОЕ КИНО HD
+http://91.205.196.18:8000/play/a02n
+#EXTINF:-1 group-title="SMAYL",ИНДИЙСКОЕ КИНО 
+http://91.205.196.18:8000/play/a02q
+#EXTINF:-1 group-title="SMAYL",ИНДИЯ 
+http://91.205.196.18:8000/play/a02r
+#EXTINF:-1 group-title="SMAYL",ЕВРОКИНО HD 
+http://91.205.196.18:8000/play/a02o
+#EXTINF:-1 group-title="SMAYL",ТВ3
+http://91.205.196.18:8000/play/a02p
+#EXTINF:-1 group-title="SMAYL",СТС 
+http://91.205.196.18:8000/play/a019
+#EXTINF:-1 group-title="SMAYL",ПЯТНИЦА 
+http://91.205.196.18:8000/play/a01a
+#EXTINF:-1 group-title="SMAYL",ДОМАШНИЙ 
+http://91.205.196.18:8000/play/a01b
+#EXTINF:-1 group-title="SMAYL",ПЕРЕЦ 
+http://91.205.196.18:8000/play/a01d
+#EXTINF:-1 group-title="SMAYL",ЧЕ 
+http://91.205.196.18:8000/play/a01e
+#EXTINF:-1 group-title="SMAYL",Ю
+http://91.205.196.18:8000/play/a01f
+#EXTINF:-1 group-title="SMAYL",Домашний international
+http://91.205.196.18:8000/play/a037
+#EXTINF:-1 group-title="SMAYL",СТС International
+http://91.205.196.18:8000/play/a036
+#EXTINF:-1 group-title="SMAYL",СТС Kids International
+http://91.205.196.18:8000/play/a03a
+#EXTINF:-1 group-title="SMAYL",Top Film
+http://91.205.196.18:8000/play/a03e

@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"  
-#EXTINF:-1,🚦❄️27.12.2026|14-45|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🚦❄️28.12.2026|13-20|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 
@@ -180,3 +180,19 @@ https://fr-01.smotret-televizor.sbs/live/-bc4aMuasibFzK1Y.m3u8
 https://fr-01.smotret-televizor.sbs/live/ab-CgzO9cXgr3FUQ.m3u8
 
 
+#EXTINF:-1 group-title="SMAYL", Discovery Channel
+http://91.205.196.18:8000/play/a023
+#EXTINF:-1 group-title="SMAYL",NATIONAL GEOGRAPHIC 
+http://91.205.196.18:8000/play/a024
+#EXTINF:-1 group-title="SMAYL",АВТО ПЛЮС 
+http://91.205.196.18:8000/play/a026
+#EXTINF:-1 group-title="SMAYL",TLC
+http://91.205.196.18:8000/play/a027
+#EXTINF:-1 group-title="SMAYL",Охотник и рыболов HD 
+http://91.205.196.18:8000/play/a028
+#EXTINF:-1 group-title="SMAYL",ANIMAL PLANET HD 
+http://91.205.196.18:8000/play/a029
+#EXTINF:-1 group-title="SMAYL",Nat Geo Wild HD
+http://91.205.196.18:8000/play/a02a
+#EXTINF:-1 group-title="SMAYL",КУХНЯ ТВ 
+http://91.205.196.18:8000/play/a02b
