@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"  
-#EXTINF:-1,🚦❄️28.12.2026|14-00|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🚦❄️29.12.2026|04-30|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 #EXTINF:-1 group-title="SPORT 🏆",X-Stream
@@ -131,6 +131,38 @@ http://185.249.173.133:3333/play/a0as/index.m3u8
 http://185.249.173.133:3333/play/a0c0/index.m3u8
 #EXTINF:-1 group-title="ТЕСТ-19-12",QAZSPORT HD
 http://185.249.173.133:3333/play/a03j/index.m3u8
+
+
+#EXTINF:-1 group-title="Спорткомплекс 🏆-VPN",MMA-TV
+http://tv.ttk.mx:9196
+#EXTINF:-1 group-title="Спорткомплекс 🏆-VPN",Viasat Sport
+http://tv.ttk.mx:9187
+#EXTINF:-1 group-title="Спорткомплекс 🏆-VPN",МАТЧ HD
+http://tv.ttk.mx:9094
+#EXTINF:-1 group-title="Спорткомплекс 🏆-VPN",Матч ТВ
+http://tv.ttk.mx:9002
+#EXTINF:-1 group-title="Спорткомплекс 🏆-VPN",Матч Премьер
+http://tv.ttk.mx:10000
+#EXTINF:-1 group-title="Спорткомплекс 🏆-VPN",Матч! Арена
+http://tv.ttk.mx:9153
+#EXTINF:-1 group-title="Спорткомплекс 🏆-VPN",Матч! Страна
+http://tv.ttk.mx:9154
+#EXTINF:-1 group-title="Спорткомплекс 🏆-VPN",Матч! Игра
+http://tv.ttk.mx:9152
+#EXTINF:-1 group-title="Спорткомплекс 🏆-VPN",МАТЧ! БОЕЦ
+http://tv.ttk.mx:9107
+#EXTINF:-1 group-title="Спорткомплекс 🏆-VPN",МАТЧ! ФУТБОЛ 1 HD
+http://tv.ttk.mx:9114
+#EXTINF:-1 group-title="Спорткомплекс 🏆-VPN",Матч! футбол 1
+http://tv.ttk.mx:9108
+#EXTINF:-1 group-title="Спорткомплекс 🏆-VPN",МАТЧ! ФУТБОЛ 2 HD
+http://tv.ttk.mx:9111
+#EXTINF:-1 group-title="Спорткомплекс 🏆-VPN",Матч! Футбол 3
+http://tv.ttk.mx:9112
+#EXTINF:-1 group-title="Спорткомплекс 🏆-VPN",МАТЧ! ФУТБОЛ 3 HD
+http://tv.ttk.mx:9116
+#EXTINF:-1 group-title="Спорткомплекс 🏆-VPN",Футбол
+http://tv.ttk.mx:9065
 
 
 #EXTINF:-1  group-title="Vivacom (VPN)",Max Sport 1 HD

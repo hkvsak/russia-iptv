@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"  
-#EXTINF:-1,🚦❄️28.12.2026|14-00|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🚦❄️29.12.2026|04-30|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
 
@@ -1347,37 +1347,3 @@ http://91.205.196.18:8000/play/a03a
 #EXTINF:-1 group-title="SMAYL",Top Film
 http://91.205.196.18:8000/play/a03e
 
-
-
-#EXTINF:-1 group-title="ТЕСТ-28-12",КИНОХИТ
-http://193.30.239.250:16061/streams/media/kinohit_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",КОМЕДИЯ
-http://193.30.239.250:16061/streams/media/komediya_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",МУЖСКОЕ ТВ
-http://193.30.239.250:16061/streams/media/muzhskoe-kino_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",КИНОСЕМЬЯ
-http://193.30.239.250:16065/streams/media/kinosemya_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",КИНОСВИДАНИЕ
-http://193.30.239.250:16065/streams/media/kinosvidanie_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",Hollywood
-http://193.30.239.250:16065/streams/media/hollywood_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",viju-megahit
-http://193.30.239.250:16065/streams/media/viju-megahit_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",amedia-hit
-http://193.30.239.250:16061/streams/media/amedia-hit_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",amedia-premium
-http://193.30.239.250:16061/streams/media/amedia-premium_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",kineko
-http://193.30.239.250:16061/streams/media/kineko_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",kamedi
-http://193.30.239.250:16062/streams/media/kamedi_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",dom-kino-premium-hd
-http://193.30.239.250:16063/streams/media/dom-kino-premium-hd_1920x1080/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",bestseller
-http://193.30.239.250:16063/streams/media/russkiy-bestseller_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",detektiv
-http://193.30.239.250:16063/streams/media/russkiy-detektiv_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",star-cinema
-http://193.30.239.250:16063/streams/media/star-cinema_720x576/index.m3u8
-#EXTINF:-1 group-title="ТЕСТ-28-12",star-family
-http://193.30.239.250:16063/streams/media/star-family_720x576/index.m3u8
