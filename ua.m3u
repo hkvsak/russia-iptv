@@ -1,6 +1,113 @@
 #EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"  
-#EXTINF:-1,🚦❄️29.12.2026|04-30|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
+#EXTINF:-1,🚦❄️30.12.2026|08-30|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
+
+#EXTINF:0 group-title="Познавательные" tvg-id="food-time-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/0f9c55bbae11c936c27654fffec08e6d.png" tvg-rec="7" catchup-days="7",Food Time HD
+#EXTGRP:Познавательные
+http://bethoven.af-stream.com:8080/s/bhibwbye/food-time-hd/video.m3u8
+#EXTINF:0 group-title="Познавательные" tvg-id="kuxnya-tv-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/e44d980a72b3055a249702c0ba19cb53.png" tvg-rec="7" catchup-days="7",Кухня ТВ HD
+#EXTGRP:Познавательные
+http://bethoven.af-stream.com:8080/s/bhibwbye/kuxnya-tv-hd/video.m3u8
+#EXTINF:0 group-title="Познавательные" tvg-id="eda" tvg-logo="https://af-play.com/storage/images/pack_logos/65a31680559776930656c05ddd75bb39.png" tvg-rec="7" catchup-days="7",Еда
+#EXTGRP:Познавательные
+http://bethoven.af-stream.com:8080/s/bhibwbye/eda/video.m3u8
+#EXTINF:0 group-title="Познавательные" tvg-id="eda-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/9ac9c3a8882c83324fe8beac383c3ca6.png" tvg-rec="7" catchup-days="7",Еда HD
+#EXTGRP:Познавательные
+http://bethoven.af-stream.com:8080/s/bhibwbye/eda-hd/video.m3u8
+#EXTINF:0 group-title="Познавательные" tvg-id="fashion-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/77c2872b228d56d289edf8ebf42d36d5.png" tvg-rec="0" catchup-days="0",Fashion and LifeStyle HD
+#EXTGRP:Познавательные
+http://bethoven.af-stream.com:8080/s/bhibwbye/fashion-hd/video.m3u8
+#EXTINF:0 group-title="Украина" tvg-id="24ch-ua-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/a9a18159489d2701e22f92a8a0e05f5e.png" tvg-rec="7" catchup-days="7",24 Канал HD
+#EXTGRP:Украина
+http://bethoven.af-stream.com:8080/s/bhibwbye/24ch-ua-hd/video.m3u8
+#EXTINF:0 group-title="Украина" tvg-id="ntn-ua-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/43282250911ce06825c752587601ab80.png" tvg-rec="7" catchup-days="7",НТН HD
+#EXTGRP:Украина
+http://bethoven.af-stream.com:8080/s/bhibwbye/ntn-ua-hd/video.m3u8
+#EXTINF:0 group-title="Украина" tvg-id="tet-ua-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/124eb36fe79d08c024cf48c6e5b07cf5.png" tvg-rec="7" catchup-days="7",ТЕТ HD
+#EXTGRP:Украина
+http://bethoven.af-stream.com:8080/s/bhibwbye/tet-ua-hd/video.m3u8
+#EXTINF:0 group-title="Украина" tvg-id="espresso-ua-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/2bd0b013b187ef47dd88e38128c3717f.png" tvg-rec="7" catchup-days="7",Eспресо TV HD
+#EXTGRP:Украина
+http://bethoven.af-stream.com:8080/s/bhibwbye/espresso-ua-hd/video.m3u8
+#EXTINF:0 group-title="Украина" tvg-id="tonis-ua-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/3721bc2f5356b1023f5fc7a10aba9dbf.png" tvg-rec="7" catchup-days="7",Прямий HD
+#EXTGRP:Украина
+http://bethoven.af-stream.com:8080/s/bhibwbye/tonis-ua-hd/video.m3u8
+#EXTINF:0 group-title="Украина" tvg-id="k1-ua-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/792d37bb51f0369ccef873c4a5261e37.png" tvg-rec="7" catchup-days="7",K1 UA HD
+#EXTGRP:Украина
+http://bethoven.af-stream.com:8080/s/bhibwbye/k1-ua-hd/video.m3u8
+#EXTINF:0 group-title="Украина" tvg-id="k2-ua-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/5f0e4b7ace82fc1471d033a6895229f6.png" tvg-rec="7" catchup-days="7",K2 UA HD
+#EXTGRP:Украина
+http://bethoven.af-stream.com:8080/s/bhibwbye/k2-ua-hd/video.m3u8
+#EXTINF:0 group-title="Украина" tvg-id="kvartal-tv-ua-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/2f327716f95ccefa8654f498714fa2e8.png" tvg-rec="7" catchup-days="7",Квартал ТВ HD
+#EXTGRP:Украина
+http://bethoven.af-stream.com:8080/s/bhibwbye/kvartal-tv-ua-hd/video.m3u8
+#EXTINF:0 group-title="Украина" tvg-id="5kanal-ukraina-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/4935141cf32be55291c78e38e733a57e.png" tvg-rec="7" catchup-days="7",5 канал HD UA
+#EXTGRP:Украина
+http://bethoven.af-stream.com:8080/s/bhibwbye/5kanal-ukraina-hd/video.m3u8
+#EXTINF:0 group-title="Украина" tvg-id="tvoe-kino-hit-ua-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/5b3b1a4069909ffb3b07679513da29d5.png" tvg-rec="7" catchup-days="7",Твоє кіно. Хіт HD
+#EXTGRP:Украина
+http://bethoven.af-stream.com:8080/s/bhibwbye/tvoe-kino-hit-ua-hd/video.m3u8
+#EXTINF:0 group-title="Украина" tvg-id="tvoe-kino-action-ua-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/a63fe2c6c2ddc0d01c6764a991697023.png" tvg-rec="7" catchup-days="7",Твоє кіно. Action HD
+#EXTGRP:Украина
+http://bethoven.af-stream.com:8080/s/bhibwbye/tvoe-kino-action-ua-hd/video.m3u8
+#EXTINF:0 group-title="Украина" tvg-id="tvoe-kino-relax-ua-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/ea656ea5e5fc5f31bd10f92c6d7f60a3.png" tvg-rec="7" catchup-days="7",Твоє кіно. Relax HD
+#EXTGRP:Украина
+http://bethoven.af-stream.com:8080/s/bhibwbye/tvoe-kino-relax-ua-hd/video.m3u8
+#EXTINF:0 group-title="Украина" tvg-id="tviy-serial-ua-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/32617d5d78aa3b2c2c90850f1dbc8249.png" tvg-rec="7" catchup-days="7",Твій Серіал HD
+#EXTGRP:Украина
+http://bethoven.af-stream.com:8080/s/bhibwbye/tviy-serial-ua-hd/video.m3u8
+#EXTINF:0 group-title="Украина" tvg-id="kino-premiere-ua-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/79e28805cf8f20aa307ecc17fefcbe05.png" tvg-rec="7" catchup-days="7",Kino Premiere HD
+#EXTGRP:Украина
+http://bethoven.af-stream.com:8080/s/bhibwbye/kino-premiere-ua-hd/video.m3u8
+#EXTINF:0 group-title="Украина" tvg-id="kino-action-ua-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/9c0dbd640b1957be52c2f35ffc47c1f8.png" tvg-rec="7" catchup-days="7",Kino Action HD
+#EXTGRP:Украина
+http://bethoven.af-stream.com:8080/s/bhibwbye/kino-action-ua-hd/video.m3u8
+#EXTINF:0 group-title="Украина" tvg-id="kino-comedy-ua" tvg-logo="https://af-play.com/storage/images/channel_logos/ba0facb1f6d314d8ec31ccfcb24b2c8a.png" tvg-rec="7" catchup-days="7",Kino Comedy HD
+#EXTGRP:Украина
+http://bethoven.af-stream.com:8080/s/bhibwbye/kino-comedy-ua/video.m3u8
+#EXTINF:0 group-title="Украина" tvg-id="super-plus-ua-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/7fb4709428bc68766fc541c017c9f3af.png" tvg-rec="7" catchup-days="7",Super+ HD
+#EXTGRP:Украина
+http://bethoven.af-stream.com:8080/s/bhibwbye/super-plus-ua-hd/video.m3u8
+#EXTINF:0 group-title="Украина" tvg-id="star-cinema-ua-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/4a60fa143f692d24901f13ce5d98231c.png" tvg-rec="7" catchup-days="7",Star Cinema HD
+#EXTGRP:Украина
+http://bethoven.af-stream.com:8080/s/bhibwbye/star-cinema-ua-hd/video.m3u8
+#EXTINF:0 group-title="Украина" tvg-id="bolt-ua-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/a406e558aa6479815b5cc15e60f8bee6.png" tvg-rec="7" catchup-days="7",Болт HD
+#EXTGRP:Украина
+http://bethoven.af-stream.com:8080/s/bhibwbye/bolt-ua-hd/video.m3u8
+#EXTINF:0 group-title="Украина" tvg-id="enter-film-ua-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/59f90b6fd2719ef638fee21fa7840831.png" tvg-rec="7" catchup-days="7",Enter-фильм HD
+#EXTGRP:Украина
+http://bethoven.af-stream.com:8080/s/bhibwbye/enter-film-ua-hd/video.m3u8
+#EXTINF:0 group-title="Украина" tvg-id="ictv-ua-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/c1208931dd7581f438fb7e6c81c08fda.png" tvg-rec="7" catchup-days="7",ICTV HD
+#EXTGRP:Украина
+http://bethoven.af-stream.com:8080/s/bhibwbye/ictv-ua-hd/video.m3u8
+#EXTINF:0 group-title="Украина" tvg-id="ictv2-ua-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/c5e8166da597ab660d9295a5cf7c9ac5.png" tvg-rec="7" catchup-days="7",ICTV2 HD
+#EXTGRP:Украина
+http://bethoven.af-stream.com:8080/s/bhibwbye/ictv2-ua-hd/video.m3u8
+#EXTINF:0 group-title="Украина" tvg-id="stb-ua-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/ea2879beaac1594ceac50346b7c7a305.png" tvg-rec="7" catchup-days="7",СТБ HD
+#EXTGRP:Украина
+http://bethoven.af-stream.com:8080/s/bhibwbye/stb-ua-hd/video.m3u8
+#EXTINF:0 group-title="Украина" tvg-id="pervyj-ua-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/e5e8b41181342129a7a8ce1f0b4c34d6.png" tvg-rec="7" catchup-days="7",Перший Національний HD
+#EXTGRP:Украина
+http://bethoven.af-stream.com:8080/s/bhibwbye/pervyj-ua-hd/video.m3u8
+#EXTINF:0 group-title="Украина" tvg-id="pershy-zahidny-ua-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/1c5cdc496380566fafce78c45afe341a.png" tvg-rec="7" catchup-days="7",Перший Західний HD
+#EXTGRP:Украина
+http://bethoven.af-stream.com:8080/s/bhibwbye/pershy-zahidny-ua-hd/video.m3u8
+#EXTINF:0 group-title="Украина" tvg-id="suspilne-kyiv-ua-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/856d75703a4e57d6db3ccdd63e276994.png" tvg-rec="7" catchup-days="7",Суспільне Київ HD
+#EXTGRP:Украина
+http://bethoven.af-stream.com:8080/s/bhibwbye/suspilne-kyiv-ua-hd/video.m3u8
+#EXTINF:0 group-title="Украина" tvg-id="kyiv-tv-ua-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/27a7298c5f8870436abec61c9f52bd7e.png" tvg-rec="7" catchup-days="7",Київ TV HD
+#EXTGRP:Украина
+http://bethoven.af-stream.com:8080/s/bhibwbye/kyiv-tv-ua-hd/video.m3u8
+#EXTINF:0 group-title="Украина" tvg-id="inter-ua-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/8ecde299d0c2862e37ea7fd7e7688ad1.png" tvg-rec="7" catchup-days="7",Интер HD
+#EXTGRP:Украина
+http://bethoven.af-stream.com:8080/s/bhibwbye/inter-ua-hd/video.m3u8
+#EXTINF:0 group-title="Украина" tvg-id="1-plus-1-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/6966cc2c174cc706f56e4f86576cc1de.png" tvg-rec="7" catchup-days="7",1+1 HD
+#EXTGRP:Украина
+http://bethoven.af-stream.com:8080/s/bhibwbye/1-plus-1-hd/video.m3u8
+#EXTINF:0 group-title="Украина" tvg-id="2-plus-2-ua-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/6dfaf513312a5f964f7051cff10e1b0a.png" tvg-rec="7" catchup-days="7",2+2 HD
+#EXTGRP:Украина
+http://bethoven.af-stream.com:8080/s/bhibwbye/2-plus-2-ua-hd/video.m3u8
+#EXTINF:0 group-title="Украина" tvg-id="bigudi-ua-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/7e476a7376e0805fd2a0ce348c5aa255.png" tvg-rec="7" catchup-days="7",Бигуди HD
 
 #EXTINF:-1,ПЕРШИЙ HD
 https://api-tv.ipnet.ua/api/v1/manifest/2118742505.m3u8
