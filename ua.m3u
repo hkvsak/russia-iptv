@@ -2,21 +2,6 @@
 #EXTINF:-1,🚦❄️30.12.2026|08-30|👍iptv.org.ua|tva.org.ua|tva.in.ua|fas-tv.com|mater.com.ua💰
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 
-#EXTINF:0 group-title="Познавательные" tvg-id="food-time-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/0f9c55bbae11c936c27654fffec08e6d.png" tvg-rec="7" catchup-days="7",Food Time HD
-#EXTGRP:Познавательные
-http://bethoven.af-stream.com:8080/s/bhibwbye/food-time-hd/video.m3u8
-#EXTINF:0 group-title="Познавательные" tvg-id="kuxnya-tv-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/e44d980a72b3055a249702c0ba19cb53.png" tvg-rec="7" catchup-days="7",Кухня ТВ HD
-#EXTGRP:Познавательные
-http://bethoven.af-stream.com:8080/s/bhibwbye/kuxnya-tv-hd/video.m3u8
-#EXTINF:0 group-title="Познавательные" tvg-id="eda" tvg-logo="https://af-play.com/storage/images/pack_logos/65a31680559776930656c05ddd75bb39.png" tvg-rec="7" catchup-days="7",Еда
-#EXTGRP:Познавательные
-http://bethoven.af-stream.com:8080/s/bhibwbye/eda/video.m3u8
-#EXTINF:0 group-title="Познавательные" tvg-id="eda-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/9ac9c3a8882c83324fe8beac383c3ca6.png" tvg-rec="7" catchup-days="7",Еда HD
-#EXTGRP:Познавательные
-http://bethoven.af-stream.com:8080/s/bhibwbye/eda-hd/video.m3u8
-#EXTINF:0 group-title="Познавательные" tvg-id="fashion-hd" tvg-logo="https://af-play.com/storage/images/pack_logos/77c2872b228d56d289edf8ebf42d36d5.png" tvg-rec="0" catchup-days="0",Fashion and LifeStyle HD
-#EXTGRP:Познавательные
-http://bethoven.af-stream.com:8080/s/bhibwbye/fashion-hd/video.m3u8
 #EXTINF:0 group-title="Украина" tvg-id="24ch-ua-hd" tvg-logo="https://af-play.com/storage/images/channel_logos/a9a18159489d2701e22f92a8a0e05f5e.png" tvg-rec="7" catchup-days="7",24 Канал HD
 #EXTGRP:Украина
 http://bethoven.af-stream.com:8080/s/bhibwbye/24ch-ua-hd/video.m3u8
